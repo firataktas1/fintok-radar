@@ -70,19 +70,28 @@ EXCLUDE_COMMENTARY_WORDS = [
 ]
 
 YOUTUBE_QUERIES = [
-    {"query": "how I made 100k a month at 20 dropshipping shorts", "category": "gurus", "label": "Sahte Gurular", "count": 6, "raw_only": True},
-    {"query": "quit your 9 to 5 millionaire mindset passive income shorts", "category": "gurus", "label": "Sahte Gurular", "count": 6, "raw_only": True},
-    {"query": "credit card hack free money loophole shorts", "category": "hacks", "label": "FinTok Hileleri", "count": 6, "raw_only": True},
+    # Direct raw roast targets (actual gurus, crazy trading/credit-card claims, raw budgets)
+    {"query": "how I made 100k a month at 20 dropshipping shorts", "category": "gurus", "label": "Sahte Gurular", "count": 5, "raw_only": True},
+    {"query": "quit your 9 to 5 millionaire mindset passive income shorts", "category": "gurus", "label": "Sahte Gurular", "count": 5, "raw_only": True},
+    {"query": "credit card hack free money loophole shorts", "category": "hacks", "label": "FinTok Hileleri", "count": 5, "raw_only": True},
     {"query": "make 1000 a day day trading strategy beginner shorts", "category": "hacks", "label": "FinTok Hileleri", "count": 5, "raw_only": True},
-    {"query": "my monthly budget paycheck to paycheck living in USA shorts", "category": "budget", "label": "Bütçe & Borç", "count": 5, "raw_only": True},
+    {"query": "my monthly budget paycheck to paycheck living in USA shorts", "category": "budget", "label": "Bütçe & Borç", "count": 4, "raw_only": True},
+    # Dedicated Inspiration & Clip-Mining Pool (compilations & competitor roasts to mine clips/ideas from)
+    {"query": "Zac Rios OR Caleb Hammer awful credit card debt compilation", "category": "inspo", "label": "İlham & Klip", "count": 6, "raw_only": False},
+    {"query": "fake finance guru exposed OR fintok worst advice compilation", "category": "inspo", "label": "İlham & Klip", "count": 6, "raw_only": False},
+]
+
+PROMO_SPAM_WORDS = [
+    "on sale", "rice cooker", "tote", "travel deals", "drops to", "gift guide",
+    "best deals", "promo code", "coupon", "shop now", "beauty", "skincare",
 ]
 
 SOCIAL_RSS_QUERIES = [
     {"platform": "tiktok", "query": "TikTok viral budget OR debt OR Klarna OR DoorDash OR paycheck when:14d", "category": "budget", "label": "Bütçe & Borç"},
-    {"platform": "tiktok", "query": "TikTok FinTok credit card hack OR passive income OR hustle culture when:30d", "category": "hacks", "label": "FinTok Hileleri"},
-    {"platform": "tiktok", "query": "TikTok shrinkflation OR tipping OR hidden fee OR Black Friday price when:14d", "category": "traps", "label": "Şirket Tuzakları"},
-    {"platform": "instagram", "query": "Instagram luxury hustle coach OR crypto guru OR dropshipping lifestyle when:30d", "category": "gurus", "label": "Sahte Gurular"},
-    {"platform": "instagram", "query": "Instagram viral budget breakdown OR paycheck OR tipping outrage when:30d", "category": "budget", "label": "Bütçe & Borç"},
+    {"platform": "tiktok", "query": "TikTok FinTok credit card hack OR passive income OR debt confession when:30d", "category": "hacks", "label": "FinTok Hileleri"},
+    {"platform": "tiktok", "query": "TikTok tipping outrage OR shrinkflation OR hidden fee when:30d", "category": "traps", "label": "Şirket Tuzakları"},
+    {"platform": "instagram", "query": "Instagram scam OR crypto guru OR finance influencer OR fraud when:30d", "category": "gurus", "label": "Sahte Gurular"},
+    {"platform": "instagram", "query": "Instagram viral debt OR tipping OR budget OR paycheck when:30d", "category": "budget", "label": "Bütçe & Borç"},
 ]
 
 
@@ -144,6 +153,26 @@ def _build_directions(
     low = text.lower()
     amounts = re.findall(r"\$[\d,\.]+[kKmMbB]?|\b\d+[kK]\b", text)
     amt_ref = f" ({amounts[0]} rakamını ekrana büyütüp)" if amounts else ""
+
+    # Special tailored directions for Competitor / Compilation Inspiration items
+    if category == "inspo":
+        return [
+            {
+                "badge": "Kaynak 1 · Tek Klip Cımbızla",
+                "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+                "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur.",
+            },
+            {
+                "badge": "Kaynak 2 · Yorum Madenciliği",
+                "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+                "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır.",
+            },
+            {
+                "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+                "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+                "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık.",
+            },
+        ]
 
     # Direction 1: Primary Ryth Roast / Hook Angle tailored to exact subject
     if any(w in low for w in ["doordash", "ubereats", "klarna", "affirm", "afterpay", "bnpl", "credit card", "debt", "minimum"]):
@@ -520,6 +549,8 @@ def _fetch_social_rss(cfg: dict[str, Any]) -> list[dict[str, Any]]:
             if f" - {publisher}" in title:
                 title = title.replace(f" - {publisher}", "").strip()
 
+            if any(spam in title.lower() for spam in PROMO_SPAM_WORDS):
+                continue
             fin_hits = _count_keyword_hits(title, FINANCE_KEYWORDS)
             spicy_hits = _count_keyword_hits(title, SPICY_ROAST_WORDS)
             if not fin_hits and not spicy_hits:
