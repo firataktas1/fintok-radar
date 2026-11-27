@@ -11,815 +11,754 @@
 <link rel="icon" type="image/svg+xml" href="icon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<title>FinRoast — İçerik &amp; Yön Rehberi</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+<title>FinRoast</title>
 <style>
   :root {
-    --bg: #F6F7F9;
-    --surface: #FFFFFF;
-    --surface-soft: #F8FAFC;
+    --bg: #FFFFFF;
+    --surface: #F6F7F9;
+    --surface-active: #EFF4FF;
     --border: #E5E7EB;
     --border-strong: #CBD5E1;
     --ink: #0F172A;
-    --ink-2: #475569;
-    --ink-3: #64748B;
-    --primary: #4F46E5;
-    --primary-soft: #EEF2FF;
-    --primary-border: #C7D2FE;
-    --hot: #EA580C;
-    --hot-soft: #FFF7ED;
-    --hot-border: #FED7AA;
-    --green: #059669;
-    --green-soft: #ECFDF5;
-    --green-border: #A7F3D0;
-    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
-    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07);
-    --radius: 16px;
+    --ink-muted: #525C6A;
+    --accent: #1D4ED8;
+    --accent-hover: #1E40AF;
+    --saved: #15803D;
+    --saved-tint: #F0FDF4;
+
+    /* Strict 3-step body type scale below brand wordmark */
+    --text-lg: 1.25rem;      /* 20px: headlines & desk headings */
+    --text-body: 0.9375rem;  /* 15px: prose, directions, comments, controls */
+    --text-sm: 0.8125rem;    /* 13px: metadata & compact labels */
+
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
 
-  body {
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  html {
     background: var(--bg);
     color: var(--ink);
-    line-height: 1.55;
-    min-height: 100vh;
-    padding-bottom: 90px;
   }
 
-  /* Clean Bright Top Navigation */
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: var(--text-body);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.55;
+    color: var(--ink);
+    background: var(--bg);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Single-line Masthead Header */
   header {
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
   }
+
   .header-inner {
-    max-width: 1080px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 13px 20px;
+    padding: 0 24px;
+    height: 62px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 14px;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    cursor: pointer;
-  }
-  .logo-badge {
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: linear-gradient(135deg, #4F46E5, #6366F1);
-    color: #fff;
-    display: grid;
-    place-items: center;
-    font-weight: 800;
-    font-size: 16px;
-    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
-  }
-  .brand-name {
-    font-size: 17px;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-  }
-  .brand-sub {
-    font-size: 11.5px;
-    color: var(--ink-3);
-    font-weight: 500;
+    gap: 24px;
   }
 
-  .desk-nav {
-    display: flex;
-    gap: 4px;
-    background: var(--bg);
-    padding: 4px;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-  }
-  .desk-nav button {
-    border: none;
-    background: transparent;
-    color: var(--ink-2);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 7px 14px;
-    border-radius: 9px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    transition: 0.15s;
-  }
-  .desk-nav button:hover { color: var(--ink); }
-  .desk-nav button.active {
-    background: var(--surface);
-    color: var(--primary);
-    box-shadow: var(--shadow-sm);
-  }
-  .badge-count {
-    font-size: 11px;
+  .wordmark {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 1.65rem;
     font-weight: 700;
-    background: var(--primary);
-    color: #fff;
-    padding: 1px 6px;
-    border-radius: 99px;
-  }
-
-  .head-btns {
-    display: flex;
-    gap: 8px;
-  }
-  .btn-soft {
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--ink-2);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 8px 13px;
-    border-radius: 10px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    transition: 0.15s;
-  }
-  .btn-soft:hover { border-color: var(--border-strong); color: var(--ink); }
-  .btn-soft.spinning svg { animation: spin 0.8s linear infinite; }
-  @keyframes spin { to { transform: rotate(360deg); } }
-
-  /* Expandable Search Bar */
-  .search-bar-wrap {
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 0 20px 14px;
-    display: none;
-  }
-  .search-bar-wrap.open { display: block; }
-  .search-form {
-    display: flex;
-    gap: 8px;
-    background: var(--bg);
-    border: 1.5px solid var(--primary-border);
-    border-radius: 12px;
-    padding: 5px 6px 5px 14px;
-  }
-  .search-form input {
-    flex: 1;
-    border: none;
-    background: transparent;
-    font-family: inherit;
-    font-size: 14px;
+    letter-spacing: -0.03em;
     color: var(--ink);
-    outline: none;
-  }
-  .search-form button {
-    border: none;
-    background: var(--primary);
-    color: #fff;
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 8px 16px;
-    border-radius: 9px;
+    text-decoration: none;
     cursor: pointer;
-  }
-
-  /* Page Wrapper */
-  .wrap {
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 18px 20px 30px;
-  }
-
-  /* Clear 3-Step Guide Banner (Solves "Baktığımda ne yapacağımı anlamıyorum") */
-  .guide-banner {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 16px 20px;
-    margin-bottom: 18px;
-    box-shadow: var(--shadow-sm);
-  }
-  .guide-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 11px;
-  }
-  .guide-title {
-    font-size: 13.5px;
-    font-weight: 800;
-    color: var(--ink);
-  }
-  .guide-hide {
-    border: none;
-    background: transparent;
-    color: var(--ink-3);
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .guide-hide:hover { color: var(--ink); }
-  .steps-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-  }
-  .step-box {
-    background: var(--surface-soft);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 11px 13px;
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-  }
-  .step-num {
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    background: var(--primary-soft);
-    color: var(--primary);
-    font-size: 12px;
-    font-weight: 800;
-    display: grid;
-    place-items: center;
     flex-shrink: 0;
   }
-  .step-box strong {
-    display: block;
-    font-size: 13px;
-    color: var(--ink);
-    margin-bottom: 2px;
-  }
-  .step-box p {
-    font-size: 12px;
-    color: var(--ink-2);
-    line-height: 1.4;
+
+  .primary-tabs {
+    display: flex;
+    align-items: stretch;
+    gap: 22px;
+    height: 100%;
   }
 
-  /* Clean Filter Bar */
-  .toolbar {
+  .primary-tabs button {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: var(--text-body);
+    font-weight: 500;
+    color: var(--ink-muted);
+    cursor: pointer;
+    position: relative;
+    padding: 0 2px;
+    white-space: nowrap;
+    transition: color 160ms var(--ease);
+  }
+
+  .primary-tabs button:hover {
+    color: var(--ink);
+  }
+
+  .primary-tabs button.active {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .primary-tabs button.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background: var(--accent);
+  }
+
+  .header-tools {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .search-field {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border-strong);
+    padding-bottom: 2px;
+    transition: border-color 160ms var(--ease);
+  }
+
+  .search-field:focus-within {
+    border-color: var(--accent);
+  }
+
+  .search-field input {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: var(--text-sm);
+    color: var(--ink);
+    width: 190px;
+    padding: 4px 6px 4px 0;
+    outline: none;
+  }
+
+  .search-field input::placeholder {
+    color: var(--ink-muted);
+  }
+
+  .text-action {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--accent);
+    cursor: pointer;
+    padding: 6px 2px;
+    white-space: nowrap;
+    transition: color 160ms var(--ease);
+  }
+
+  .text-action:hover {
+    color: var(--accent-hover);
+  }
+
+  .text-action.muted {
+    color: var(--ink-muted);
+  }
+
+  .text-action.muted:hover {
+    color: var(--ink);
+  }
+
+  /* Two-Pane Editorial Workbench (Desktop) */
+  .workbench {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(380px, 0.85fr);
+    align-items: start;
+  }
+
+  /* Left Stream Column */
+  .stream-col {
+    border-right: 1px solid var(--border);
+    min-height: calc(100vh - 62px);
+    padding: 20px 28px 64px 24px;
+  }
+
+  .stream-controls {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 16px;
+    gap: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
     flex-wrap: wrap;
   }
-  .chips {
-    display: flex;
-    gap: 7px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding-bottom: 2px;
-    max-width: 100%;
-  }
-  .chips::-webkit-scrollbar { display: none; }
-  .chip {
-    flex-shrink: 0;
-    border: 1px solid var(--border);
+
+  /* Connected Segmented Control (No button wall) */
+  .seg-group {
+    display: inline-flex;
     background: var(--surface);
-    color: var(--ink-2);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 7px 14px;
-    border-radius: 99px;
-    cursor: pointer;
-    transition: 0.15s;
-  }
-  .chip:hover { border-color: var(--border-strong); color: var(--ink); }
-  .chip.active {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2px;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
   }
 
-  .sort-select {
+  .seg-group::-webkit-scrollbar { display: none; }
+
+  .seg-group button {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--ink-muted);
+    padding: 6px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 150ms var(--ease), color 150ms var(--ease);
+  }
+
+  .seg-group button:hover {
+    color: var(--ink);
+  }
+
+  .seg-group button.active {
+    background: var(--bg);
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  }
+
+  .select-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .clean-select {
     border: 1px solid var(--border);
-    background: var(--surface);
+    background: var(--bg);
     color: var(--ink);
     font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 7px 12px;
-    border-radius: 10px;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 7px;
     cursor: pointer;
     outline: none;
+    transition: border-color 150ms var(--ease);
   }
 
-  /* Airy Readable Feed Grid */
-  .feed-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
+  .clean-select:focus {
+    border-color: var(--accent);
   }
 
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    box-shadow: var(--shadow-sm);
-    transition: box-shadow 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
-    cursor: pointer;
-  }
-  .card:hover {
-    box-shadow: var(--shadow-md);
-    border-color: var(--primary-border);
-    transform: translateY(-2px);
-  }
-  .card.is-saved {
-    border-color: var(--green-border);
-  }
-
-  .card-thumb {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    display: block;
-    background: #E2E8F0;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .card-inner {
-    padding: 18px 20px 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 11px;
-    flex: 1;
-  }
-
-  .card-head {
+  .stream-status {
+    padding: 12px 0 8px;
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 8px;
+    gap: 12px;
   }
-  .meta-left {
+
+  /* Editorial Story Row (Clean Hairline Separation, Zero Nested Card Cages) */
+  .story-list {
     display: flex;
-    align-items: center;
-    gap: 7px;
+    flex-direction: column;
+  }
+
+  .story-row {
+    padding: 18px 14px;
+    margin: 0 -14px;
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 16px;
+    align-items: start;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background-color 160ms var(--ease);
+  }
+
+  .story-row:hover {
+    background: var(--surface);
+  }
+
+  .story-row.selected {
+    background: var(--surface-active);
+  }
+
+  .story-main {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
     min-width: 0;
   }
-  .plat-tag {
-    font-size: 11px;
-    font-weight: 700;
-    padding: 3px 9px;
-    border-radius: 6px;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    flex-shrink: 0;
-  }
-  .pt-reddit { background: #FFF1EB; color: #C2410C; }
-  .pt-youtube { background: #FEF2F2; color: #DC2626; }
-  .pt-tiktok { background: #F0FDFA; color: #0F766E; }
-  .pt-instagram { background: #FDF2F8; color: #BE185D; }
 
-  .sub-name {
-    font-size: 12.5px;
+  .meta-line {
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .meta-source {
     font-weight: 600;
-    color: var(--ink-3);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .score-chip {
-    font-size: 12px;
-    font-weight: 800;
-    padding: 3px 10px;
-    border-radius: 99px;
-    background: var(--hot-soft);
-    color: var(--hot);
-    border: 1px solid var(--hot-border);
-    flex-shrink: 0;
-  }
-
-  .card-title {
-    font-size: 17px;
-    font-weight: 800;
-    line-height: 1.35;
     color: var(--ink);
-    letter-spacing: -0.015em;
   }
 
-  .card-summary {
-    font-size: 13.5px;
-    color: var(--ink-2);
+  .meta-score {
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .meta-saved {
+    font-weight: 600;
+    color: var(--saved);
+  }
+
+  .story-title {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: var(--text-lg);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .story-excerpt {
+    font-size: var(--text-body);
+    color: var(--ink-muted);
+    max-width: 64ch;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
 
-  /* Direction Preview right on every card */
-  .dir-preview {
-    background: var(--primary-soft);
-    border: 1px solid var(--primary-border);
-    border-radius: 11px;
-    padding: 10px 12px;
-  }
-  .dir-preview-lbl {
-    font-size: 11px;
-    font-weight: 800;
-    color: var(--primary);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    margin-bottom: 2px;
-    display: flex;
-    justify-content: space-between;
-  }
-  .dir-preview-text {
-    font-size: 12.5px;
-    color: #1E1B4B;
-    font-weight: 500;
-    line-height: 1.42;
-  }
-
-  .card-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    font-size: 12.5px;
-    color: var(--ink-3);
-    font-weight: 600;
-  }
-  .card-stats b { color: var(--ink); }
-
-  .card-footer {
-    margin-top: auto;
-    padding-top: 12px;
-    border-top: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
-  .btn-open {
-    flex: 1;
-    border: none;
-    background: var(--ink);
-    color: #fff;
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 9px 14px;
-    border-radius: 10px;
-    cursor: pointer;
-    text-align: center;
-    transition: 0.15s;
-  }
-  .btn-open:hover { background: var(--primary); }
-  .btn-save {
-    border: 1px solid var(--border-strong);
-    background: var(--surface);
-    color: var(--ink-2);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 9px 13px;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 0.15s;
-  }
-  .btn-save:hover { border-color: var(--ink); color: var(--ink); }
-  .btn-save.saved {
-    background: var(--green-soft);
-    border-color: var(--green-border);
-    color: var(--green);
-  }
-
-  /* Spacious Light Detail Sheet / Modal */
-  .backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    background: rgba(15, 23, 42, 0.48);
-    backdrop-filter: blur(4px);
-    display: none;
-    align-items: flex-end;
-    justify-content: center;
-  }
-  .backdrop.open { display: flex; }
-  .sheet {
-    width: 100%;
-    max-width: 720px;
-    max-height: 90vh;
-    background: var(--surface);
-    border-radius: 22px 22px 0 0;
-    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    animation: rise 0.2s ease;
-  }
-  @media (min-width: 740px) {
-    .backdrop { align-items: center; padding: 24px; }
-    .sheet { border-radius: 20px; max-height: 86vh; }
-  }
-  @keyframes rise {
-    from { transform: translateY(20px); opacity: 0; }
-    to { transform: translateY(0); opacity: 1; }
-  }
-  .sheet-head {
-    padding: 18px 22px 14px;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 12px;
-  }
-  .close-btn {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    border: 1px solid var(--border);
-    background: var(--bg);
+  .story-angle-hint {
+    font-size: var(--text-sm);
     color: var(--ink);
-    font-size: 18px;
-    cursor: pointer;
-    flex-shrink: 0;
-  }
-  .sheet-body {
-    padding: 20px 22px 26px;
-    overflow-y: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-  .sec-label {
-    font-size: 12px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--ink-3);
-    margin-bottom: 9px;
+    padding-left: 10px;
+    border-left: 2px solid var(--accent);
+    margin-top: 2px;
   }
 
-  /* 3 Direction Suggestion Cards inside Modal */
-  .dir-stack {
+  .story-angle-hint strong {
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .story-thumb {
+    width: 132px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    background: var(--surface);
+    display: block;
+    flex-shrink: 0;
+    margin-top: 4px;
+  }
+
+  /* Right Sticky Working Desk (Desktop) */
+  .desk-col {
+    position: sticky;
+    top: 62px;
+    height: calc(100vh - 62px);
+    overflow-y: auto;
+    padding: 24px 28px 40px 30px;
+    background: var(--bg);
+  }
+
+  .desk-mobile-bar {
+    display: none;
+  }
+
+  .desk-header {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
     display: flex;
     flex-direction: column;
     gap: 10px;
   }
-  .dir-card {
-    border: 1.5px solid var(--border);
-    background: var(--surface-soft);
-    border-radius: 13px;
-    padding: 13px 15px;
-    cursor: pointer;
-    transition: 0.15s;
+
+  .desk-title {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.24;
+    letter-spacing: -0.02em;
+    color: var(--ink);
   }
-  .dir-card:hover {
-    border-color: var(--primary-border);
-    background: var(--primary-soft);
-  }
-  .dir-card.chosen {
-    border-color: var(--green);
-    background: var(--green-soft);
-  }
-  .dir-top {
+
+  .desk-actions {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    margin-bottom: 4px;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-top: 2px;
   }
-  .dir-badge {
-    font-size: 11px;
-    font-weight: 800;
-    color: var(--primary);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
+
+  .primary-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--accent);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    padding: 9px 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 160ms var(--ease);
   }
-  .dir-card.chosen .dir-badge { color: var(--green); }
-  .dir-title {
-    font-size: 14.5px;
-    font-weight: 800;
+
+  .primary-cta:hover {
+    background: var(--accent-hover);
+  }
+
+  .desk-section {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .desk-section:last-child {
+    border-bottom: none;
+  }
+
+  .desk-h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: var(--text-body);
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+
+  /* Interactive Direction Radio Rows (Clean, Zero Nested Boxes) */
+  .dir-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .dir-option {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+    padding: 12px 12px;
+    margin: 0 -12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 150ms var(--ease);
+  }
+
+  .dir-option:hover {
+    background: var(--surface);
+  }
+
+  .dir-option.active {
+    background: var(--saved-tint);
+  }
+
+  .radio-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border-strong);
+    margin-top: 2px;
+    display: grid;
+    place-items: center;
+    transition: border-color 150ms var(--ease);
+  }
+
+  .dir-option.active .radio-dot {
+    border-color: var(--saved);
+  }
+
+  .dir-option.active .radio-dot::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--saved);
+  }
+
+  .dir-name {
+    font-size: var(--text-body);
+    font-weight: 600;
     color: var(--ink);
     margin-bottom: 3px;
   }
+
   .dir-desc {
-    font-size: 13px;
-    color: var(--ink-2);
-    line-height: 1.48;
+    font-size: var(--text-body);
+    color: var(--ink-muted);
+    max-width: 60ch;
   }
 
-  /* Original Story Box */
-  .story-box {
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 13px 15px;
-    font-size: 13.5px;
-    color: var(--ink-2);
-    line-height: 1.58;
+  .story-full {
+    font-size: var(--text-body);
+    color: var(--ink-muted);
+    line-height: 1.62;
+    max-width: 62ch;
   }
 
-  /* Top Comments */
-  .cmt-list {
+  /* Comments (Clean Editorial Quotations) */
+  .comment-list {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 14px;
   }
-  .cmt-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--hot);
-    border-radius: 10px;
-    padding: 11px 14px;
-    font-size: 13.2px;
-    color: var(--ink);
-    line-height: 1.48;
-  }
-  .cmt-meta {
-    display: flex;
-    justify-content: space-between;
-    font-size: 11.5px;
-    color: var(--ink-3);
-    font-weight: 600;
-    margin-bottom: 4px;
-  }
-  .cmt-meta b { color: var(--hot); }
 
-  /* Script / Note Pad */
-  .writer-box {
+  .comment-row {
+    padding-left: 12px;
+    border-left: 2px solid var(--border-strong);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .comment-meta {
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
+  }
+
+  .comment-meta strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .comment-text {
+    font-size: var(--text-body);
+    color: var(--ink);
+    max-width: 62ch;
+  }
+
+  /* Distraction-Free Writing Desk */
+  .script-input {
     width: 100%;
-    min-height: 105px;
-    border: 1.5px solid var(--border-strong);
-    border-radius: 12px;
+    min-height: 128px;
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
     padding: 12px 14px;
     font-family: inherit;
-    font-size: 14px;
+    font-size: var(--text-body);
+    line-height: 1.55;
     color: var(--ink);
     background: var(--surface);
     resize: vertical;
     outline: none;
-  }
-  .writer-box:focus { border-color: var(--primary); }
-
-  .sheet-foot {
-    padding: 13px 22px calc(15px + env(safe-area-inset-bottom));
-    border-top: 1px solid var(--border);
-    background: var(--surface);
-    display: flex;
-    gap: 9px;
-    flex-wrap: wrap;
-  }
-  .foot-primary {
-    flex: 1;
-    border: none;
-    background: var(--primary);
-    color: #fff;
-    font-family: inherit;
-    font-size: 13.5px;
-    font-weight: 700;
-    padding: 11px 16px;
-    border-radius: 11px;
-    text-align: center;
-    text-decoration: none;
-    cursor: pointer;
-  }
-  .foot-sec {
-    border: 1px solid var(--border-strong);
-    background: var(--surface);
-    color: var(--ink);
-    font-family: inherit;
-    font-size: 13.5px;
-    font-weight: 700;
-    padding: 11px 15px;
-    border-radius: 11px;
-    cursor: pointer;
+    transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
   }
 
-  /* Sources / Help Page */
-  .help-grid {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-    gap: 16px;
+  .script-input:focus {
+    background: var(--bg);
+    border-color: var(--accent);
   }
-  .help-card {
+
+  .desk-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    display: block;
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 20px;
-    box-shadow: var(--shadow-sm);
+  }
+
+  /* Quick Links Footer inside Guide View */
+  .guide-panel {
+    max-width: 68ch;
+    padding: 18px 0;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 24px;
   }
-  .help-card h3 { font-size: 15.5px; font-weight: 800; color: var(--ink); }
-  .help-card p { font-size: 13.2px; color: var(--ink-2); }
-  .link-list { display: flex; flex-direction: column; gap: 7px; }
-  .ext-link {
+
+  .guide-panel h2 {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: var(--text-lg);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .guide-panel p {
+    font-size: var(--text-body);
+    color: var(--ink-muted);
+    margin-bottom: 8px;
+  }
+
+  .plain-links {
+    list-style: none;
+    border-top: 1px solid var(--border);
+  }
+
+  .plain-links li {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .plain-links a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 13px;
-    border-radius: 10px;
-    background: var(--surface-soft);
-    border: 1px solid var(--border);
+    padding: 12px 2px;
     color: var(--ink);
     text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
+    transition: color 150ms var(--ease);
   }
-  .ext-link:hover { border-color: var(--primary); color: var(--primary); }
 
-  /* Mobile Bottom Bar */
-  .mobile-bar {
+  .plain-links a:hover {
+    color: var(--accent);
+  }
+
+  .empty-note {
+    padding: 48px 0;
+    color: var(--ink-muted);
+    font-size: var(--text-body);
+  }
+
+  /* Mobile Navigation & Responsive Slide-Over Desk */
+  .mobile-nav {
     display: none;
     position: fixed;
-    bottom: 0;
     left: 0;
     right: 0;
-    z-index: 50;
-    background: rgba(255, 255, 255, 0.96);
-    backdrop-filter: blur(16px);
+    bottom: 0;
+    z-index: 45;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
     border-top: 1px solid var(--border);
     padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
     grid-template-columns: repeat(4, 1fr);
   }
-  .m-btn {
+
+  .mobile-nav button {
     border: none;
     background: transparent;
-    color: var(--ink-3);
     font-family: inherit;
-    font-size: 11px;
-    font-weight: 700;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 3px;
-    padding: 4px 0;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--ink-muted);
+    padding: 6px 2px;
     cursor: pointer;
-    position: relative;
-  }
-  .m-btn.active { color: var(--primary); }
-  .m-btn svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; }
-  .m-badge {
-    position: absolute;
-    top: 1px;
-    right: 22%;
-    background: var(--primary);
-    color: #fff;
-    font-size: 9.5px;
-    padding: 0 5px;
-    border-radius: 99px;
+    transition: color 150ms var(--ease);
   }
 
-  .empty {
-    grid-column: 1 / -1;
-    background: var(--surface);
-    border: 1.5px dashed var(--border-strong);
-    border-radius: var(--radius);
-    padding: 50px 20px;
-    text-align: center;
-    color: var(--ink-2);
-    font-size: 14px;
+  .mobile-nav button.active {
+    color: var(--accent);
+    font-weight: 700;
   }
 
   .toast {
     position: fixed;
-    bottom: 84px;
+    bottom: 72px;
     left: 50%;
-    transform: translateX(-50%) translateY(14px);
+    transform: translateX(-50%) translateY(10px);
     background: var(--ink);
-    color: #fff;
-    font-size: 13px;
+    color: #FFFFFF;
+    font-size: var(--text-sm);
     font-weight: 600;
-    padding: 10px 18px;
+    padding: 9px 16px;
     border-radius: 99px;
     opacity: 0;
     pointer-events: none;
-    transition: 0.2s;
-    z-index: 200;
+    transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+    z-index: 120;
   }
-  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-  @media (max-width: 780px) {
-    .desk-nav { display: none; }
-    .mobile-bar { display: grid; }
-    .steps-row { grid-template-columns: 1fr; gap: 8px; }
-    .feed-grid { grid-template-columns: 1fr; gap: 14px; }
-    .wrap { padding: 14px 14px 28px; }
-    .header-inner { padding: 11px 14px; }
-    .btn-label { display: none; }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  @media (max-width: 960px) {
+    .primary-tabs { display: none; }
+    .mobile-nav { display: grid; }
+    .header-inner { padding: 0 16px; height: 56px; gap: 12px; }
+    .search-field input { width: 132px; }
+    .workbench { grid-template-columns: 1fr; }
+    .stream-col {
+      border-right: none;
+      padding: 14px 16px 90px;
+      min-height: auto;
+    }
+    .story-row {
+      margin: 0 -8px;
+      padding: 16px 8px;
+      grid-template-columns: 1fr;
+    }
+    .story-thumb {
+      width: 100%;
+      margin-top: 6px;
+    }
+    .desk-col {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      height: 100dvh;
+      padding: 0 16px 36px;
+      transform: translateX(100%);
+      transition: transform 220ms var(--ease);
+    }
+    .desk-col.mobile-open {
+      transform: translateX(0);
+    }
+    .desk-mobile-bar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
   }
 </style>
 </head>
@@ -827,174 +766,113 @@
 
 <header>
   <div class="header-inner">
-    <div class="brand" onclick="switchView('discover')">
-      <div class="logo-badge">F</div>
-      <div>
-        <div class="brand-name">FinRoast</div>
-        <div class="brand-sub" id="liveMeta">Güncel konular yükleniyor…</div>
-      </div>
-    </div>
+    <a class="wordmark" onclick="switchView('discover')">FinRoast</a>
 
-    <nav class="desk-nav" id="deskNav">
-      <button class="active" data-view="discover">Direkt Video Yap</button>
-      <button data-view="inspo">İlham &amp; Klip Havuzu</button>
-      <button data-view="hot">En Kavgalı</button>
-      <button data-view="saved">Seçtiklerim <span class="badge-count" id="deskBadge" style="display:none">0</span></button>
-      <button data-view="help">Rehber</button>
+    <nav class="primary-tabs" id="deskNav" aria-label="Ana sekmeler">
+      <button class="active" data-view="discover">Direkt video yap</button>
+      <button data-view="inspo">İlham ve klipler</button>
+      <button data-view="hot">En kavgalı</button>
+      <button data-view="saved" id="deskSavedBtn">Seçtiklerim</button>
+      <button data-view="help">Kaynaklar</button>
     </nav>
 
-    <div class="head-btns">
-      <button class="btn-soft" id="searchToggleBtn" title="Konu Ara">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <span class="btn-label">Ara</span>
-      </button>
-      <button class="btn-soft" id="refreshBtn" title="Listeyi Yenile">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
-        <span class="btn-label">Yenile</span>
-      </button>
-    </div>
-  </div>
-
-  <div class="search-bar-wrap" id="searchWrap">
-    <div class="search-form">
-      <input id="searchInput" type="search" placeholder="İngilizce konu ara (ör: Klarna, DoorDash, debt, guru)…" />
-      <button id="searchRunBtn">Ara</button>
+    <div class="header-tools">
+      <div class="search-field">
+        <input id="searchInput" type="search" placeholder="Konu ara (Klarna, debt)..." aria-label="Konu ara" />
+        <button class="text-action" id="searchBtn">Ara</button>
+      </div>
+      <button class="text-action muted" id="refreshBtn">Yenile</button>
     </div>
   </div>
 </header>
 
-<div class="wrap">
-  <!-- Clear 3-Step Guide -->
-  <section class="guide-banner" id="guideBanner">
-    <div class="guide-top">
-      <div class="guide-title">Burada Ne Yapacaksın? (3 Basit Adım)</div>
-      <button class="guide-hide" onclick="hideGuide()">Gizle ✕</button>
+<div class="workbench">
+  <!-- Left Column: Clean Editorial Story Stream -->
+  <section class="stream-col" aria-label="Konu listesi">
+    <div class="stream-controls" id="streamControls">
+      <div class="seg-group" id="platSeg" role="tablist" aria-label="Platform filtresi">
+        <button class="active" data-plat="all">Tümü</button>
+        <button data-plat="reddit">Reddit</button>
+        <button data-plat="youtube">YouTube</button>
+        <button data-plat="tiktok">TikTok</button>
+        <button data-plat="instagram">Instagram</button>
+      </div>
+
+      <div class="select-row">
+        <select class="clean-select" id="catSelect" aria-label="Konu formatı">
+          <option value="all">Tüm formatlar</option>
+          <option value="budget">Bütçe ve borç</option>
+          <option value="gurus">Sahte gurular</option>
+          <option value="hacks">FinTok hileleri</option>
+          <option value="traps">Şirket tuzakları</option>
+          <option value="losses">Borsa kayıpları</option>
+        </select>
+
+        <select class="clean-select" id="sortSelect" aria-label="Sıralama">
+          <option value="roast_score">En yüksek puan</option>
+          <option value="comments_count">En çok yorum</option>
+          <option value="debate_ratio">Tartışma oranı</option>
+          <option value="created_ts">En yeni</option>
+        </select>
+      </div>
     </div>
-    <div class="steps-row">
-      <div class="step-box">
-        <div class="step-num">1</div>
-        <div>
-          <strong>Konu Seç</strong>
-          <p>En çok yorum ve kavga çıkaran İngilizce finans başlıklarına göz at, ilgini çekene tıkla.</p>
-        </div>
-      </div>
-      <div class="step-box">
-        <div class="step-num">2</div>
-        <div>
-          <strong>Yönünü &amp; Yorumları Gör</strong>
-          <p>Kartı açınca o konuya özel <b>3 video yönü önerisi</b> ve <b>en beğenilen yorumlar</b> önüne gelir.</p>
-        </div>
-      </div>
-      <div class="step-box">
-        <div class="step-num">3</div>
-        <div>
-          <strong>Kendi Metnini Yaz</strong>
-          <p>Beğendiğin yönü seç, alttaki kutuya kendi İngilizce cümlelerini yazıp <b>Seçtiklerim</b>'e kaydet.</p>
-        </div>
-      </div>
+
+    <div class="stream-status">
+      <span id="statusSummary">Güncel finans konuları yükleniyor...</span>
+      <span id="streamHint">Sağda 3 yön ve üst yorumları görmek için konu seç</span>
+    </div>
+
+    <div class="story-list" id="storyList">
+      <div class="empty-note">Yükleniyor...</div>
     </div>
   </section>
 
-  <!-- Simple Filter Toolbar -->
-  <div class="toolbar" id="toolbar">
-    <div class="chips" id="chipBar">
-      <button class="chip active" data-filter="all">Tümü</button>
-      <button class="chip" data-filter="plat:reddit">Reddit</button>
-      <button class="chip" data-filter="plat:youtube">YouTube</button>
-      <button class="chip" data-filter="plat:tiktok">TikTok</button>
-      <button class="chip" data-filter="plat:instagram">Instagram</button>
-      <button class="chip" data-filter="cat:budget">Bütçe &amp; Borç</button>
-      <button class="chip" data-filter="cat:gurus">Sahte Gurular</button>
-      <button class="chip" data-filter="cat:traps">Şirket Tuzakları</button>
+  <!-- Right Column: Sticky Reading, Direction & Script Desk -->
+  <aside class="desk-col" id="deskCol" aria-label="Seçilen konu çalışma alanı">
+    <div class="desk-mobile-bar">
+      <button class="text-action" onclick="closeMobileDesk()">← Listeye dön</button>
+      <span id="mobileDeskSource" style="font-size:var(--text-sm); color:var(--ink-muted); font-weight:500;"></span>
     </div>
-    <select class="sort-select" id="sortSelect" aria-label="Sırala">
-      <option value="roast_score">En Güçlü Konular</option>
-      <option value="comments_count">En Çok Yorum</option>
-      <option value="debate_ratio">En Kavgalı (%)</option>
-      <option value="created_ts">En Yeni</option>
-    </select>
-  </div>
-
-  <!-- Main Feed -->
-  <main class="feed-grid" id="feedGrid">
-    <div class="empty">Güncel finans konuları yükleniyor…</div>
-  </main>
+    <div id="deskContent">
+      <div class="empty-note">Soldan bir konu seçtiğinde 3 video yönü, üst yorumlar ve kendi İngilizce metin alanın burada açılır.</div>
+    </div>
+  </aside>
 </div>
 
 <!-- Mobile Bottom Navigation -->
-<nav class="mobile-bar" id="mobileBar">
-  <button class="m-btn active" data-view="discover">
-    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-    Video Yap
-  </button>
-  <button class="m-btn" data-view="inspo">
-    <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-    İlham/Klip
-  </button>
-  <button class="m-btn" data-view="hot">
-    <svg viewBox="0 0 24 24"><path d="M12 2c-3 4-6 7-6 11a6 6 0 0 0 12 0c0-3-1.5-5-3-7-.5 1.8-1.5 2.5-2.5 3 .8-2.5.8-4.5-.5-7z"/></svg>
-    Kavgalı
-  </button>
-  <button class="m-btn" data-view="saved">
-    <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-    Seçtiklerim
-    <span class="m-badge" id="mobBadge" style="display:none">0</span>
-  </button>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobil menü">
+  <button class="active" data-view="discover">Video yap</button>
+  <button data-view="inspo">İlham</button>
+  <button data-view="hot">Kavgalı</button>
+  <button data-view="saved" id="mobSavedBtn">Seçtiklerim</button>
 </nav>
-
-<!-- Topic Detail, 3 Directions, Comments & Writing Pad -->
-<div class="backdrop" id="backdrop" onclick="closeModal(event)">
-  <div class="sheet" onclick="event.stopPropagation()">
-    <div class="sheet-head">
-      <div style="min-width:0">
-        <div class="meta-left" id="sheetMeta" style="margin-bottom:6px"></div>
-        <h2 id="sheetTitle" style="font-size:18px; font-weight:800; line-height:1.3; color:var(--ink)"></h2>
-      </div>
-      <button class="close-btn" onclick="closeModal()">&times;</button>
-    </div>
-    <div class="sheet-body" id="sheetBody"></div>
-    <div class="sheet-foot" id="sheetFoot"></div>
-  </div>
-</div>
 
 <div class="toast" id="toast"></div>
 
 <script>
   const IS_LOCAL_API = (location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.port === '8765');
-  const STORAGE_KEY = 'finroast_saved_v3';
+  const STORAGE_KEY = 'finroast_saved_v4';
 
   let state = {
     items: [],
     saved: [],
     view: 'discover',
-    filter: 'all',
+    plat: 'all',
+    cat: 'all',
     sort: 'roast_score',
-    activeId: null
+    selectedId: null,
+    updatedAt: null
   };
 
-  const feedGrid = document.getElementById('feedGrid');
-  const liveMeta = document.getElementById('liveMeta');
-  const toolbar = document.getElementById('toolbar');
-  const guideBanner = document.getElementById('guideBanner');
-  const refreshBtn = document.getElementById('refreshBtn');
+  const storyList = document.getElementById('storyList');
+  const deskCol = document.getElementById('deskCol');
+  const deskContent = document.getElementById('deskContent');
+  const statusSummary = document.getElementById('statusSummary');
+  const streamControls = document.getElementById('streamControls');
+  const catSelect = document.getElementById('catSelect');
   const sortSelect = document.getElementById('sortSelect');
-  const searchWrap = document.getElementById('searchWrap');
   const searchInput = document.getElementById('searchInput');
-
-  if (localStorage.getItem('finroast_hide_guide') === '1') {
-    guideBanner.style.display = 'none';
-  }
-  function hideGuide() {
-    guideBanner.style.display = 'none';
-    localStorage.setItem('finroast_hide_guide', '1');
-  }
-
-  function showToast(msg) {
-    const t = document.getElementById('toast');
-    t.textContent = msg;
-    t.classList.add('show');
-    setTimeout(() => t.classList.remove('show'), 1800);
-  }
+  const refreshBtn = document.getElementById('refreshBtn');
 
   function esc(str) {
     const d = document.createElement('div');
@@ -1009,96 +887,85 @@
     return String(n);
   }
 
-  function timeAgo(iso) {
-    if (!iso) return 'Güncel';
-    const sec = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
-    if (sec < 60) return 'Az önce güncellendi';
-    if (sec < 3600) return `${Math.floor(sec / 60)}dk önce`;
-    if (sec < 86400) return `${Math.floor(sec / 3600)}sa önce`;
-    return `${Math.floor(sec / 86400)}g önce`;
+  function platName(p) {
+    if (p === 'reddit') return 'Reddit';
+    if (p === 'youtube') return 'YouTube';
+    if (p === 'tiktok') return 'TikTok';
+    if (p === 'instagram') return 'Instagram';
+    return p || '';
   }
 
-  function defaultDirections(it) {
-    if (it.directions && it.directions.length) return it.directions;
-    return [
-      { badge: 'Yön 1 · Sert Roast', title: 'En Absürt Detayla Hızlı Giriş', desc: 'İlk 3 saniyede başlıktaki en saçma rakamla gir; karikatür avatarın şok tepkisiyle olayı iğnele.' },
-      { badge: 'Yön 2 · Yorum Kavgası', title: 'İzleyiciyi İkiye Böl', desc: 'Olayı özetleyip sonunda "Suçlu sistem mi, bunu yapan kişi mi?" diye sorarak yorum savaşını başlat.' },
-      { badge: 'Yön 3 · Üst Yorum Punchline', title: 'En Beğenilen Yorumu Final Yap', desc: 'Aşağıdaki en komik yorumu ekrana koyup kendi sesinle ters köşe bir final ver.' }
-    ];
+  function timeAgo(iso) {
+    if (!iso) return 'güncel';
+    const sec = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+    if (sec < 60) return 'az önce güncellendi';
+    if (sec < 3600) return `${Math.floor(sec / 60)} dk önce güncellendi`;
+    if (sec < 86400) return `${Math.floor(sec / 3600)} saat önce güncellendi`;
+    return `${Math.floor(sec / 86400)} gün önce güncellendi`;
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 1800);
   }
 
   function loadSaved() {
     try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
     catch { return []; }
   }
+
   function persistSaved() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state.saved));
     const n = state.saved.length;
-    document.getElementById('deskBadge').style.display = n ? 'inline-block' : 'none';
-    document.getElementById('mobBadge').style.display = n ? 'inline-block' : 'none';
-    document.getElementById('deskBadge').textContent = n;
-    document.getElementById('mobBadge').textContent = n;
-  }
-  function isSaved(id) { return state.saved.some(s => s.id === id); }
-  function findItem(id) { return state.items.find(i => i.id === id) || state.saved.find(i => i.id === id); }
-
-  function toggleSave(id, evt) {
-    if (evt) evt.stopPropagation();
-    const it = findItem(id);
-    if (!it) return;
-    if (isSaved(id)) {
-      state.saved = state.saved.filter(s => s.id !== id);
-      showToast('Seçtiklerimden çıkarıldı');
-      if (IS_LOCAL_API) fetch('/api/saved/' + encodeURIComponent(id), { method: 'DELETE' }).catch(() => {});
-    } else {
-      const copy = { ...it, saved_at: Date.now(), user_note: it.user_note || '', chosen_dir: it.chosen_dir ?? 0 };
-      state.saved.unshift(copy);
-      showToast('Seçtiklerime kaydedildi ✓');
-      if (IS_LOCAL_API) fetch('/api/saved', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ item: copy }) }).catch(() => {});
-    }
-    persistSaved();
-    render();
-    if (state.activeId === id) openModal(id);
+    document.getElementById('deskSavedBtn').textContent = n ? `Seçtiklerim (${n})` : 'Seçtiklerim';
+    document.getElementById('mobSavedBtn').textContent = n ? `Seçtiklerim (${n})` : 'Seçtiklerim';
   }
 
-  function selectDirection(id, idx) {
-    let savedObj = state.saved.find(s => s.id === id);
-    const it = findItem(id);
-    if (!it) return;
-    it.chosen_dir = idx;
-    if (!savedObj) {
-      savedObj = { ...it, saved_at: Date.now(), user_note: '', chosen_dir: idx };
-      state.saved.unshift(savedObj);
-    } else {
-      savedObj.chosen_dir = idx;
-    }
-    persistSaved();
-    document.querySelectorAll('.dir-card').forEach((el, i) => {
-      el.classList.toggle('chosen', i === idx);
-      const st = el.querySelector('.dir-state');
-      if (st) st.textContent = i === idx ? '✓ Seçilen Yön' : 'Seç';
-    });
-    showToast(`Yön ${idx + 1} seçildi ✓`);
+  function isSaved(id) {
+    return state.saved.some(s => s.id === id);
   }
 
-  function updateNote(id, text) {
-    let savedObj = state.saved.find(s => s.id === id);
-    const it = findItem(id);
-    if (!savedObj && it) {
-      savedObj = { ...it, saved_at: Date.now(), user_note: text, chosen_dir: it.chosen_dir ?? 0 };
-      state.saved.unshift(savedObj);
-    } else if (savedObj) {
-      savedObj.user_note = text;
+  function findItem(id) {
+    return state.items.find(i => i.id === id) || state.saved.find(i => i.id === id);
+  }
+
+  function getDirections(it) {
+    if (it.directions && it.directions.length) {
+      return it.directions.map(d => ({
+        title: (d.title || '').replace(/\s*[—–]\s*/g, ', '),
+        desc: (d.desc || '').replace(/\s*[—–]\s*/g, ', ')
+      }));
     }
-    persistSaved();
-    if (IS_LOCAL_API && savedObj) {
-      fetch('/api/saved', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ item: savedObj }) }).catch(() => {});
+    return [
+      { title: 'En absürt rakamla hızlı giriş', desc: 'İlk 3 saniyede başlıktaki en çarpıcı rakamı verip karikatür avatarın tepkisiyle olayı iğnele.' },
+      { title: 'İzleyiciyi ikiye bölen soru', desc: 'Olayı özetleyip sonunda suçlunun sistem mi yoksa harcayan kişi mi olduğunu sorarak yorumları tetikle.' },
+      { title: 'En beğenilen yorumu final yap', desc: 'Aşağıdaki en yüksek oy alan yorumu ekrana koyup kendi sesinle kısa bir final vur.' }
+    ];
+  }
+
+  function getFilteredList() {
+    let list = state.view === 'saved' ? [...state.saved] : [...state.items];
+
+    if (state.view === 'inspo') {
+      list = list.filter(i => i.category === 'inspo');
+    } else if (state.view !== 'saved') {
+      list = list.filter(i => i.category !== 'inspo');
+      if (state.plat !== 'all') list = list.filter(i => i.platform === state.plat);
+      if (state.cat !== 'all') list = list.filter(i => i.category === state.cat);
+      if (state.view === 'hot') {
+        list = list.filter(i => i.comments_count >= 15 || i.debate_ratio >= 30 || i.roast_score >= 70);
+      }
     }
+
+    list.sort((a, b) => (b[state.sort] || 0) - (a[state.sort] || 0));
+    return list;
   }
 
   function switchView(view) {
     state.view = view;
-    document.querySelectorAll('#deskNav button, #mobileBar button').forEach(b => {
+    document.querySelectorAll('#deskNav button, #mobileNav button').forEach(b => {
       b.classList.toggle('active', b.dataset.view === view);
     });
     if (view === 'hot') {
@@ -1108,140 +975,116 @@
       state.sort = 'roast_score';
       sortSelect.value = 'roast_score';
     }
-    toolbar.style.display = (view === 'help' || view === 'saved' || view === 'inspo') ? 'none' : 'flex';
-    render();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    streamControls.style.display = (view === 'help' || view === 'saved' || view === 'inspo') ? 'none' : 'flex';
+    closeMobileDesk();
+    renderAll(true);
   }
 
-  document.getElementById('deskNav').addEventListener('click', e => {
-    const b = e.target.closest('button');
-    if (b) switchView(b.dataset.view);
-  });
-  document.getElementById('mobileBar').addEventListener('click', e => {
-    const b = e.target.closest('button');
-    if (b) switchView(b.dataset.view);
-  });
-  document.getElementById('chipBar').addEventListener('click', e => {
-    const c = e.target.closest('.chip');
-    if (!c) return;
-    state.filter = c.dataset.filter;
-    document.querySelectorAll('#chipBar .chip').forEach(x => x.classList.remove('active'));
-    c.classList.add('active');
-    render();
-  });
-  sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; render(); });
-  document.getElementById('searchToggleBtn').addEventListener('click', () => {
-    searchWrap.classList.toggle('open');
-    if (searchWrap.classList.contains('open')) searchInput.focus();
-  });
-
-  function renderHelpView() {
-    feedGrid.innerHTML = `
-      <div class="help-grid">
-        <div class="help-card">
-          <h3>En İyi Konular Nasıl Seçiliyor?</h3>
-          <p>Sistem her 6 saatte bir Reddit, YouTube, TikTok ve Instagram finans gündemini tarar; ölü ve AutoMod postları silip <b>0–100 arası etkileşim puanı</b> verir:</p>
-          <p>• <b>Tartışma Oranı:</b> Beğeniden çok yorum alan, insanların kapıştığı konular en üste çıkar.</p>
-          <p>• <b>Finans Sponsor Uyumu:</b> Borç, bütçe, kredi kartı, DoorDash, Klarna, sahte guru gibi kelimeler öne alınır.</p>
-          <p>• <b>Hazır 3 Yön:</b> Her kartı açtığında videonu hangi açıdan kurabileceğin 3 kısa öneri olarak karşına gelir.</p>
+  function renderGuide() {
+    statusSummary.textContent = 'Kaynaklar ve çalışma düzeni';
+    document.getElementById('streamHint').textContent = '';
+    storyList.innerHTML = `
+      <div class="guide-panel">
+        <div>
+          <h2>FinRoast nasıl çalışır?</h2>
+          <p>Sistem her 6 saatte bir Reddit, YouTube, TikTok ve Instagram finans gündemini tarar. AutoMod duyuruları, silinmiş gönderiler ve 8 yorum altı ölü başlıklar elenir.</p>
+          <p>Direkt video yap sekmesinde doğrudan kendi videonu çekebileceğin ham itiraflar, şirket tuzakları ve ham guru videoları yer alır. İlham ve klipler sekmesinde ise içinden tek bir klip veya fikir çıkarabileceğin uzun derleme videoları toplanır.</p>
         </div>
 
-        <div class="help-card">
-          <h3>Telefonuna Uygulama Gibi Ekle</h3>
-          <p><b>iPhone (Safari):</b> Alt ortadaki <b>Paylaş</b> butonuna bas &rarr; <b>"Ana Ekrana Ekle"</b>.</p>
-          <p><b>Android (Chrome):</b> Sağ üst <b>⋮</b> menüsü &rarr; <b>"Ana ekrana ekle"</b>.</p>
-          <p>Bilgisayarın kapalıyken bile telefondan tek dokunuşla açabilir, beğendiğin konuları kaydedip kendi İngilizce senaryonu telefonundan yazabilirsin.</p>
+        <div>
+          <h2>Telefona uygulama gibi ekle</h2>
+          <p>iPhone (Safari): Alt ortadaki Paylaş simgesine dokun, ardından Ana Ekrana Ekle seçeneğini seç.</p>
+          <p>Android (Chrome): Sağ üst menüden Ana ekrana ekle seçeneğine dokun. Bilgisayarın kapalıyken bile telefondan güncel listeyi açıp not alabilirsin.</p>
         </div>
 
-        <div class="help-card">
-          <h3>Doğrudan Canlı Kaynaklar</h3>
-          <div class="link-list">
-            <a class="ext-link" target="_blank" href="https://www.tiktok.com/search?q=%23fintok%20debt%20OR%20budget"><span>TikTok #FinTok Trendleri</span><span>↗</span></a>
-            <a class="ext-link" target="_blank" href="https://www.tiktok.com/search?q=fake%20finance%20guru"><span>TikTok Sahte Gurular</span><span>↗</span></a>
-            <a class="ext-link" target="_blank" href="https://www.instagram.com/explore/tags/fintok/"><span>Instagram #FinTok Reels</span><span>↗</span></a>
-            <a class="ext-link" target="_blank" href="https://www.reddit.com/r/CalebHammer/top/?t=week"><span>r/CalebHammer (Bu Hafta)</span><span>↗</span></a>
-            <a class="ext-link" target="_blank" href="https://www.reddit.com/r/MiddleClassFinance/top/?t=week"><span>r/MiddleClassFinance Top</span><span>↗</span></a>
-            <a class="ext-link" target="_blank" href="https://x.com/search?q=paycheck%20to%20paycheck%20doordash%20min_faves%3A500&f=top"><span>X (Twitter) Para Kavgaları</span><span>↗</span></a>
-          </div>
+        <div>
+          <h2>Doğrudan platform bağlantıları</h2>
+          <ul class="plain-links">
+            <li><a target="_blank" rel="noopener" href="https://www.tiktok.com/search?q=%23fintok%20debt%20OR%20budget"><span>TikTok #fintok borç ve bütçe</span><span>Aç ↗</span></a></li>
+            <li><a target="_blank" rel="noopener" href="https://www.tiktok.com/search?q=fake%20finance%20guru"><span>TikTok sahte finans guruları</span><span>Aç ↗</span></a></li>
+            <li><a target="_blank" rel="noopener" href="https://www.instagram.com/explore/tags/fintok/"><span>Instagram #fintok Reels</span><span>Aç ↗</span></a></li>
+            <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/Debt/top/?t=week"><span>Reddit r/Debt haftanın en iyileri</span><span>Aç ↗</span></a></li>
+            <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/MiddleClassFinance/top/?t=week"><span>Reddit r/MiddleClassFinance Top</span><span>Aç ↗</span></a></li>
+            <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/EndTipping/top/?t=week"><span>Reddit r/EndTipping Top</span><span>Aç ↗</span></a></li>
+            <li><a target="_blank" rel="noopener" href="https://x.com/search?q=paycheck%20to%20paycheck%20doordash%20min_faves%3A500&f=top"><span>X (Twitter) maaş ve harcama kavgaları</span><span>Aç ↗</span></a></li>
+          </ul>
         </div>
       </div>
     `;
   }
 
-  function render() {
+  function renderAll(autoSelectFirst = false) {
     persistSaved();
-    if (state.view === 'help') return renderHelpView();
+    if (state.view === 'help') return renderGuide();
 
-    let list = state.view === 'saved' ? [...state.saved] : [...state.items];
-
-    if (state.view === 'inspo') {
-      list = list.filter(i => i.category === 'inspo');
-    } else if (state.view !== 'saved') {
-      list = list.filter(i => i.category !== 'inspo');
-      if (state.filter.startsWith('plat:')) {
-        const p = state.filter.split(':')[1];
-        list = list.filter(i => i.platform === p);
-      } else if (state.filter.startsWith('cat:')) {
-        const c = state.filter.split(':')[1];
-        list = list.filter(i => i.category === c);
-      }
-      if (state.view === 'hot') {
-        list = list.filter(i => i.comments_count >= 15 || i.debate_ratio >= 30 || i.roast_score >= 70);
-      }
-    }
-
-    list.sort((a, b) => (b[state.sort] || 0) - (a[state.sort] || 0));
+    const list = getFilteredList();
+    const viewLabels = {
+      discover: `${list.length} doğrudan video konusu`,
+      inspo: `${list.length} ilham ve klip kaynağı`,
+      hot: `${list.length} yüksek tartışmalı konu`,
+      saved: `${list.length} kayıtlı konu`
+    };
+    statusSummary.textContent = `${viewLabels[state.view] || list.length + ' konu'} · ${timeAgo(state.updatedAt)}`;
+    document.getElementById('streamHint').textContent = state.view === 'inspo'
+      ? 'İçinden 10 saniyelik klip veya yorum fikri çıkar'
+      : '3 yön ve üst yorumları görmek için tıkla';
 
     if (!list.length) {
-      feedGrid.innerHTML = `<div class="empty">${state.view === 'saved' ? 'Henüz konu seçmedin. Herhangi bir kartta "Kaydet"e dokun veya içine girip yön seç.' : 'Bu filtrede konu bulunamadı.'}</div>`;
+      storyList.innerHTML = `<div class="empty-note">${state.view === 'saved' ? 'Henüz konu kaydetmedin. Bir konuyu açıp Kaydet dediğinde burada toplanır.' : 'Bu filtrede sonuç bulunamadı.'}</div>`;
+      deskContent.innerHTML = `<div class="empty-note">Görüntülenecek konu seçili değil.</div>`;
       return;
     }
 
-    feedGrid.innerHTML = list.map(it => {
+    if (autoSelectFirst || !state.selectedId || !list.some(i => i.id === state.selectedId)) {
+      state.selectedId = list[0].id;
+    }
+
+    storyList.innerHTML = list.map(it => {
+      const active = it.id === state.selectedId;
       const savedFlag = isSaved(it.id);
-      const dirs = defaultDirections(it);
+      const dirs = getDirections(it);
       const firstDir = dirs[0];
-      const cmtCountText = it.comments_count ? `💬 <b>${fmtNum(it.comments_count)}</b> yorum` : (it.top_comments && it.top_comments.length ? `💬 <b>${it.top_comments.length}</b> üst yorum` : '');
-      const statsHtml = [
-        cmtCountText,
-        it.platform === 'reddit' ? `▲ <b>${fmtNum(it.likes)}</b>` : (it.views ? `▶ <b>${fmtNum(it.views)}</b> izlenme` : ''),
-        (it.platform === 'reddit' && it.debate_ratio >= 40) ? `🔥 <b>%${Math.round(it.debate_ratio)}</b> tartışma` : '',
-        `<span>${esc(it.age_label)}</span>`
-      ].filter(Boolean).join('');
+
+      const parts = [
+        `<span class="meta-source">${esc(platName(it.platform))}</span>`,
+        `<span>${esc(it.source)}</span>`,
+        it.platform === 'reddit' ? `<span>${fmtNum(it.comments_count)} yorum</span>` : (it.views ? `<span>${fmtNum(it.views)} izlenme</span>` : ''),
+        (it.platform === 'reddit' && it.debate_ratio >= 45) ? `<span>%${Math.round(it.debate_ratio)} tartışma</span>` : '',
+        `<span class="meta-score">${it.roast_score} puan</span>`,
+        savedFlag ? `<span class="meta-saved">Kayıtlı</span>` : ''
+      ].filter(Boolean).join(' · ');
 
       return `
-        <article class="card ${savedFlag ? 'is-saved' : ''}" onclick="openModal('${esc(it.id)}')">
-          ${it.thumbnail ? `<img class="card-thumb" src="${esc(it.thumbnail)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ''}
-          <div class="card-inner">
-            <div class="card-head">
-              <div class="meta-left">
-                <span class="plat-tag pt-${esc(it.platform)}">${esc(it.platform)}</span>
-                <span class="sub-name">${esc(it.source)} &bull; ${esc(it.category_label)}</span>
-              </div>
-              <span class="score-chip">${it.roast_score} / 100</span>
-            </div>
-
-            <h3 class="card-title">${esc(it.title)}</h3>
-            ${it.snippet ? `<p class="card-summary">${esc(it.snippet)}</p>` : ''}
-
-            <div class="dir-preview">
-              <div class="dir-preview-lbl">
-                <span>Önerilen Yön: ${esc(firstDir.title)}</span>
-                <span>+2 Yön Daha</span>
-              </div>
-              <div class="dir-preview-text">${esc(firstDir.desc)}</div>
-            </div>
-
-            <div class="card-stats">${statsHtml}</div>
-
-            <div class="card-footer">
-              <button class="btn-open" onclick="openModal('${esc(it.id)}'); event.stopPropagation();">İncele &amp; 3 Yönü Gör &rarr;</button>
-              <button class="btn-save ${savedFlag ? 'saved' : ''}" onclick="toggleSave('${esc(it.id)}', event)">${savedFlag ? '✓ Seçildi' : 'Kaydet'}</button>
-            </div>
+        <article class="story-row ${active ? 'selected' : ''}" onclick="selectStory('${esc(it.id)}', true)">
+          <div class="story-main">
+            <div class="meta-line">${parts}</div>
+            <h3 class="story-title">${esc(it.title)}</h3>
+            ${it.snippet ? `<p class="story-excerpt">${esc(it.snippet)}</p>` : ''}
+            <div class="story-angle-hint"><strong>Yön:</strong> ${esc(firstDir.title)} (+2 yön)</div>
           </div>
+          ${it.thumbnail ? `<img class="story-thumb" src="${esc(it.thumbnail)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ''}
         </article>
       `;
     }).join('');
+
+    renderDesk(state.selectedId);
+  }
+
+  async function selectStory(id, openOnMobile = false) {
+    state.selectedId = id;
+    document.querySelectorAll('.story-row').forEach(el => {
+      el.classList.toggle('selected', el.getAttribute('onclick') === `selectStory('${id}', true)`);
+    });
+    if (openOnMobile && window.innerWidth <= 960) {
+      deskCol.classList.add('mobile-open');
+      document.body.style.overflow = 'hidden';
+    }
+    await renderDesk(id);
+  }
+
+  function closeMobileDesk() {
+    deskCol.classList.remove('mobile-open');
+    document.body.style.overflow = '';
   }
 
   async function fetchComments(it) {
@@ -1277,93 +1120,145 @@
     return it.top_comments || [];
   }
 
-  async function openModal(id) {
+  async function renderDesk(id) {
     const it = findItem(id);
     if (!it) return;
-    state.activeId = id;
     const savedObj = state.saved.find(s => s.id === id);
     const savedFlag = Boolean(savedObj);
-    const chosenIdx = savedObj ? (savedObj.chosen_dir ?? -1) : (it.chosen_dir ?? -1);
-    const dirs = defaultDirections(it);
-
-    document.getElementById('sheetMeta').innerHTML = `
-      <span class="plat-tag pt-${esc(it.platform)}">${esc(it.platform)}</span>
-      <span class="sub-name">${esc(it.source)} &bull; Skor ${it.roast_score}/100</span>
-    `;
-    document.getElementById('sheetTitle').textContent = it.title;
-
+    const chosenDir = savedObj ? (savedObj.chosen_dir ?? 0) : (it.chosen_dir ?? 0);
+    const dirs = getDirections(it);
     const fullText = it.full_text || it.snippet || '';
-    document.getElementById('sheetBody').innerHTML = `
-      <div>
-        <div class="sec-label">1. Video Yönü Seç (3 Farklı Açı Önerisi)</div>
-        <div class="dir-stack">
-          ${dirs.map((d, i) => `
-            <div class="dir-card ${chosenIdx === i ? 'chosen' : ''}" onclick="selectDirection('${esc(it.id)}', ${i})">
-              <div class="dir-top">
-                <span class="dir-badge">${esc(d.badge)}</span>
-                <span class="dir-state" style="font-size:11.5px; font-weight:700; color:${chosenIdx === i ? 'var(--green)' : 'var(--ink-3)'}">${chosenIdx === i ? '✓ Seçilen Yön' : 'Seç'}</span>
+
+    document.getElementById('mobileDeskSource').textContent = `${platName(it.platform)} · ${it.source}`;
+
+    const statLine = [
+      `<span class="meta-source">${esc(platName(it.platform))}</span>`,
+      `<span>${esc(it.source)}</span>`,
+      `<span>${esc(it.category_label)}</span>`,
+      `<span class="meta-score">${it.roast_score} puan</span>`,
+      it.platform === 'reddit' ? `<span>${fmtNum(it.comments_count)} yorum</span>` : (it.views ? `<span>${fmtNum(it.views)} izlenme</span>` : '')
+    ].filter(Boolean).join(' · ');
+
+    deskContent.innerHTML = `
+      <div class="desk-header">
+        <div class="meta-line">${statLine}</div>
+        <h1 class="desk-title">${esc(it.title)}</h1>
+        <div class="desk-actions">
+          <a class="primary-cta" href="${esc(it.url)}" target="_blank" rel="noopener">Orijinal gönderiyi aç ↗</a>
+          <button class="text-action ${savedFlag ? '' : 'muted'}" style="${savedFlag ? 'color:var(--saved)' : ''}" onclick="toggleSave('${esc(it.id)}')">${savedFlag ? '✓ Seçtiklerimde' : 'Kaydet'}</button>
+          <button class="text-action muted" onclick="copyBrief('${esc(it.id)}')">Ham veriyi kopyala</button>
+        </div>
+      </div>
+
+      <div class="desk-section">
+        <h2 class="desk-h2">${it.category === 'inspo' ? 'Bu kaynaktan nasıl fikir çıkarırsın?' : 'Video yönü seç (3 öneri)'}</h2>
+        <div class="dir-list">
+          ${dirs.map((d, idx) => `
+            <div class="dir-option ${chosenDir === idx ? 'active' : ''}" onclick="chooseDirection('${esc(it.id)}', ${idx})">
+              <div class="radio-dot"></div>
+              <div>
+                <div class="dir-name">${esc(d.title)}</div>
+                <div class="dir-desc">${esc(d.desc)}</div>
               </div>
-              <div class="dir-title">${esc(d.title)}</div>
-              <div class="dir-desc">${esc(d.desc)}</div>
             </div>
           `).join('')}
         </div>
       </div>
 
-      ${fullText ? `<div><div class="sec-label">2. Orijinal Gönderi Özeti</div><div class="story-box">${esc(fullText)}</div></div>` : ''}
+      ${(it.thumbnail || fullText) ? `
+      <div class="desk-section">
+        <h2 class="desk-h2">Konunun özeti</h2>
+        ${it.thumbnail ? `<img class="desk-media" src="${esc(it.thumbnail)}" alt="" onerror="this.style.display='none'" />` : ''}
+        ${fullText ? `<p class="story-full">${esc(fullText)}</p>` : ''}
+      </div>` : ''}
 
-      <div>
-        <div class="sec-label">3. En Çok Beğeni Alan Yorumlar (Hazır Espri / Tartışma Kaynağı)</div>
-        <div class="cmt-list" id="sheetComments">
-          <div style="font-size:13px; color:var(--ink-3);">Yorumlar yükleniyor…</div>
+      <div class="desk-section">
+        <h2 class="desk-h2">En çok beğeni alan yorumlar</h2>
+        <div class="comment-list" id="deskComments">
+          <p class="story-full">Yorumlar yükleniyor...</p>
         </div>
       </div>
 
-      <div>
-        <div class="sec-label">4. Kendi İngilizce Metnin / Notun (Otomatik Kaydolur)</div>
-        <textarea class="writer-box" placeholder="Seçtiğin yöne göre kendi İngilizce giriş cümleni ve notlarını buraya yaz…" oninput="updateNote('${esc(it.id)}', this.value)">${esc((savedObj && savedObj.user_note) || '')}</textarea>
+      <div class="desk-section">
+        <h2 class="desk-h2">Kendi İngilizce metnin ve notların</h2>
+        <textarea class="script-input" placeholder="Seçtiğin yöne göre kendi giriş cümleni ve notlarını buraya yaz (otomatik kaydolur)..." oninput="saveNote('${esc(it.id)}', this.value)">${esc((savedObj && savedObj.user_note) || '')}</textarea>
       </div>
     `;
 
-    document.getElementById('sheetFoot').innerHTML = `
-      <button class="foot-sec" onclick="toggleSave('${esc(it.id)}')">${savedFlag ? '✓ Seçildi' : 'Kaydet'}</button>
-      <button class="foot-sec" onclick="copyBrief('${esc(it.id)}')">Veriyi Kopyala</button>
-      <a class="foot-primary" href="${esc(it.url)}" target="_blank" rel="noopener">Orijinal Gönderiyi Aç ↗</a>
-    `;
-
-    document.getElementById('backdrop').classList.add('open');
-    document.body.style.overflow = 'hidden';
-
     const cmts = await fetchComments(it);
-    const box = document.getElementById('sheetComments');
+    if (state.selectedId !== id) return;
+    const box = document.getElementById('deskComments');
     if (!box) return;
     if (cmts && cmts.length) {
       box.innerHTML = cmts.map(c => `
-        <div class="cmt-card">
-          <div class="cmt-meta"><span>${esc(c.author)}</span><b>▲ ${fmtNum(c.likes)} beğeni</b></div>
-          <div>${esc(c.body)}</div>
+        <div class="comment-row">
+          <div class="comment-meta"><strong>${esc(c.author)}</strong> · ${fmtNum(c.likes)} beğeni</div>
+          <div class="comment-text">${esc(c.body)}</div>
         </div>
       `).join('');
     } else {
-      box.innerHTML = `<div style="font-size:13px; color:var(--ink-3);">Bu linkin yorumları harici sitede — alttaki "Orijinal Gönderiyi Aç" butonundan direkt bakabilirsin.</div>`;
+      box.innerHTML = `<p class="story-full">Bu bağlantının yorumları doğrudan kaynak sayfada yer alıyor. Yukarıdaki Orijinal gönderiyi aç bağlantısından inceleyebilirsin.</p>`;
     }
   }
 
-  function closeModal(evt) {
-    if (evt && evt.target !== document.getElementById('backdrop')) return;
-    document.getElementById('backdrop').classList.remove('open');
-    document.body.style.overflow = '';
-    state.activeId = null;
+  function chooseDirection(id, idx) {
+    const it = findItem(id);
+    if (!it) return;
+    it.chosen_dir = idx;
+    let savedObj = state.saved.find(s => s.id === id);
+    if (!savedObj) {
+      savedObj = { ...it, saved_at: Date.now(), user_note: '', chosen_dir: idx };
+      state.saved.unshift(savedObj);
+    } else {
+      savedObj.chosen_dir = idx;
+    }
+    persistSaved();
+    document.querySelectorAll('.dir-option').forEach((el, i) => {
+      el.classList.toggle('active', i === idx);
+    });
+    showToast(`Yön ${idx + 1} seçildi`);
+  }
+
+  function toggleSave(id) {
+    const it = findItem(id);
+    if (!it) return;
+    if (isSaved(id)) {
+      state.saved = state.saved.filter(s => s.id !== id);
+      showToast('Seçtiklerimden çıkarıldı');
+      if (IS_LOCAL_API) fetch('/api/saved/' + encodeURIComponent(id), { method: 'DELETE' }).catch(() => {});
+    } else {
+      const copy = { ...it, saved_at: Date.now(), user_note: it.user_note || '', chosen_dir: it.chosen_dir ?? 0 };
+      state.saved.unshift(copy);
+      showToast('Seçtiklerime kaydedildi');
+      if (IS_LOCAL_API) fetch('/api/saved', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ item: copy }) }).catch(() => {});
+    }
+    persistSaved();
+    renderAll(false);
+  }
+
+  function saveNote(id, text) {
+    let savedObj = state.saved.find(s => s.id === id);
+    const it = findItem(id);
+    if (!savedObj && it) {
+      savedObj = { ...it, saved_at: Date.now(), user_note: text, chosen_dir: it.chosen_dir ?? 0 };
+      state.saved.unshift(savedObj);
+    } else if (savedObj) {
+      savedObj.user_note = text;
+    }
+    persistSaved();
+    if (IS_LOCAL_API && savedObj) {
+      fetch('/api/saved', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ item: savedObj }) }).catch(() => {});
+    }
   }
 
   function copyBrief(id) {
     const it = findItem(id);
     if (!it) return;
-    const dirs = defaultDirections(it);
+    const dirs = getDirections(it);
     const chosen = dirs[it.chosen_dir ?? 0] || dirs[0];
     const cmts = (it.top_comments || []).map(c => `- (${c.likes} likes) ${c.body}`).join('\n');
-    const txt = `[${it.platform.toUpperCase()} | ${it.source}]\nTITLE: ${it.title}\nANGLE: ${chosen.title} — ${chosen.desc}\nSUMMARY: ${it.full_text || it.snippet}\nURL: ${it.url}\n${cmts ? '\nTOP COMMENTS:\n' + cmts : ''}`;
-    navigator.clipboard.writeText(txt).then(() => showToast('Kopyalandı ✓'));
+    const txt = `[${platName(it.platform)} | ${it.source}]\nTITLE: ${it.title}\nDIRECTION: ${chosen.title} (${chosen.desc})\nSUMMARY: ${it.full_text || it.snippet}\nURL: ${it.url}\n${cmts ? '\nTOP COMMENTS:\n' + cmts : ''}`;
+    navigator.clipboard.writeText(txt).then(() => showToast('Kopyalandı'));
   }
 
   async function loadFeed() {
@@ -1381,40 +1276,41 @@
         data = await res.json();
       }
       state.items = data.items || [];
-      liveMeta.textContent = `${state.items.length} konu · ${timeAgo(data.updated_at)}`;
-      render();
+      state.updatedAt = data.updated_at;
+      renderAll(true);
     } catch {
-      feedGrid.innerHTML = `<div class="empty">Veri yüklenemedi. Sağ üstten "Yenile"ye bas.</div>`;
+      storyList.innerHTML = `<div class="empty-note">Veri yüklenemedi. Sağ üstten Yenile bağlantısına tıkla.</div>`;
     }
   }
 
   async function refreshLive() {
-    refreshBtn.classList.add('spinning');
-    liveMeta.textContent = 'Güncelleniyor…';
+    refreshBtn.textContent = 'Taranıyor...';
+    refreshBtn.disabled = true;
     try {
       if (IS_LOCAL_API) {
         const res = await fetch('/api/refresh?days=7', { method: 'POST' });
         const data = await res.json();
         state.items = data.items || [];
-        liveMeta.textContent = `${state.items.length} konu · Az önce güncellendi`;
-        showToast('Tüm platformlar yenilendi ✓');
+        state.updatedAt = data.updated_at;
+        showToast('Tüm platformlar güncellendi');
       } else {
         const res = await fetch('./feed.json?t=' + Date.now());
         const data = await res.json();
         state.items = data.items || [];
-        liveMeta.textContent = `${state.items.length} konu · ${timeAgo(data.updated_at)}`;
-        showToast('Liste güncellendi ✓');
+        state.updatedAt = data.updated_at;
+        showToast('Liste güncellendi');
       }
-      render();
+      renderAll(true);
     } finally {
-      refreshBtn.classList.remove('spinning');
+      refreshBtn.textContent = 'Yenile';
+      refreshBtn.disabled = false;
     }
   }
 
   async function runSearch() {
     const q = searchInput.value.trim();
     if (!q) return loadFeed();
-    liveMeta.textContent = `"${q}" aranıyor…`;
+    statusSummary.textContent = `"${q}" aranıyor...`;
     if (IS_LOCAL_API) {
       const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&days=30`);
       const data = await res.json();
@@ -1444,7 +1340,6 @@
             debate_ratio: Math.min(999, Math.round(((p.num_comments || 0) / Math.max(p.score || 1, 1)) * 100)),
             roast_score: Math.min(95, Math.max(45, Math.round(Math.log10((p.num_comments || 1) + 1) * 28))),
             created_ts: Number(p.created_utc || Date.now() / 1000),
-            age_label: 'Canlı',
             top_comments: []
           }));
           const seen = new Set(localHits.map(x => x.id));
@@ -1456,14 +1351,36 @@
         state.items = localHits;
       }
     }
-    liveMeta.textContent = `"${q}" · ${state.items.length} sonuç`;
-    switchView('discover');
+    state.view = 'discover';
+    state.plat = 'all';
+    state.cat = 'all';
+    catSelect.value = 'all';
+    document.querySelectorAll('#platSeg button').forEach(b => b.classList.toggle('active', b.dataset.plat === 'all'));
+    renderAll(true);
   }
 
+  document.getElementById('deskNav').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (b) switchView(b.dataset.view);
+  });
+  document.getElementById('mobileNav').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (b) switchView(b.dataset.view);
+  });
+  document.getElementById('platSeg').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    state.plat = b.dataset.plat;
+    document.querySelectorAll('#platSeg button').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    renderAll(true);
+  });
+  catSelect.addEventListener('change', () => { state.cat = catSelect.value; renderAll(true); });
+  sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; renderAll(true); });
   refreshBtn.addEventListener('click', refreshLive);
-  document.getElementById('searchRunBtn').addEventListener('click', runSearch);
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
   searchInput.addEventListener('keydown', e => { if (e.key === 'Enter') runSearch(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileDesk(); });
 
   loadFeed();
 </script>
