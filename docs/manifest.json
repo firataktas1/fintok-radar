@@ -1,0 +1,17 @@
+{
+  "name": "FinRoast — İçerik & Yön Rehberi",
+  "short_name": "FinRoast",
+  "description": "Güncel İngilizce finans konuları, 3 farklı video yönü önerisi ve en çok beğeni alan yorumlar.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F7F5",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

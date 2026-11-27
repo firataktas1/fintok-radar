@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#FFFFFF" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="FinRoast" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" type="image/svg+xml" href="icon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<title>FinRoast — İçerik &amp; Yön Rehberi</title>
+<style>
+  :root {
+    --bg: #F6F7F9;
+    --surface: #FFFFFF;
+    --surface-soft: #F8FAFC;
+    --border: #E5E7EB;
+    --border-strong: #CBD5E1;
+    --ink: #0F172A;
+    --ink-2: #475569;
+    --ink-3: #64748B;
+    --primary: #4F46E5;
+    --primary-soft: #EEF2FF;
+    --primary-border: #C7D2FE;
+    --hot: #EA580C;
+    --hot-soft: #FFF7ED;
+    --hot-border: #FED7AA;
+    --green: #059669;
+    --green-soft: #ECFDF5;
+    --green-border: #A7F3D0;
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07);
+    --radius: 16px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    min-height: 100vh;
+    padding-bottom: 90px;
+  }
+
+  /* Clean Bright Top Navigation */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .header-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 13px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+  }
+  .logo-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4F46E5, #6366F1);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+  }
+  .brand-name {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .brand-sub {
+    font-size: 11.5px;
+    color: var(--ink-3);
+    font-weight: 500;
+  }
+
+  .desk-nav {
+    display: flex;
+    gap: 4px;
+    background: var(--bg);
+    padding: 4px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .desk-nav button {
+    border: none;
+    background: transparent;
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.15s;
+  }
+  .desk-nav button:hover { color: var(--ink); }
+  .desk-nav button.active {
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: var(--shadow-sm);
+  }
+  .badge-count {
+    font-size: 11px;
+    font-weight: 700;
+    background: var(--primary);
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 99px;
+  }
+
+  .head-btns {
+    display: flex;
+    gap: 8px;
+  }
+  .btn-soft {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.15s;
+  }
+  .btn-soft:hover { border-color: var(--border-strong); color: var(--ink); }
+  .btn-soft.spinning svg { animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Expandable Search Bar */
+  .search-bar-wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 20px 14px;
+    display: none;
+  }
+  .search-bar-wrap.open { display: block; }
+  .search-form {
+    display: flex;
+    gap: 8px;
+    background: var(--bg);
+    border: 1.5px solid var(--primary-border);
+    border-radius: 12px;
+    padding: 5px 6px 5px 14px;
+  }
+  .search-form input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    outline: none;
+  }
+  .search-form button {
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+
+  /* Page Wrapper */
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 18px 20px 30px;
+  }
+
+  /* Clear 3-Step Guide Banner (Solves "Baktığımda ne yapacağımı anlamıyorum") */
+  .guide-banner {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow-sm);
+  }
+  .guide-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 11px;
+  }
+  .guide-title {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .guide-hide {
+    border: none;
+    background: transparent;
+    color: var(--ink-3);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .guide-hide:hover { color: var(--ink); }
+  .steps-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .step-box {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 11px 13px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .step-num {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .step-box strong {
+    display: block;
+    font-size: 13px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .step-box p {
+    font-size: 12px;
+    color: var(--ink-2);
+    line-height: 1.4;
+  }
+
+  /* Clean Filter Bar */
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .chips {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+    max-width: 100%;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 99px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .chip:hover { border-color: var(--border-strong); color: var(--ink); }
+  .chip.active {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #fff;
+  }
+
+  .sort-select {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+  }
+
+  /* Airy Readable Feed Grid */
+  .feed-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    cursor: pointer;
+  }
+  .card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-border);
+    transform: translateY(-2px);
+  }
+  .card.is-saved {
+    border-color: var(--green-border);
+  }
+
+  .card-thumb {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    background: #E2E8F0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .card-inner {
+    padding: 18px 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    flex: 1;
+  }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .meta-left {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+  }
+  .plat-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+  }
+  .pt-reddit { background: #FFF1EB; color: #C2410C; }
+  .pt-youtube { background: #FEF2F2; color: #DC2626; }
+  .pt-tiktok { background: #F0FDFA; color: #0F766E; }
+  .pt-instagram { background: #FDF2F8; color: #BE185D; }
+
+  .sub-name {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-3);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .score-chip {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 99px;
+    background: var(--hot-soft);
+    color: var(--hot);
+    border: 1px solid var(--hot-border);
+    flex-shrink: 0;
+  }
+
+  .card-title {
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.35;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--ink-2);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Direction Preview right on every card */
+  .dir-preview {
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    border-radius: 11px;
+    padding: 10px 12px;
+  }
+  .dir-preview-lbl {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 2px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .dir-preview-text {
+    font-size: 12.5px;
+    color: #1E1B4B;
+    font-weight: 500;
+    line-height: 1.42;
+  }
+
+  .card-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12.5px;
+    color: var(--ink-3);
+    font-weight: 600;
+  }
+  .card-stats b { color: var(--ink); }
+
+  .card-footer {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .btn-open {
+    flex: 1;
+    border: none;
+    background: var(--ink);
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.15s;
+  }
+  .btn-open:hover { background: var(--primary); }
+  .btn-save {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .btn-save:hover { border-color: var(--ink); color: var(--ink); }
+  .btn-save.saved {
+    background: var(--green-soft);
+    border-color: var(--green-border);
+    color: var(--green);
+  }
+
+  /* Spacious Light Detail Sheet / Modal */
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(15, 23, 42, 0.48);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .backdrop.open { display: flex; }
+  .sheet {
+    width: 100%;
+    max-width: 720px;
+    max-height: 90vh;
+    background: var(--surface);
+    border-radius: 22px 22px 0 0;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    animation: rise 0.2s ease;
+  }
+  @media (min-width: 740px) {
+    .backdrop { align-items: center; padding: 24px; }
+    .sheet { border-radius: 20px; max-height: 86vh; }
+  }
+  @keyframes rise {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  .sheet-head {
+    padding: 18px 22px 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .close-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .sheet-body {
+    padding: 20px 22px 26px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .sec-label {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+    margin-bottom: 9px;
+  }
+
+  /* 3 Direction Suggestion Cards inside Modal */
+  .dir-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .dir-card {
+    border: 1.5px solid var(--border);
+    background: var(--surface-soft);
+    border-radius: 13px;
+    padding: 13px 15px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .dir-card:hover {
+    border-color: var(--primary-border);
+    background: var(--primary-soft);
+  }
+  .dir-card.chosen {
+    border-color: var(--green);
+    background: var(--green-soft);
+  }
+  .dir-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+  }
+  .dir-badge {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .dir-card.chosen .dir-badge { color: var(--green); }
+  .dir-title {
+    font-size: 14.5px;
+    font-weight: 800;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+  .dir-desc {
+    font-size: 13px;
+    color: var(--ink-2);
+    line-height: 1.48;
+  }
+
+  /* Original Story Box */
+  .story-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 15px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+    line-height: 1.58;
+  }
+
+  /* Top Comments */
+  .cmt-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .cmt-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--hot);
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 13.2px;
+    color: var(--ink);
+    line-height: 1.48;
+  }
+  .cmt-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--ink-3);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .cmt-meta b { color: var(--hot); }
+
+  /* Script / Note Pad */
+  .writer-box {
+    width: 100%;
+    min-height: 105px;
+    border: 1.5px solid var(--border-strong);
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    background: var(--surface);
+    resize: vertical;
+    outline: none;
+  }
+  .writer-box:focus { border-color: var(--primary); }
+
+  .sheet-foot {
+    padding: 13px 22px calc(15px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .foot-primary {
+    flex: 1;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 11px 16px;
+    border-radius: 11px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .foot-sec {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 11px 15px;
+    border-radius: 11px;
+    cursor: pointer;
+  }
+
+  /* Sources / Help Page */
+  .help-grid {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+  }
+  .help-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .help-card h3 { font-size: 15.5px; font-weight: 800; color: var(--ink); }
+  .help-card p { font-size: 13.2px; color: var(--ink-2); }
+  .link-list { display: flex; flex-direction: column; gap: 7px; }
+  .ext-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 13px;
+    border-radius: 10px;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .ext-link:hover { border-color: var(--primary); color: var(--primary); }
+
+  /* Mobile Bottom Bar */
+  .mobile-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid var(--border);
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .m-btn {
+    border: none;
+    background: transparent;
+    color: var(--ink-3);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 0;
+    cursor: pointer;
+    position: relative;
+  }
+  .m-btn.active { color: var(--primary); }
+  .m-btn svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; }
+  .m-badge {
+    position: absolute;
+    top: 1px;
+    right: 22%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 9.5px;
+    padding: 0 5px;
+    border-radius: 99px;
+  }
+
+  .empty {
+    grid-column: 1 / -1;
+    background: var(--surface);
+    border: 1.5px dashed var(--border-strong);
+    border-radius: var(--radius);
+    padding: 50px 20px;
+    text-align: center;
+    color: var(--ink-2);
+    font-size: 14px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 84px;
+    left: 50%;
+    transform: translateX(-50%) translateY(14px);
+    background: var(--ink);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 99px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.2s;
+    z-index: 200;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  @media (max-width: 780px) {
+    .desk-nav { display: none; }
+    .mobile-bar { display: grid; }
+    .steps-row { grid-template-columns: 1fr; gap: 8px; }
+    .feed-grid { grid-template-columns: 1fr; gap: 14px; }
+    .wrap { padding: 14px 14px 28px; }
+    .header-inner { padding: 11px 14px; }
+    .btn-label { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand" onclick="switchView('discover')">
+      <div class="logo-badge">F</div>
+      <div>
+        <div class="brand-name">FinRoast</div>
+        <div class="brand-sub" id="liveMeta">Güncel konular yükleniyor…</div>
+      </div>
+    </div>
+
+    <nav class="desk-nav" id="deskNav">
+      <button class="active" data-view="discover">Konular</button>
+      <button data-view="hot">En Kavgalı</button>
+      <button data-view="saved">Seçtiklerim <span class="badge-count" id="deskBadge" style="display:none">0</span></button>
+      <button data-view="help">Nasıl Çalışır?</button>
+    </nav>
+
+    <div class="head-btns">
+      <button class="btn-soft" id="searchToggleBtn" title="Konu Ara">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <span class="btn-label">Ara</span>
+      </button>
+      <button class="btn-soft" id="refreshBtn" title="Listeyi Yenile">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        <span class="btn-label">Yenile</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="search-bar-wrap" id="searchWrap">
+    <div class="search-form">
+      <input id="searchInput" type="search" placeholder="İngilizce konu ara (ör: Klarna, DoorDash, debt, guru)…" />
+      <button id="searchRunBtn">Ara</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- Clear 3-Step Guide -->
+  <section class="guide-banner" id="guideBanner">
+    <div class="guide-top">
+      <div class="guide-title">Burada Ne Yapacaksın? (3 Basit Adım)</div>
+      <button class="guide-hide" onclick="hideGuide()">Gizle ✕</button>
+    </div>
+    <div class="steps-row">
+      <div class="step-box">
+        <div class="step-num">1</div>
+        <div>
+          <strong>Konu Seç</strong>
+          <p>En çok yorum ve kavga çıkaran İngilizce finans başlıklarına göz at, ilgini çekene tıkla.</p>
+        </div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">2</div>
+        <div>
+          <strong>Yönünü &amp; Yorumları Gör</strong>
+          <p>Kartı açınca o konuya özel <b>3 video yönü önerisi</b> ve <b>en beğenilen yorumlar</b> önüne gelir.</p>
+        </div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">3</div>
+        <div>
+          <strong>Kendi Metnini Yaz</strong>
+          <p>Beğendiğin yönü seç, alttaki kutuya kendi İngilizce cümlelerini yazıp <b>Seçtiklerim</b>'e kaydet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple Filter Toolbar -->
+  <div class="toolbar" id="toolbar">
+    <div class="chips" id="chipBar">
+      <button class="chip active" data-filter="all">Tümü</button>
+      <button class="chip" data-filter="plat:reddit">Reddit</button>
+      <button class="chip" data-filter="plat:youtube">YouTube</button>
+      <button class="chip" data-filter="plat:tiktok">TikTok</button>
+      <button class="chip" data-filter="plat:instagram">Instagram</button>
+      <button class="chip" data-filter="cat:budget">Bütçe &amp; Borç</button>
+      <button class="chip" data-filter="cat:gurus">Sahte Gurular</button>
+      <button class="chip" data-filter="cat:traps">Şirket Tuzakları</button>
+    </div>
+    <select class="sort-select" id="sortSelect" aria-label="Sırala">
+      <option value="roast_score">En Güçlü Konular</option>
+      <option value="comments_count">En Çok Yorum</option>
+      <option value="debate_ratio">En Kavgalı (%)</option>
+      <option value="created_ts">En Yeni</option>
+    </select>
+  </div>
+
+  <!-- Main Feed -->
+  <main class="feed-grid" id="feedGrid">
+    <div class="empty">Güncel finans konuları yükleniyor…</div>
+  </main>
+</div>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="mobile-bar" id="mobileBar">
+  <button class="m-btn active" data-view="discover">
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    Konular
+  </button>
+  <button class="m-btn" data-view="hot">
+    <svg viewBox="0 0 24 24"><path d="M12 2c-3 4-6 7-6 11a6 6 0 0 0 12 0c0-3-1.5-5-3-7-.5 1.8-1.5 2.5-2.5 3 .8-2.5.8-4.5-.5-7z"/></svg>
+    En Kavgalı
+  </button>
+  <button class="m-btn" data-view="saved">
+    <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+    Seçtiklerim
+    <span class="m-badge" id="mobBadge" style="display:none">0</span>
+  </button>
+  <button class="m-btn" data-view="help">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+    Rehber
+  </button>
+</nav>
+
+<!-- Topic Detail, 3 Directions, Comments & Writing Pad -->
+<div class="backdrop" id="backdrop" onclick="closeModal(event)">
+  <div class="sheet" onclick="event.stopPropagation()">
+    <div class="sheet-head">
+      <div style="min-width:0">
+        <div class="meta-left" id="sheetMeta" style="margin-bottom:6px"></div>
+        <h2 id="sheetTitle" style="font-size:18px; font-weight:800; line-height:1.3; color:var(--ink)"></h2>
+      </div>
+      <button class="close-btn" onclick="closeModal()">&times;</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+    <div class="sheet-foot" id="sheetFoot"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  const IS_LOCAL_API = (location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.port === '8765');
+  const STORAGE_KEY = 'finroast_saved_v3';
+
+  let state = {
+    items: [],
+    saved: [],
+    view: 'discover',
+    filter: 'all',
+    sort: 'roast_score',
+    activeId: null
+  };
+
+  const feedGrid = document.getElementById('feedGrid');
+  const liveMeta = document.getElementById('liveMeta');
+  const toolbar = document.getElementById('toolbar');
+  const guideBanner = document.getElementById('guideBanner');
+  const refreshBtn = document.getElementById('refreshBtn');
+  const sortSelect = document.getElementById('sortSelect');
+  const searchWrap = document.getElementById('searchWrap');
+  const searchInput = document.getElementById('searchInput');
+
+  if (localStorage.getItem('finroast_hide_guide') === '1') {
+    guideBanner.style.display = 'none';
+  }
+  function hideGuide() {
+    guideBanner.style.display = 'none';
+    localStorage.setItem('finroast_hide_guide', '1');
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 1800);
+  }
+
+  function esc(str) {
+    const d = document.createElement('div');
+    d.textContent = str || '';
+    return d.innerHTML;
+  }
+
+  function fmtNum(n) {
+    if (!n) return '0';
+    if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
+    if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
+    return String(n);
+  }
+
+  function timeAgo(iso) {
+    if (!iso) return 'Güncel';
+    const sec = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+    if (sec < 60) return 'Az önce güncellendi';
+    if (sec < 3600) return `${Math.floor(sec / 60)}dk önce`;
+    if (sec < 86400) return `${Math.floor(sec / 3600)}sa önce`;
+    return `${Math.floor(sec / 86400)}g önce`;
+  }
+
+  function defaultDirections(it) {
+    if (it.directions && it.directions.length) return it.directions;
+    return [
+      { badge: 'Yön 1 · Sert Roast', title: 'En Absürt Detayla Hızlı Giriş', desc: 'İlk 3 saniyede başlıktaki en saçma rakamla gir; karikatür avatarın şok tepkisiyle olayı iğnele.' },
+      { badge: 'Yön 2 · Yorum Kavgası', title: 'İzleyiciyi İkiye Böl', desc: 'Olayı özetleyip sonunda "Suçlu sistem mi, bunu yapan kişi mi?" diye sorarak yorum savaşını başlat.' },
+      { badge: 'Yön 3 · Üst Yorum Punchline', title: 'En Beğenilen Yorumu Final Yap', desc: 'Aşağıdaki en komik yorumu ekrana koyup kendi sesinle ters köşe bir final ver.' }
+    ];
+  }
+
+  function loadSaved() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+    catch { return []; }
+  }
+  function persistSaved() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state.saved));
+    const n = state.saved.length;
+    document.getElementById('deskBadge').style.display = n ? 'inline-block' : 'none';
+    document.getElementById('mobBadge').style.display = n ? 'inline-block' : 'none';
+    document.getElementById('deskBadge').textContent = n;
+    document.getElementById('mobBadge').textContent = n;
+  }
+  function isSaved(id) { return state.saved.some(s => s.id === id); }
+  function findItem(id) { return state.items.find(i => i.id === id) || state.saved.find(i => i.id === id); }
+
+  function toggleSave(id, evt) {
+    if (evt) evt.stopPropagation();
+    const it = findItem(id);
+    if (!it) return;
+    if (isSaved(id)) {
+      state.saved = state.saved.filter(s => s.id !== id);
+      showToast('Seçtiklerimden çıkarıldı');
+      if (IS_LOCAL_API) fetch('/api/saved/' + encodeURIComponent(id), { method: 'DELETE' }).catch(() => {});
+    } else {
+      const copy = { ...it, saved_at: Date.now(), user_note: it.user_note || '', chosen_dir: it.chosen_dir ?? 0 };
+      state.saved.unshift(copy);
+      showToast('Seçtiklerime kaydedildi ✓');
+      if (IS_LOCAL_API) fetch('/api/saved', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ item: copy }) }).catch(() => {});
+    }
+    persistSaved();
+    render();
+    if (state.activeId === id) openModal(id);
+  }
+
+  function selectDirection(id, idx) {
+    let savedObj = state.saved.find(s => s.id === id);
+    const it = findItem(id);
+    if (!it) return;
+    it.chosen_dir = idx;
+    if (!savedObj) {
+      savedObj = { ...it, saved_at: Date.now(), user_note: '', chosen_dir: idx };
+      state.saved.unshift(savedObj);
+    } else {
+      savedObj.chosen_dir = idx;
+    }
+    persistSaved();
+    document.querySelectorAll('.dir-card').forEach((el, i) => {
+      el.classList.toggle('chosen', i === idx);
+      const st = el.querySelector('.dir-state');
+      if (st) st.textContent = i === idx ? '✓ Seçilen Yön' : 'Seç';
+    });
+    showToast(`Yön ${idx + 1} seçildi ✓`);
+  }
+
+  function updateNote(id, text) {
+    let savedObj = state.saved.find(s => s.id === id);
+    const it = findItem(id);
+    if (!savedObj && it) {
+      savedObj = { ...it, saved_at: Date.now(), user_note: text, chosen_dir: it.chosen_dir ?? 0 };
+      state.saved.unshift(savedObj);
+    } else if (savedObj) {
+      savedObj.user_note = text;
+    }
+    persistSaved();
+    if (IS_LOCAL_API && savedObj) {
+      fetch('/api/saved', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ item: savedObj }) }).catch(() => {});
+    }
+  }
+
+  function switchView(view) {
+    state.view = view;
+    document.querySelectorAll('#deskNav button, #mobileBar button').forEach(b => {
+      b.classList.toggle('active', b.dataset.view === view);
+    });
+    if (view === 'hot') {
+      state.sort = 'debate_ratio';
+      sortSelect.value = 'debate_ratio';
+    } else if (view === 'discover') {
+      state.sort = 'roast_score';
+      sortSelect.value = 'roast_score';
+    }
+    toolbar.style.display = (view === 'help' || view === 'saved') ? 'none' : 'flex';
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  document.getElementById('deskNav').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (b) switchView(b.dataset.view);
+  });
+  document.getElementById('mobileBar').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (b) switchView(b.dataset.view);
+  });
+  document.getElementById('chipBar').addEventListener('click', e => {
+    const c = e.target.closest('.chip');
+    if (!c) return;
+    state.filter = c.dataset.filter;
+    document.querySelectorAll('#chipBar .chip').forEach(x => x.classList.remove('active'));
+    c.classList.add('active');
+    render();
+  });
+  sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; render(); });
+  document.getElementById('searchToggleBtn').addEventListener('click', () => {
+    searchWrap.classList.toggle('open');
+    if (searchWrap.classList.contains('open')) searchInput.focus();
+  });
+
+  function renderHelpView() {
+    feedGrid.innerHTML = `
+      <div class="help-grid">
+        <div class="help-card">
+          <h3>En İyi Konular Nasıl Seçiliyor?</h3>
+          <p>Sistem her 6 saatte bir Reddit, YouTube, TikTok ve Instagram finans gündemini tarar; ölü ve AutoMod postları silip <b>0–100 arası etkileşim puanı</b> verir:</p>
+          <p>• <b>Tartışma Oranı:</b> Beğeniden çok yorum alan, insanların kapıştığı konular en üste çıkar.</p>
+          <p>• <b>Finans Sponsor Uyumu:</b> Borç, bütçe, kredi kartı, DoorDash, Klarna, sahte guru gibi kelimeler öne alınır.</p>
+          <p>• <b>Hazır 3 Yön:</b> Her kartı açtığında videonu hangi açıdan kurabileceğin 3 kısa öneri olarak karşına gelir.</p>
+        </div>
+
+        <div class="help-card">
+          <h3>Telefonuna Uygulama Gibi Ekle</h3>
+          <p><b>iPhone (Safari):</b> Alt ortadaki <b>Paylaş</b> butonuna bas &rarr; <b>"Ana Ekrana Ekle"</b>.</p>
+          <p><b>Android (Chrome):</b> Sağ üst <b>⋮</b> menüsü &rarr; <b>"Ana ekrana ekle"</b>.</p>
+          <p>Bilgisayarın kapalıyken bile telefondan tek dokunuşla açabilir, beğendiğin konuları kaydedip kendi İngilizce senaryonu telefonundan yazabilirsin.</p>
+        </div>
+
+        <div class="help-card">
+          <h3>Doğrudan Canlı Kaynaklar</h3>
+          <div class="link-list">
+            <a class="ext-link" target="_blank" href="https://www.tiktok.com/search?q=%23fintok%20debt%20OR%20budget"><span>TikTok #FinTok Trendleri</span><span>↗</span></a>
+            <a class="ext-link" target="_blank" href="https://www.tiktok.com/search?q=fake%20finance%20guru"><span>TikTok Sahte Gurular</span><span>↗</span></a>
+            <a class="ext-link" target="_blank" href="https://www.instagram.com/explore/tags/fintok/"><span>Instagram #FinTok Reels</span><span>↗</span></a>
+            <a class="ext-link" target="_blank" href="https://www.reddit.com/r/CalebHammer/top/?t=week"><span>r/CalebHammer (Bu Hafta)</span><span>↗</span></a>
+            <a class="ext-link" target="_blank" href="https://www.reddit.com/r/MiddleClassFinance/top/?t=week"><span>r/MiddleClassFinance Top</span><span>↗</span></a>
+            <a class="ext-link" target="_blank" href="https://x.com/search?q=paycheck%20to%20paycheck%20doordash%20min_faves%3A500&f=top"><span>X (Twitter) Para Kavgaları</span><span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function render() {
+    persistSaved();
+    if (state.view === 'help') return renderHelpView();
+
+    let list = state.view === 'saved' ? [...state.saved] : [...state.items];
+
+    if (state.view !== 'saved') {
+      if (state.filter.startsWith('plat:')) {
+        const p = state.filter.split(':')[1];
+        list = list.filter(i => i.platform === p);
+      } else if (state.filter.startsWith('cat:')) {
+        const c = state.filter.split(':')[1];
+        list = list.filter(i => i.category === c);
+      }
+      if (state.view === 'hot') {
+        list = list.filter(i => i.comments_count >= 15 || i.debate_ratio >= 30 || i.roast_score >= 70);
+      }
+    }
+
+    list.sort((a, b) => (b[state.sort] || 0) - (a[state.sort] || 0));
+
+    if (!list.length) {
+      feedGrid.innerHTML = `<div class="empty">${state.view === 'saved' ? 'Henüz konu seçmedin. Herhangi bir kartta "Kaydet"e dokun veya içine girip yön seç.' : 'Bu filtrede konu bulunamadı.'}</div>`;
+      return;
+    }
+
+    feedGrid.innerHTML = list.map(it => {
+      const savedFlag = isSaved(it.id);
+      const dirs = defaultDirections(it);
+      const firstDir = dirs[0];
+      const cmtCountText = it.comments_count ? `💬 <b>${fmtNum(it.comments_count)}</b> yorum` : (it.top_comments && it.top_comments.length ? `💬 <b>${it.top_comments.length}</b> üst yorum` : '');
+      const statsHtml = [
+        cmtCountText,
+        it.platform === 'reddit' ? `▲ <b>${fmtNum(it.likes)}</b>` : (it.views ? `▶ <b>${fmtNum(it.views)}</b> izlenme` : ''),
+        (it.platform === 'reddit' && it.debate_ratio >= 40) ? `🔥 <b>%${Math.round(it.debate_ratio)}</b> tartışma` : '',
+        `<span>${esc(it.age_label)}</span>`
+      ].filter(Boolean).join('');
+
+      return `
+        <article class="card ${savedFlag ? 'is-saved' : ''}" onclick="openModal('${esc(it.id)}')">
+          ${it.thumbnail ? `<img class="card-thumb" src="${esc(it.thumbnail)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ''}
+          <div class="card-inner">
+            <div class="card-head">
+              <div class="meta-left">
+                <span class="plat-tag pt-${esc(it.platform)}">${esc(it.platform)}</span>
+                <span class="sub-name">${esc(it.source)} &bull; ${esc(it.category_label)}</span>
+              </div>
+              <span class="score-chip">${it.roast_score} / 100</span>
+            </div>
+
+            <h3 class="card-title">${esc(it.title)}</h3>
+            ${it.snippet ? `<p class="card-summary">${esc(it.snippet)}</p>` : ''}
+
+            <div class="dir-preview">
+              <div class="dir-preview-lbl">
+                <span>Önerilen Yön: ${esc(firstDir.title)}</span>
+                <span>+2 Yön Daha</span>
+              </div>
+              <div class="dir-preview-text">${esc(firstDir.desc)}</div>
+            </div>
+
+            <div class="card-stats">${statsHtml}</div>
+
+            <div class="card-footer">
+              <button class="btn-open" onclick="openModal('${esc(it.id)}'); event.stopPropagation();">İncele &amp; 3 Yönü Gör &rarr;</button>
+              <button class="btn-save ${savedFlag ? 'saved' : ''}" onclick="toggleSave('${esc(it.id)}', event)">${savedFlag ? '✓ Seçildi' : 'Kaydet'}</button>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  async function fetchComments(it) {
+    if (it.top_comments && it.top_comments.length > 0) return it.top_comments;
+    if (IS_LOCAL_API && (it.platform === 'reddit' || it.platform === 'youtube')) {
+      try {
+        const res = await fetch(`/api/comments?platform=${encodeURIComponent(it.platform)}&raw_id=${encodeURIComponent(it.raw_id)}&limit=5`);
+        const data = await res.json();
+        it.top_comments = data.comments || [];
+        return it.top_comments;
+      } catch {}
+    }
+    if (it.platform === 'reddit' && it.raw_id) {
+      try {
+        const r = await fetch(`https://arctic-shift.photon-reddit.com/api/comments/search?link_id=t3_${encodeURIComponent(it.raw_id)}&limit=40&sort=desc`);
+        if (r.ok) {
+          const raw = (await r.json()).data || [];
+          const clean = raw
+            .filter(c => c.body && c.author !== 'AutoModerator' && c.body !== '[deleted]' && c.body !== '[removed]')
+            .map(c => ({
+              author: 'u/' + (c.author || 'user'),
+              body: c.body.replace(/\s+/g, ' ').trim().slice(0, 360),
+              likes: Number(c.score || 0),
+              top: String(c.parent_id || '').startsWith('t3_')
+            }))
+            .sort((a, b) => (b.likes - a.likes) || (b.top - a.top))
+            .slice(0, 5);
+          it.top_comments = clean;
+          return clean;
+        }
+      } catch {}
+    }
+    return it.top_comments || [];
+  }
+
+  async function openModal(id) {
+    const it = findItem(id);
+    if (!it) return;
+    state.activeId = id;
+    const savedObj = state.saved.find(s => s.id === id);
+    const savedFlag = Boolean(savedObj);
+    const chosenIdx = savedObj ? (savedObj.chosen_dir ?? -1) : (it.chosen_dir ?? -1);
+    const dirs = defaultDirections(it);
+
+    document.getElementById('sheetMeta').innerHTML = `
+      <span class="plat-tag pt-${esc(it.platform)}">${esc(it.platform)}</span>
+      <span class="sub-name">${esc(it.source)} &bull; Skor ${it.roast_score}/100</span>
+    `;
+    document.getElementById('sheetTitle').textContent = it.title;
+
+    const fullText = it.full_text || it.snippet || '';
+    document.getElementById('sheetBody').innerHTML = `
+      <div>
+        <div class="sec-label">1. Video Yönü Seç (3 Farklı Açı Önerisi)</div>
+        <div class="dir-stack">
+          ${dirs.map((d, i) => `
+            <div class="dir-card ${chosenIdx === i ? 'chosen' : ''}" onclick="selectDirection('${esc(it.id)}', ${i})">
+              <div class="dir-top">
+                <span class="dir-badge">${esc(d.badge)}</span>
+                <span class="dir-state" style="font-size:11.5px; font-weight:700; color:${chosenIdx === i ? 'var(--green)' : 'var(--ink-3)'}">${chosenIdx === i ? '✓ Seçilen Yön' : 'Seç'}</span>
+              </div>
+              <div class="dir-title">${esc(d.title)}</div>
+              <div class="dir-desc">${esc(d.desc)}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      ${fullText ? `<div><div class="sec-label">2. Orijinal Gönderi Özeti</div><div class="story-box">${esc(fullText)}</div></div>` : ''}
+
+      <div>
+        <div class="sec-label">3. En Çok Beğeni Alan Yorumlar (Hazır Espri / Tartışma Kaynağı)</div>
+        <div class="cmt-list" id="sheetComments">
+          <div style="font-size:13px; color:var(--ink-3);">Yorumlar yükleniyor…</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-label">4. Kendi İngilizce Metnin / Notun (Otomatik Kaydolur)</div>
+        <textarea class="writer-box" placeholder="Seçtiğin yöne göre kendi İngilizce giriş cümleni ve notlarını buraya yaz…" oninput="updateNote('${esc(it.id)}', this.value)">${esc((savedObj && savedObj.user_note) || '')}</textarea>
+      </div>
+    `;
+
+    document.getElementById('sheetFoot').innerHTML = `
+      <button class="foot-sec" onclick="toggleSave('${esc(it.id)}')">${savedFlag ? '✓ Seçildi' : 'Kaydet'}</button>
+      <button class="foot-sec" onclick="copyBrief('${esc(it.id)}')">Veriyi Kopyala</button>
+      <a class="foot-primary" href="${esc(it.url)}" target="_blank" rel="noopener">Orijinal Gönderiyi Aç ↗</a>
+    `;
+
+    document.getElementById('backdrop').classList.add('open');
+    document.body.style.overflow = 'hidden';
+
+    const cmts = await fetchComments(it);
+    const box = document.getElementById('sheetComments');
+    if (!box) return;
+    if (cmts && cmts.length) {
+      box.innerHTML = cmts.map(c => `
+        <div class="cmt-card">
+          <div class="cmt-meta"><span>${esc(c.author)}</span><b>▲ ${fmtNum(c.likes)} beğeni</b></div>
+          <div>${esc(c.body)}</div>
+        </div>
+      `).join('');
+    } else {
+      box.innerHTML = `<div style="font-size:13px; color:var(--ink-3);">Bu linkin yorumları harici sitede — alttaki "Orijinal Gönderiyi Aç" butonundan direkt bakabilirsin.</div>`;
+    }
+  }
+
+  function closeModal(evt) {
+    if (evt && evt.target !== document.getElementById('backdrop')) return;
+    document.getElementById('backdrop').classList.remove('open');
+    document.body.style.overflow = '';
+    state.activeId = null;
+  }
+
+  function copyBrief(id) {
+    const it = findItem(id);
+    if (!it) return;
+    const dirs = defaultDirections(it);
+    const chosen = dirs[it.chosen_dir ?? 0] || dirs[0];
+    const cmts = (it.top_comments || []).map(c => `- (${c.likes} likes) ${c.body}`).join('\n');
+    const txt = `[${it.platform.toUpperCase()} | ${it.source}]\nTITLE: ${it.title}\nANGLE: ${chosen.title} — ${chosen.desc}\nSUMMARY: ${it.full_text || it.snippet}\nURL: ${it.url}\n${cmts ? '\nTOP COMMENTS:\n' + cmts : ''}`;
+    navigator.clipboard.writeText(txt).then(() => showToast('Kopyalandı ✓'));
+  }
+
+  async function loadFeed() {
+    state.saved = loadSaved();
+    try {
+      let data = null;
+      if (IS_LOCAL_API) {
+        try {
+          const res = await fetch('/api/feed?days=7');
+          if (res.ok) data = await res.json();
+        } catch {}
+      }
+      if (!data) {
+        const res = await fetch('./feed.json?t=' + Date.now());
+        data = await res.json();
+      }
+      state.items = data.items || [];
+      liveMeta.textContent = `${state.items.length} konu · ${timeAgo(data.updated_at)}`;
+      render();
+    } catch {
+      feedGrid.innerHTML = `<div class="empty">Veri yüklenemedi. Sağ üstten "Yenile"ye bas.</div>`;
+    }
+  }
+
+  async function refreshLive() {
+    refreshBtn.classList.add('spinning');
+    liveMeta.textContent = 'Güncelleniyor…';
+    try {
+      if (IS_LOCAL_API) {
+        const res = await fetch('/api/refresh?days=7', { method: 'POST' });
+        const data = await res.json();
+        state.items = data.items || [];
+        liveMeta.textContent = `${state.items.length} konu · Az önce güncellendi`;
+        showToast('Tüm platformlar yenilendi ✓');
+      } else {
+        const res = await fetch('./feed.json?t=' + Date.now());
+        const data = await res.json();
+        state.items = data.items || [];
+        liveMeta.textContent = `${state.items.length} konu · ${timeAgo(data.updated_at)}`;
+        showToast('Liste güncellendi ✓');
+      }
+      render();
+    } finally {
+      refreshBtn.classList.remove('spinning');
+    }
+  }
+
+  async function runSearch() {
+    const q = searchInput.value.trim();
+    if (!q) return loadFeed();
+    liveMeta.textContent = `"${q}" aranıyor…`;
+    if (IS_LOCAL_API) {
+      const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&days=30`);
+      const data = await res.json();
+      state.items = data.items || [];
+    } else {
+      const localHits = state.items.filter(i => (i.title + ' ' + i.snippet).toLowerCase().includes(q.toLowerCase()));
+      try {
+        const after = Math.floor(Date.now() / 1000) - 30 * 86400;
+        const r = await fetch(`https://arctic-shift.photon-reddit.com/api/posts/search?title=${encodeURIComponent(q)}&after=${after}&limit=20&sort=desc`);
+        if (r.ok) {
+          const posts = (await r.json()).data || [];
+          const liveItems = posts.filter(p => (p.num_comments || 0) >= 5).map(p => ({
+            id: 'reddit_' + p.id,
+            raw_id: p.id,
+            platform: 'reddit',
+            source: 'r/' + (p.subreddit || 'reddit'),
+            category: 'custom',
+            category_label: 'Arama',
+            title: p.title || '',
+            snippet: (p.selftext || '').slice(0, 260),
+            full_text: (p.selftext || '').slice(0, 1400),
+            url: 'https://www.reddit.com' + (p.permalink || ''),
+            thumbnail: '',
+            likes: Number(p.score || 0),
+            comments_count: Number(p.num_comments || 0),
+            views: 0,
+            debate_ratio: Math.min(999, Math.round(((p.num_comments || 0) / Math.max(p.score || 1, 1)) * 100)),
+            roast_score: Math.min(95, Math.max(45, Math.round(Math.log10((p.num_comments || 1) + 1) * 28))),
+            created_ts: Number(p.created_utc || Date.now() / 1000),
+            age_label: 'Canlı',
+            top_comments: []
+          }));
+          const seen = new Set(localHits.map(x => x.id));
+          state.items = [...localHits, ...liveItems.filter(x => !seen.has(x.id))];
+        } else {
+          state.items = localHits;
+        }
+      } catch {
+        state.items = localHits;
+      }
+    }
+    liveMeta.textContent = `"${q}" · ${state.items.length} sonuç`;
+    switchView('discover');
+  }
+
+  refreshBtn.addEventListener('click', refreshLive);
+  document.getElementById('searchRunBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', e => { if (e.key === 'Enter') runSearch(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  loadFeed();
+</script>
+</body>
+</html>
