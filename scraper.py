@@ -628,6 +628,22 @@ def run_full_scan(days: int = 7, preload_yt_comments: int = 8) -> dict[str, Any]
 
     deduped.sort(key=lambda x: (x["roast_score"], x["comments_count"], x["views"]), reverse=True)
 
+    # Strictly cap: max 5 best items per platform in Direct feed + max 5 in Inspiration pool
+    direct_caps = {"reddit": 0, "youtube": 0, "tiktok": 0, "instagram": 0}
+    inspo_count = 0
+    curated: list[dict[str, Any]] = []
+    for it in deduped:
+        if it["category"] == "inspo":
+            if inspo_count < 5:
+                curated.append(it)
+                inspo_count += 1
+        else:
+            p = it["platform"]
+            if direct_caps.get(p, 0) < 5:
+                curated.append(it)
+                direct_caps[p] = direct_caps.get(p, 0) + 1
+    deduped = curated
+
     for it in deduped:
         it["directions"] = _build_directions(
             it["title"],
@@ -638,9 +654,9 @@ def run_full_scan(days: int = 7, preload_yt_comments: int = 8) -> dict[str, Any]
             it["debate_ratio"],
         )
 
-    # Preload top comments for top 14 Reddit + top N YouTube items so phone/static view has instant comments!
-    top_reddit = [it for it in deduped if it["platform"] == "reddit"][:14]
-    top_yt = [it for it in deduped if it["platform"] == "youtube"][:preload_yt_comments]
+    # Preload top comments for ALL curated Reddit & YouTube items (since capped to 5 each, super fast!)
+    top_reddit = [it for it in deduped if it["platform"] == "reddit"]
+    top_yt = [it for it in deduped if it["platform"] == "youtube"]
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
         rfuts = {pool.submit(fetch_reddit_comments, it["raw_id"], 5): it for it in top_reddit}

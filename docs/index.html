@@ -664,8 +664,67 @@
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-top: 1px solid var(--border);
-    padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
-    grid-template-columns: repeat(4, 1fr);
+    padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .mistake-row {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mistake-title {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: var(--text-lg);
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink);
+  }
+
+  .mistake-bad {
+    font-size: var(--text-body);
+    color: var(--ink-muted);
+    max-width: 64ch;
+  }
+
+  .mistake-fix {
+    font-size: var(--text-body);
+    color: var(--ink);
+    padding-left: 12px;
+    border-left: 2px solid var(--saved);
+    max-width: 64ch;
+  }
+
+  .mistake-fix strong {
+    color: var(--saved);
+    font-weight: 600;
+  }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    font-size: var(--text-body);
+    color: var(--ink);
+  }
+
+  .check-item input {
+    margin-top: 4px;
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .check-item.done span {
+    color: var(--ink-muted);
+    text-decoration: line-through;
   }
 
   .mobile-nav button {
@@ -773,12 +832,12 @@
       <button data-view="inspo">İlham ve klipler</button>
       <button data-view="hot">En kavgalı</button>
       <button data-view="saved" id="deskSavedBtn">Seçtiklerim</button>
-      <button data-view="help">Kaynaklar</button>
+      <button data-view="help">Roast rehberi</button>
     </nav>
 
     <div class="header-tools">
       <div class="search-field">
-        <input id="searchInput" type="search" placeholder="Konu ara (Klarna, debt)..." aria-label="Konu ara" />
+        <input id="searchInput" type="search" placeholder="Konu ara..." aria-label="Konu ara" />
         <button class="text-action" id="searchBtn">Ara</button>
       </div>
       <button class="text-action muted" id="refreshBtn">Yenile</button>
@@ -841,10 +900,11 @@
 
 <!-- Mobile Bottom Navigation -->
 <nav class="mobile-nav" id="mobileNav" aria-label="Mobil menü">
-  <button class="active" data-view="discover">Video yap</button>
+  <button class="active" data-view="discover">Video</button>
   <button data-view="inspo">İlham</button>
   <button data-view="hot">Kavgalı</button>
-  <button data-view="saved" id="mobSavedBtn">Seçtiklerim</button>
+  <button data-view="help">Rehber</button>
+  <button data-view="saved" id="mobSavedBtn">Kayıtlı</button>
 </nav>
 
 <div class="toast" id="toast"></div>
@@ -980,37 +1040,134 @@
     renderAll(true);
   }
 
-  function renderGuide() {
-    statusSummary.textContent = 'Kaynaklar ve çalışma düzeni';
-    document.getElementById('streamHint').textContent = '';
-    storyList.innerHTML = `
-      <div class="guide-panel">
-        <div>
-          <h2>FinRoast nasıl çalışır?</h2>
-          <p>Sistem her 6 saatte bir Reddit, YouTube, TikTok ve Instagram finans gündemini tarar. AutoMod duyuruları, silinmiş gönderiler ve 8 yorum altı ölü başlıklar elenir.</p>
-          <p>Direkt video yap sekmesinde doğrudan kendi videonu çekebileceğin ham itiraflar, şirket tuzakları ve ham guru videoları yer alır. İlham ve klipler sekmesinde ise içinden tek bir klip veya fikir çıkarabileceğin uzun derleme videoları toplanır.</p>
-        </div>
+  const ROAST_MISTAKES = [
+    {
+      title: '1. İlk 2 saniyede selam vermek veya olayı uzun uzun tanıtmak',
+      bad: '"Hey guys, today we are talking about..." ya da 4 saniye bağlam anlatmak Shorts ve TikTok\'ta ilk 2 saniyede izleyiciyi kaydırtır (swipe-away uçurumu).',
+      fix: '0. saniyede doğrudan en saçma rakamla veya cümlenin ortasından gir ("80 bin dolar kazanıp 80 bin dolar kredi kartı borcu yapmış..."). Bağlamı izleyiciyi tuttuktan sonra 1 cümlede ver.'
+    },
+    {
+      title: '2. Şakayı ve saçmalığı fazla açıklamak (Over-explaining)',
+      bad: 'İzleyici bir harcamanın veya gurunun saçma olduğunu zaten 2 saniyede anlıyor. 10 saniye boyunca "bakın bu yüzden mantıksız" diye ders anlatmak izleyiciyi sıkar ve düşüş yaratır.',
+      fix: 'İğneyi tek cümlede batırıp hemen sonraki görsele geç. Zeki izleyici boşluğu kendi doldurmayı sever ve videoyu bitirene kadar izler.'
+    },
+    {
+      title: '3. Orijinal klibi kesmeden uzun oynatmak (Re-upload cezası)',
+      bad: 'Başkasının videosunu 10-15 saniye kesintisiz koyup sadece sonda tepki vermek hem ritmi öldürür hem algoritmanın "özgün değil / tekrar yükleme" filtresine takılır.',
+      fix: 'Klibi 2-3 saniyelik kısa parçalara böl. Her dilimden hemen sonra kendi sesinle ve avatar tepkisiyle araya gir.'
+    },
+    {
+      title: '4. Kuru tepki vermek ("Bu çok aptalca / İnanılmaz")',
+      bad: 'Somut bir rakam, karşılaştırma veya zeki bir benzetme olmadan sadece "bu adam deli" demek yorum üretmez ve izleyiciye paylaşma sebebi vermez.',
+      fix: 'Acı matematikle vur ("15 dolarlık dürümü 6 haftaya böldü, soğuyan taco yüzünden kredi notu düştü"). Rakamlar her zaman kuru hakaretten 5 kat fazla yorum alır.'
+    },
+    {
+      title: '5. Nefes boşluklarını ve duraksamaları montajda bırakmak',
+      bad: 'Kısa dikey videolarda yarım saniyelik sessizlik bile izleyicinin parmağını kaydırma refleksine sokar; izlenme grafiğinde orta bölüm düşüşü yaratır.',
+      fix: 'Ses kaydındaki her nefesi, "um / basically" dolgusunu ve boş kareyi acımasızca kes. Anlatım acil ve soluksuz aksın.'
+    },
+    {
+      title: '6. Avatarı ve ekranı 3 saniyeden uzun sabit bırakmak',
+      bad: 'PNGTuber avatarı 30 saniye boyunca köşede tek pozda sabit durursa beyin görsel olarak uyuşur ve kaydırır.',
+      fix: 'Her 1.5 ila 2.5 saniyede bir görsel değişim yap: avatar ifadesini değiştir (şok, alaycı sırıtış, yüzünü kapama), ekran görüntüsündeki rakama yakınlaş veya yeni kanıt getir.'
+    },
+    {
+      title: '7. Monoton veya düşük enerjili ses tonuyla okumak',
+      bad: 'Roast ve yorum kanallarında izleyiciyi tutan şey bilgi değil, sesteki şaşkınlık ve alaycılık bulaşıcılığıdır. Düz okunan metin en iyi konuyu bile 500 izlenmede bırakır.',
+      fix: 'Mikrofon karşısında normal konuşmandan %20 daha belirgin vurgu ve alaycılık kullan; cümle sonlarında sesini düşürme.'
+    },
+    {
+      title: '8. Altyazıyı okunmayan yere koymak veya sessiz izleyiciyi unutmak',
+      bad: 'Kullanıcıların büyük kısmı ilk 2 saniyede sesi kapalı kaydırır. Yazıyı TikTok/Shorts sağ-alt butonlarının veya Reddit başlığının üstüne bindirirsen ilk kanca boşa gider.',
+      fix: 'Ekranın orta-üst güvenli bölgesinde, yüksek kontrastlı, kısa kelime gruplarıyla akan temiz altyazı kullan; ilk karede büyük bir kanca cümlesi olsun.'
+    },
+    {
+      title: '9. "İzlediğiniz için teşekkürler, abone olun" diye bitirmek',
+      bad: 'Kapanış sinyali verdiğin an izleyici son 3 saniyeyi beklemeden kaydırır; tamamlanma oranı %80\'e düşer ve algoritma videoyu keser.',
+      fix: 'Son cümleyi ikiye bölen bir soruyla bitir veya son kelimeyi videonun 0. saniyesindeki ilk kelimeye bağlayan kesintisiz loop (döngü) kur. %100+ izlenme oranı algoritmayı patlatır.'
+    },
+    {
+      title: '10. Herkesin 3 hafta önce gömdüğü bayat konuya girmek',
+      bad: 'Büyük kanalların haftalar önce tükettiği bir olayı geç çekmek "bunu zaten gördüm" refleksiyle ilk saniyede geçilir.',
+      fix: 'Direkt video yap sekmesindeki son 7 günün yüksek yorum/beğeni oranlı taze ve ham konularını seç; tartışma sıcakken yorumlar kendiliğinden akar.'
+    }
+  ];
 
-        <div>
-          <h2>Telefona uygulama gibi ekle</h2>
-          <p>iPhone (Safari): Alt ortadaki Paylaş simgesine dokun, ardından Ana Ekrana Ekle seçeneğini seç.</p>
-          <p>Android (Chrome): Sağ üst menüden Ana ekrana ekle seçeneğine dokun. Bilgisayarın kapalıyken bile telefondan güncel listeyi açıp not alabilirsin.</p>
-        </div>
+  const PRE_UPLOAD_CHECKS = [
+    'İlk 1.5 saniyede selam veya bağlam yok; direkt en saçma rakam / cümle var.',
+    'Ses kaydındaki tüm nefes boşlukları ve duraksamalar kesildi.',
+    'Her 2 saniyede bir görsel hareket var (avatar pozu, zoom veya yeni kanıt).',
+    'Kuru tepki yerine en az 1 somut matematik / keskin benzetme var.',
+    'Altyazı güvenli orta alanda, butonların ve görselin üstünü kapatmıyor.',
+    'Kapanışta "abone olun" yok; yorum kavgası çıkaran soru veya loop var.'
+  ];
 
+  function togglePreCheck(idx) {
+    const key = 'finroast_checks_v1';
+    let done = [];
+    try { done = JSON.parse(localStorage.getItem(key) || '[]'); } catch {}
+    if (done.includes(idx)) done = done.filter(x => x !== idx);
+    else done.push(idx);
+    localStorage.setItem(key, JSON.stringify(done));
+    renderGuideDesk();
+  }
+
+  function renderGuideDesk() {
+    let done = [];
+    try { done = JSON.parse(localStorage.getItem('finroast_checks_v1') || '[]'); } catch {}
+    deskContent.innerHTML = `
+      <div class="desk-header">
+        <div class="meta-line"><span class="meta-source">Yayın öncesi kontrol</span> · <span>${done.length} / ${PRE_UPLOAD_CHECKS.length} tamam</span></div>
+        <h1 class="desk-title">Yüklemeden önce 30 saniyelik kontrol</h1>
+      </div>
+
+      <div class="desk-section">
+        <h2 class="desk-h2">Videonu yayınlamadan önce işaretle</h2>
         <div>
-          <h2>Doğrudan platform bağlantıları</h2>
-          <ul class="plain-links">
-            <li><a target="_blank" rel="noopener" href="https://www.tiktok.com/search?q=%23fintok%20debt%20OR%20budget"><span>TikTok #fintok borç ve bütçe</span><span>Aç ↗</span></a></li>
-            <li><a target="_blank" rel="noopener" href="https://www.tiktok.com/search?q=fake%20finance%20guru"><span>TikTok sahte finans guruları</span><span>Aç ↗</span></a></li>
-            <li><a target="_blank" rel="noopener" href="https://www.instagram.com/explore/tags/fintok/"><span>Instagram #fintok Reels</span><span>Aç ↗</span></a></li>
-            <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/Debt/top/?t=week"><span>Reddit r/Debt haftanın en iyileri</span><span>Aç ↗</span></a></li>
-            <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/MiddleClassFinance/top/?t=week"><span>Reddit r/MiddleClassFinance Top</span><span>Aç ↗</span></a></li>
-            <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/EndTipping/top/?t=week"><span>Reddit r/EndTipping Top</span><span>Aç ↗</span></a></li>
-            <li><a target="_blank" rel="noopener" href="https://x.com/search?q=paycheck%20to%20paycheck%20doordash%20min_faves%3A500&f=top"><span>X (Twitter) maaş ve harcama kavgaları</span><span>Aç ↗</span></a></li>
-          </ul>
+          ${PRE_UPLOAD_CHECKS.map((txt, i) => `
+            <label class="check-item ${done.includes(i) ? 'done' : ''}">
+              <input type="checkbox" ${done.includes(i) ? 'checked' : ''} onchange="togglePreCheck(${i})" />
+              <span>${esc(txt)}</span>
+            </label>
+          `).join('')}
         </div>
       </div>
+
+      <div class="desk-section">
+        <h2 class="desk-h2">Telefona uygulama gibi ekle</h2>
+        <p class="story-full" style="margin-bottom:8px;">iPhone (Safari): Alt ortadaki Paylaş simgesine dokun, ardından Ana Ekrana Ekle seçeneğini seç.</p>
+        <p class="story-full">Android (Chrome): Sağ üst menüden Ana ekrana ekle seçeneğine dokun. Liste her 6 saatte bir otomatik yenilenir.</p>
+      </div>
+
+      <div class="desk-section">
+        <h2 class="desk-h2">Doğrudan platform bağlantıları</h2>
+        <ul class="plain-links">
+          <li><a target="_blank" rel="noopener" href="https://www.tiktok.com/search?q=%23fintok%20debt%20OR%20budget"><span>TikTok #fintok borç ve bütçe</span><span>Aç ↗</span></a></li>
+          <li><a target="_blank" rel="noopener" href="https://www.tiktok.com/search?q=fake%20finance%20guru"><span>TikTok sahte finans guruları</span><span>Aç ↗</span></a></li>
+          <li><a target="_blank" rel="noopener" href="https://www.instagram.com/explore/tags/fintok/"><span>Instagram #fintok Reels</span><span>Aç ↗</span></a></li>
+          <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/Debt/top/?t=week"><span>Reddit r/Debt haftanın en iyileri</span><span>Aç ↗</span></a></li>
+          <li><a target="_blank" rel="noopener" href="https://www.reddit.com/r/EndTipping/top/?t=week"><span>Reddit r/EndTipping Top</span><span>Aç ↗</span></a></li>
+          <li><a target="_blank" rel="noopener" href="https://x.com/search?q=paycheck%20to%20paycheck%20doordash%20min_faves%3A500&f=top"><span>X (Twitter) maaş kavgaları</span><span>Aç ↗</span></a></li>
+        </ul>
+      </div>
     `;
+  }
+
+  function renderGuide() {
+    statusSummary.textContent = 'Roast ve yorum videolarında izlenmeyi öldüren 10 hata';
+    document.getElementById('streamHint').textContent = 'Etik değil, tamamen algoritma ve izlenme (retention) odaklı';
+    storyList.innerHTML = `
+      <div>
+        ${ROAST_MISTAKES.map(m => `
+          <article class="mistake-row">
+            <h3 class="mistake-title">${esc(m.title)}</h3>
+            <p class="mistake-bad"><strong>Neden izlenme öldürür:</strong> ${esc(m.bad)}</p>
+            <p class="mistake-fix"><strong>Doğrusu:</strong> ${esc(m.fix)}</p>
+          </article>
+        `).join('')}
+      </div>
+    `;
+    renderGuideDesk();
   }
 
   function renderAll(autoSelectFirst = false) {
@@ -1049,7 +1206,7 @@
         `<span class="meta-source">${esc(platName(it.platform))}</span>`,
         `<span>${esc(it.source)}</span>`,
         it.platform === 'reddit' ? `<span>${fmtNum(it.comments_count)} yorum</span>` : (it.views ? `<span>${fmtNum(it.views)} izlenme</span>` : ''),
-        (it.platform === 'reddit' && it.debate_ratio >= 45) ? `<span>%${Math.round(it.debate_ratio)} tartışma</span>` : '',
+        (it.platform === 'reddit' && it.debate_ratio >= 100) ? `<span>${(it.debate_ratio / 100).toFixed(1)}x yorum/oy</span>` : '',
         `<span class="meta-score">${it.roast_score} puan</span>`,
         savedFlag ? `<span class="meta-saved">Kayıtlı</span>` : ''
       ].filter(Boolean).join(' · ');
