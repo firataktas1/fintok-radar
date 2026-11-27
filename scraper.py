@@ -32,13 +32,15 @@ HEADERS = {
 }
 
 REDDIT_SOURCES = [
-    {"sub": "CalebHammer", "category": "budget", "label": "Bütçe & Borç"},
     {"sub": "MiddleClassFinance", "category": "budget", "label": "Bütçe & Borç"},
     {"sub": "personalfinance", "category": "budget", "label": "Bütçe & Borç"},
+    {"sub": "Debt", "category": "budget", "label": "Bütçe & Borç"},
+    {"sub": "LinkedInLunatics", "category": "gurus", "label": "Sahte Gurular", "require_finance": True},
+    {"sub": "antiMLM", "category": "gurus", "label": "Sahte Gurular"},
     {"sub": "wallstreetbets", "category": "losses", "label": "Borsa Kayıpları"},
+    {"sub": "EndTipping", "category": "traps", "label": "Şirket Tuzakları"},
     {"sub": "shrinkflation", "category": "traps", "label": "Şirket Tuzakları"},
-    {"sub": "assholedesign", "category": "traps", "label": "Şirket Tuzakları"},
-    {"sub": "mildlyinfuriating", "category": "traps", "label": "Şirket Tuzakları", "require_finance": True},
+    {"sub": "assholedesign", "category": "traps", "label": "Şirket Tuzakları", "require_finance": True},
 ]
 
 FINANCE_KEYWORDS = [
@@ -60,19 +62,27 @@ SPICY_ROAST_WORDS = [
     "millionaire", "hack", "glitch", "exposed", "roast", "audit", "black friday",
 ]
 
+# Raw roast targets on YouTube (actual gurus/bad hacks/flexes — NOT other YouTubers exposing them!)
+EXCLUDE_COMMENTARY_WORDS = [
+    "exposed", "debunked", "debunking", "roasted", "roasting", "reacts", "reaction",
+    "scam alert", "documentary", "honest ads", "why gurus", "fake guru", "financial audit",
+    "coffeezilla", "spencer cornelia", "caleb hammer",
+]
+
 YOUTUBE_QUERIES = [
-    {"query": "Caleb Hammer worst budget debt shorts", "category": "budget", "label": "Bütçe & Borç", "count": 5},
-    {"query": "fake finance guru exposed roasted shorts", "category": "gurus", "label": "Sahte Gurular", "count": 5},
-    {"query": "bad fintok money hack credit card debunked", "category": "hacks", "label": "FinTok Hileleri", "count": 5},
-    {"query": "hidden fees klarna shrinkflation scam finance", "category": "traps", "label": "Şirket Tuzakları", "count": 5},
+    {"query": "how I made 100k a month at 20 dropshipping shorts", "category": "gurus", "label": "Sahte Gurular", "count": 6, "raw_only": True},
+    {"query": "quit your 9 to 5 millionaire mindset passive income shorts", "category": "gurus", "label": "Sahte Gurular", "count": 6, "raw_only": True},
+    {"query": "credit card hack free money loophole shorts", "category": "hacks", "label": "FinTok Hileleri", "count": 6, "raw_only": True},
+    {"query": "make 1000 a day day trading strategy beginner shorts", "category": "hacks", "label": "FinTok Hileleri", "count": 5, "raw_only": True},
+    {"query": "my monthly budget paycheck to paycheck living in USA shorts", "category": "budget", "label": "Bütçe & Borç", "count": 5, "raw_only": True},
 ]
 
 SOCIAL_RSS_QUERIES = [
     {"platform": "tiktok", "query": "TikTok viral budget OR debt OR Klarna OR DoorDash OR paycheck when:14d", "category": "budget", "label": "Bütçe & Borç"},
-    {"platform": "tiktok", "query": "TikTok FinTok OR credit card hack OR fake finance guru OR scam when:30d", "category": "hacks", "label": "FinTok Hileleri"},
-    {"platform": "tiktok", "query": "TikTok shrinkflation OR tipping OR hidden fee OR Black Friday scam when:14d", "category": "traps", "label": "Şirket Tuzakları"},
-    {"platform": "instagram", "query": "Instagram viral finance OR budget OR debt OR credit card OR tipping when:30d", "category": "budget", "label": "Bütçe & Borç"},
-    {"platform": "instagram", "query": "Instagram fake guru OR crypto scam OR finance influencer exposed when:30d", "category": "gurus", "label": "Sahte Gurular"},
+    {"platform": "tiktok", "query": "TikTok FinTok credit card hack OR passive income OR hustle culture when:30d", "category": "hacks", "label": "FinTok Hileleri"},
+    {"platform": "tiktok", "query": "TikTok shrinkflation OR tipping OR hidden fee OR Black Friday price when:14d", "category": "traps", "label": "Şirket Tuzakları"},
+    {"platform": "instagram", "query": "Instagram luxury hustle coach OR crypto guru OR dropshipping lifestyle when:30d", "category": "gurus", "label": "Sahte Gurular"},
+    {"platform": "instagram", "query": "Instagram viral budget breakdown OR paycheck OR tipping outrage when:30d", "category": "budget", "label": "Bütçe & Borç"},
 ]
 
 
@@ -387,8 +397,13 @@ def _fetch_single_youtube_query(cfg: dict[str, Any]) -> list[dict[str, Any]]:
                 title = (e.get("title") or "").strip()
                 if not vid or not title:
                     continue
-                views = int(e.get("view_count") or 0)
                 channel = e.get("channel") or e.get("uploader") or "YouTube"
+                # Filter out videos from OTHER commentary/debunk channels so user gets RAW targets to roast!
+                if cfg.get("raw_only"):
+                    low_check = f"{title} {channel}".lower()
+                    if any(bad in low_check for bad in EXCLUDE_COMMENTARY_WORDS):
+                        continue
+                views = int(e.get("view_count") or 0)
                 duration = int(e.get("duration") or 0)
                 url = f"https://www.youtube.com/watch?v={vid}"
                 thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
