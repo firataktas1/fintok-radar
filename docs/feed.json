@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T00:45:03.862727+00:00",
-  "updated_ts": 1795826703.862745,
+  "updated_at": "2026-11-28T14:37:41.405755+00:00",
+  "updated_ts": 1795876661.4057739,
   "days": 7,
-  "scan_seconds": 4.8,
+  "scan_seconds": 4.5,
   "counts": {
     "total": 25,
     "reddit": 5,
@@ -34,7 +34,7 @@
         "Interest"
       ],
       "created_ts": 1795417424.0,
-      "age_label": "4g",
+      "age_label": "5g",
       "top_comments": [
         {
           "author": "u/dopexile",
@@ -86,57 +86,57 @@
       ]
     },
     {
-      "id": "reddit_1y65k93",
-      "raw_id": "1y65k93",
+      "id": "reddit_1y6mmrz",
+      "raw_id": "1y6mmrz",
       "platform": "reddit",
       "source": "r/Debt",
       "category": "budget",
       "category_label": "Bütçe & Borç",
-      "title": "Lots of debt, 2 divorces and now I’m stuck with a mortgage. Please help!!",
-      "snippet": "I have made a lot of bad decisions (and a bad divorce/car accident) in my early 20s that led to me being in a lot of CC debt. I just bought a house with my spouse around two months ago, not obviously knowing that we were going to get a divorce 2 months later. The mortgage is in…",
-      "full_text": "I have made a lot of bad decisions (and a bad divorce/car accident) in my early 20s that led to me being in a lot of CC debt. I just bought a house with my spouse around two months ago, not obviously knowing that we were going to get a divorce 2 months later. The mortgage is in my name alone so he left me the house and I am struggling so bad. Income per month: $5,100 CC 1: $23,421, monthly payment $650 CC 2: $6,047, monthly payment $200 CC 3: $4,851, monthly payment $163 CC 4: $4,022, monthly payment $130 Car: $15,610, monthly payment $460 Mortgage: $201,000, monthly payment $1,680 This math seems doable until you factor in cell phone bill, electricity, gas, groceries, dog food, and everything else needed to live. I feel like I’m at rock bottom. I am debating filing for bankruptcy but I am in the military so I have a lot of fear and would struggle finding an apartment immediately after. I also fear the long term affects. I’ve considered debt relief programs but am also afraid of getting sued by the companies. I am unsure if I can afford a $1000 a month personal loan as I can’t seem to afford the CC payments. I need help or advice please, I feel like I have no options and my life is falling apart.",
-      "url": "https://www.reddit.com/r/Debt/comments/1y65k93/lots_of_debt_2_divorces_and_now_im_stuck_with_a/",
+      "title": "$110k in debt, income is $133k, but I'm drowning and it’s taking a toll on me badly. What are my options?",
+      "snippet": "**Background**: I'm a salaried employee in a high-cost-of-living city. Gross salary is $133k. After taxes, medical, and court-ordered child support, my take-home is about $2,200 per paycheck (paid every two weeks). I live alone, don't own a car (sold it to escape loan this past…",
+      "full_text": "**Background**: I'm a salaried employee in a high-cost-of-living city. Gross salary is $133k. After taxes, medical, and court-ordered child support, my take-home is about $2,200 per paycheck (paid every two weeks). I live alone, don't own a car (sold it to escape loan this past September), and I've never missed a payment on any account. **Debts (approx. balances, APR):** Personal loan: $88,200 at 19.0% (I consolidated two loans into this one in August; payment $2,338/mo) Credit card: $8,700 at 28.5% ($300/mo) Student loan: $5,900 at 2.8% ($65/mo) Store card (deferred interest): $2,000, first deadline Sept 2027, $778 due June 2028 Bank card (deferred interest): $3,750, must be paid in full by Aug 17, 2027 PayPal Credit (deferred interest): $700, first deadline Feb 2027 Two small cards: $317 at 26% and $175 at 23% **Monthly picture:** Take-home is about $4,400 in a regular month (two paychecks), plus $125 in work reimbursements. Living costs are about $2,650 (rent $2,003, food $100 (free at office that’s why and this is new), utilities, phone, internet, and small subscriptions), and debt minimums are about $3,000. That leaves me about $1,150 short in a regular month. Two months a year have three paychecks and run about $1,700 ahead, so the yearly average is about $800 short per month. Rent will go up at my next renewal in April that’s a guarantee. I had been expecting a promotio…",
+      "url": "https://www.reddit.com/r/Debt/comments/1y6mmrz/110k_in_debt_income_is_133k_but_im_drowning_and/",
       "thumbnail": "",
-      "likes": 23,
-      "comments_count": 90,
+      "likes": 68,
+      "comments_count": 111,
       "views": 0,
-      "debate_ratio": 391.3,
+      "debate_ratio": 163.2,
       "roast_score": 79,
       "reasons": [
-        "%391 Tartışma",
-        "90 Yorum",
-        "Debt"
+        "%163 Tartışma",
+        "111 Yorum",
+        "Credit Card"
       ],
-      "created_ts": 1795710914.0,
+      "created_ts": 1795762251.0,
       "age_label": "1g",
       "top_comments": [
         {
-          "author": "u/Neo_Anderson302",
-          "body": "Sell everything/ file bankrupt. Find out why you cant keep a healthy relationship with a man.",
-          "likes": 6,
-          "is_top_level": true
-        },
-        {
-          "author": "u/EarthOk2418",
-          "body": "Lean on your military connections. There are always people looking for short term housing during transfers (and military spouses who similarly find themselves needing their own space).",
+          "author": "u/LawfulnessRemote7121",
+          "body": "The Dave Ramsey plan is meant for people exactly like this.",
           "likes": 6,
           "is_top_level": false
         },
         {
-          "author": "u/Puzzleheaded-Bag2000",
-          "body": "Look into debt management. They negotiate the interest rates, bundle into one payment and they also close the cards once started. You can’t have any revolving debt while in the program. It does lower your credit but at this point, who cares, it can be rebuilt. I did one as I was 24K in credit card debt. During the program, I felt relief as a I watched dolla…",
-          "likes": 5,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Potential_Mirror_450",
-          "body": "This is just negativity and isn’t one bit helpful, Be a decent human being",
-          "likes": 5,
+          "author": "u/DifferentGear5785",
+          "body": "Day trading is awful advice. Don't tell someone dying of debt to take up gambling.",
+          "likes": 6,
           "is_top_level": false
         },
         {
-          "author": "u/dnjlly",
-          "body": "Thank you so much. I’m not in the best headspace at the moment so I’ll take a breather before making any rash decisions. The house also comes with an electricity bill, $100 bill from the city from trash sewer and water and then another $80 or so for gas. So an apartment would alleviate those expenses. But I’m in the military and will be stationed here for a…",
+          "author": "u/lmb123454321",
+          "body": "The interest rate on your personal loan is the way too high. You’re paying almost $20,000/year in interest. I would try to negotiate that rate down. You can even let the lender know that if they don’t work with you, bankruptcy may make the most sense.",
+          "likes": 4,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Potential_Balance_34",
+          "body": "I never recommend borrowing from retirement to pay debt, but if there was ever a time, it’s this.",
+          "likes": 4,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Subject-Ad2195",
+          "body": "This. No point in bankruptcy or paying any of it off if he’s clearly going to be back in the same spot after a few years.",
           "likes": 4,
           "is_top_level": false
         }
@@ -145,7 +145,7 @@
         {
           "badge": "Yön 1 · Sert Roast",
           "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($110k rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -160,66 +160,66 @@
       ]
     },
     {
-      "id": "reddit_1y6mmrz",
-      "raw_id": "1y6mmrz",
+      "id": "reddit_1y7bkiz",
+      "raw_id": "1y7bkiz",
       "platform": "reddit",
-      "source": "r/Debt",
+      "source": "r/personalfinance",
       "category": "budget",
       "category_label": "Bütçe & Borç",
-      "title": "$110k in debt, income is $133k, but I'm drowning and it’s taking a toll on me badly. What are my options?",
-      "snippet": "**Background**: I'm a salaried employee in a high-cost-of-living city. Gross salary is $133k. After taxes, medical, and court-ordered child support, my take-home is about $2,200 per paycheck (paid every two weeks). I live alone, don't own a car (sold it to escape loan this past…",
-      "full_text": "**Background**: I'm a salaried employee in a high-cost-of-living city. Gross salary is $133k. After taxes, medical, and court-ordered child support, my take-home is about $2,200 per paycheck (paid every two weeks). I live alone, don't own a car (sold it to escape loan this past September), and I've never missed a payment on any account. **Debts (approx. balances, APR):** Personal loan: $88,200 at 19.0% (I consolidated two loans into this one in August; payment $2,338/mo) Credit card: $8,700 at 28.5% ($300/mo) Student loan: $5,900 at 2.8% ($65/mo) Store card (deferred interest): $2,000, first deadline Sept 2027, $778 due June 2028 Bank card (deferred interest): $3,750, must be paid in full by Aug 17, 2027 PayPal Credit (deferred interest): $700, first deadline Feb 2027 Two small cards: $317 at 26% and $175 at 23% **Monthly picture:** Take-home is about $4,400 in a regular month (two paychecks), plus $125 in work reimbursements. Living costs are about $2,650 (rent $2,003, food $100 (free at office that’s why and this is new), utilities, phone, internet, and small subscriptions), and debt minimums are about $3,000. That leaves me about $1,150 short in a regular month. Two months a year have three paychecks and run about $1,700 ahead, so the yearly average is about $800 short per month. Rent will go up at my next renewal in April that’s a guarantee. I had been expecting a promotio…",
-      "url": "https://www.reddit.com/r/Debt/comments/1y6mmrz/110k_in_debt_income_is_133k_but_im_drowning_and/",
+      "title": "I'm giving up on home ownership; what else can I safely invest my considerable savings in?",
+      "snippet": "I've been in a situation where, despite my below median or even average income for the past several years, I've been about to build a considerable savings, in the low 6 digits. A couple years ago I thought \"now's the time to buy a home\", I figured if I buy a small enough home, w…",
+      "full_text": "I've been in a situation where, despite my below median or even average income for the past several years, I've been about to build a considerable savings, in the low 6 digits. A couple years ago I thought \"now's the time to buy a home\", I figured if I buy a small enough home, with my savings as a deposit, I could manage the mortgage even on my low income. I was 100% wrong. The monthly payments are fucking insane even with one third down, nevermind 20%. And I've seen listings within my price range slowly disappear to the point where new listings aren't replacing them anymore. So I've come to the realization that home ownership is no longer an option. If I keep saving money for a bigger down payment, the prices will also keep going up and I'm tired of chasing that. So I'm looking for something SAFE and reliable to put my money into. I've already got some money in stocks (regular portfolio and IRA) but I'm in no way going to dump my entire savings into that crap shoot right now. Only other thing I can think of is to buy some CDs and bonds, so I'm hoping someone can offer some different advice. Thank you.",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1y7bkiz/im_giving_up_on_home_ownership_what_else_can_i/",
       "thumbnail": "",
-      "likes": 52,
-      "comments_count": 98,
+      "likes": 45,
+      "comments_count": 58,
       "views": 0,
-      "debate_ratio": 188.5,
-      "roast_score": 78,
+      "debate_ratio": 128.9,
+      "roast_score": 77,
       "reasons": [
-        "%188 Tartışma",
-        "98 Yorum",
-        "Credit Card"
+        "%128 Tartışma",
+        "Insane",
+        "Taze"
       ],
-      "created_ts": 1795762251.0,
-      "age_label": "17sa",
+      "created_ts": 1795835353.0,
+      "age_label": "11sa",
       "top_comments": [
         {
-          "author": "u/TacoNomad",
-          "body": "Stop buying stuff. Get a roommate. Work the Dave Ramsey plan. I don't normally recommend that, but you have a huge spending problem that you need to get under control",
-          "likes": 11,
-          "is_top_level": true
-        },
-        {
-          "author": "u/newflip",
-          "body": "Terrible comment and idea. Money in retirement accounts are protected. He's better off filing bankruptcy because it's a cash flow issue.",
-          "likes": 7,
+          "author": "u/horangiwhakkatchi",
+          "body": "A 400K house could be a shack in many places on the west coast. That's not an expensive house by any stretch of the imagination.",
+          "likes": 107,
           "is_top_level": false
         },
         {
-          "author": "u/DifferentGear5785",
-          "body": "Day trading is awful advice. Don't tell someone dying of debt to take up gambling.",
-          "likes": 5,
-          "is_top_level": false
-        },
-        {
-          "author": "u/lmb123454321",
-          "body": "The interest rate on your personal loan is the way too high. You’re paying almost $20,000/year in interest. I would try to negotiate that rate down. You can even let the lender know that if they don’t work with you, bankruptcy may make the most sense.",
-          "likes": 3,
+          "author": "u/Resident-Switch8030",
+          "body": "You’ve been able to save 6 figures into your savings but can’t afford a small house while putting 1/3 down?… Where the hell do you live???",
+          "likes": 102,
           "is_top_level": true
         },
         {
-          "author": "u/LawfulnessRemote7121",
-          "body": "The Dave Ramsey plan is meant for people exactly like this.",
-          "likes": 3,
+          "author": "u/Fun-Owl6367",
+          "body": "They probably have 100k in savings and make about the same. Buying a 400k house at 7% with a 300k mortgage is still going to be nearly 3k/m",
+          "likes": 79,
+          "is_top_level": false
+        },
+        {
+          "author": "u/FalconCrust",
+          "body": "The advantages of home ownership have severly degraded recently.",
+          "likes": 71,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Cirement",
+          "body": "I'm in California, near Riverside. There were condos in my area in the $270k-$300k range but like I said, they're gone now. Aside from the monthly payments still being stupid high, the HOA fees are stupid high too, why the hell do I have to pay $400 if I don't even have a lawn??",
+          "likes": 65,
           "is_top_level": false
         }
       ],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($110k rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -255,7 +255,7 @@
         "Tip"
       ],
       "created_ts": 1794816000.0,
-      "age_label": "11g",
+      "age_label": "12g",
       "top_comments": [],
       "directions": [
         {
@@ -276,192 +276,66 @@
       ]
     },
     {
-      "id": "youtube_ygoWKbKbUmQ",
-      "raw_id": "ygoWKbKbUmQ",
-      "platform": "youtube",
-      "source": "The Zac Rios Show",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of The Most INSANE Credit Card Debt",
-      "snippet": "The Zac Rios Show · 4919sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=ygoWKbKbUmQ",
-      "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 322600,
-      "debate_ratio": 0.0,
-      "roast_score": 75,
-      "reasons": [
-        "322.6K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1795740300.8437655,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_tIToA7BH1xo",
-      "raw_id": "tIToA7BH1xo",
-      "platform": "youtube",
-      "source": "Zac Rios",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "32 Minutes of AWFUL Credit Card Debt in 2024...",
-      "snippet": "Zac Rios · 1936sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=tIToA7BH1xo",
-      "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1061383,
-      "debate_ratio": 0.0,
-      "roast_score": 73,
-      "reasons": [
-        "1.1M İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1795740300.8436327,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_jafjJWxj0a8",
-      "raw_id": "jafjJWxj0a8",
-      "platform": "youtube",
-      "source": "Zac Rios",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "27 Minutes of AWFUL Credit Card Debt in 2025",
-      "snippet": "Zac Rios · 1636sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=jafjJWxj0a8",
-      "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 885494,
-      "debate_ratio": 0.0,
+      "id": "reddit_1y7fqn0",
+      "raw_id": "1y7fqn0",
+      "platform": "reddit",
+      "source": "r/wallstreetbets",
+      "category": "losses",
+      "category_label": "Borsa Kayıpları",
+      "title": "These Black Friday lines have to be a bull signal, right?",
+      "snippet": "Everyone has been saying for years that consumer sentiment has been in the toilet. Keep hearing how people are on the brink financially. I go to the mall earlier and holy money balls. That was the largest Black Friday crowd I’ve seen in at least five years. Not what I was expect…",
+      "full_text": "Everyone has been saying for years that consumer sentiment has been in the toilet. Keep hearing how people are on the brink financially. I go to the mall earlier and holy money balls. That was the largest Black Friday crowd I’ve seen in at least five years. Not what I was expecting at all. Feels like this has to be a good sign for Q4 profits for retailers. Maybe a turning point in consumer mindset?",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7fqn0/these_black_friday_lines_have_to_be_a_bull_signal/",
+      "thumbnail": "",
+      "likes": 144,
+      "comments_count": 118,
+      "views": 0,
+      "debate_ratio": 81.9,
       "roast_score": 72,
       "reasons": [
-        "885.5K İzlenme",
-        "Credit Card"
+        "%81 Tartışma",
+        "118 Yorum",
+        "Black Friday"
       ],
-      "created_ts": 1795740300.843501,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1y6f89c",
-      "raw_id": "1y6f89c",
-      "platform": "reddit",
-      "source": "r/Debt",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "93k in debt, should I consider bankruptcy?",
-      "snippet": "Coming here for some advice. I take home 3,500 a month. I have 25k in cc debt, 34k left to pay on car, and 35k student loans. On top of paying those off and basic necessities, I am left with barely anything every month. I currently live with a partner who has been more than kind…",
-      "full_text": "Coming here for some advice. I take home 3,500 a month. I have 25k in cc debt, 34k left to pay on car, and 35k student loans. On top of paying those off and basic necessities, I am left with barely anything every month. I currently live with a partner who has been more than kind enough to let me live rent free. What do I do?",
-      "url": "https://www.reddit.com/r/Debt/comments/1y6f89c/93k_in_debt_should_i_consider_bankruptcy/",
-      "thumbnail": "",
-      "likes": 11,
-      "comments_count": 42,
-      "views": 0,
-      "debate_ratio": 381.8,
-      "roast_score": 70,
-      "reasons": [
-        "%381 Tartışma",
-        "Debt",
-        "Taze"
-      ],
-      "created_ts": 1795737563.0,
-      "age_label": "1g",
+      "created_ts": 1795849251.0,
+      "age_label": "7sa",
       "top_comments": [
         {
-          "author": "u/TheTruth-Teller",
-          "body": "If you haven't already, you should definitely consider cutting up your cards and stop spending money you don't have.",
-          "likes": 22,
-          "is_top_level": true
+          "author": "u/Legitimate_Cable_811",
+          "body": "Record high credit card debt stemming from wider adoption of credit card and inflation bro. Adjusted for inflation it's remained flat.",
+          "likes": 26,
+          "is_top_level": false
         },
         {
-          "author": "u/Poemhome",
-          "body": "Get a cheaper car. Do you really need a 34k+ car? No you don’t. You could save 20k there easy",
+          "author": "u/-ReasonableDoubt",
+          "body": "The people have nothing left!!! Sent from my iPhone 17 Pro Max S",
+          "likes": 18,
+          "is_top_level": false
+        },
+        {
+          "author": "u/toweljuice",
+          "body": "Umm. Thats exactly what it is. If its packed on a major sale day and no other days, being packed is a sign.",
+          "likes": 14,
+          "is_top_level": false
+        },
+        {
+          "author": "u/fizzyknickers69",
+          "body": "No it’s not. Its has been climbling significantly for last 5 years. Even with inflation it’s staggering.",
+          "likes": 11,
+          "is_top_level": false
+        },
+        {
+          "author": "u/SPXQuantAlgo",
+          "body": "Buy now pay never",
           "likes": 10,
-          "is_top_level": true
-        },
-        {
-          "author": "u/axialmeow12",
-          "body": "Why on earth did you buy such an expensive car?? I have zero debt and wouldn’t spend that.",
-          "likes": 7,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Practical_Avocado971",
-          "body": "Re-evaluate your life with credit cards because you're not very good at it.",
-          "likes": 6,
-          "is_top_level": true
-        },
-        {
-          "author": "u/JD-36",
-          "body": "Bankruptcy will not help student loan debt",
-          "likes": 5,
-          "is_top_level": true
+          "is_top_level": false
         }
       ],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına (93k rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Yön 1 · Tüketici Öfkesi",
+          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
+          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -472,90 +346,6 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "youtube_U8jVacQS9DI",
-      "raw_id": "U8jVacQS9DI",
-      "platform": "youtube",
-      "source": "The Zac Rios Show",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
-      "snippet": "The Zac Rios Show · 4226sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
-      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 364463,
-      "debate_ratio": 0.0,
-      "roast_score": 69,
-      "reasons": [
-        "364.5K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1795740300.8439102,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_Infuriatedairportc_1",
-      "raw_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUlzUkJKRmhxN1M2Rk9mTDBCcFVlX3VFZFF0WlpwSkYxQktUWEhrWkFuektlaUdKVkhRRHJ3aEF0QTU1TnhzS1pUbUQwclVFQnlHbEkyR2tqSDNkdF9mSUlGbDV1cHFhdHlhYU1qd2dZTTNMd0lSWmJiUVo4Yk95a2xzLVVabW80bGQxXzN6V2RtaVg3b092LTFOU3dISHFyUUNKLUFDOA?oc=5",
-      "platform": "tiktok",
-      "source": "New York Post",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Infuriated airport customer charged ‘employee and retention’ fee — at a self-checkout counter",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (New York Post).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUlzUkJKRmhxN1M2Rk9mTDBCcFVlX3VFZFF0WlpwSkYxQktUWEhrWkFuektlaUdKVkhRRHJ3aEF0QTU1TnhzS1pUbUQwclVFQnlHbEkyR2tqSDNkdF9mSUlGbDV1cHFhdHlhYU1qd2dZTTNMd0lSWmJiUVo4Yk95a2xzLVVabW80bGQxXzN6V2RtaVg3b092LTFOU3dISHFyUUNKLUFDOA?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 69,
-      "reasons": [
-        "New York Post",
-        "Fee"
-      ],
-      "created_ts": 1793779200.0,
-      "age_label": "23g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -615,14 +405,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 248018,
+      "views": 248126,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "248.0K İzlenme",
+        "248.1K İzlenme",
         "Scam"
       ],
-      "created_ts": 1795740301.3598435,
+      "created_ts": 1795790259.1152391,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -657,14 +447,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2761194,
+      "views": 2761224,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1795740301.1001348,
+      "created_ts": 1795790258.7825384,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -686,34 +476,34 @@
       ]
     },
     {
-      "id": "tiktok_A78yearoldDoorDash_5",
-      "raw_id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYUE2NzZ6d2NyMGN4UzlBalFkcVZFYzI1b3hYUUlXcnVjVHpTNnpmMjFpZTVFQ3N2VmhSVWZ4VzhwZENZczFQMk1PdmI5dW9MRXc2b1lVWFNkUVZXNU9NdXJuNzFUdmhvcDBBVEx3aFVmYzBlMFU3eVhreUNzMF85djJsMXdpNU1sMWlpaWx4a2VpOWd3NjBEREpQWDQ3THdRTDJZLXdzcjlkU2dMclJjaFc3TFloWlMwcnM3M0ZPUEJTN0tGRUR0QXZYSndUTmFsQXBvQkl4WS05S1VXb082Z3JIdTdISldtdEhwUWFxeXJ6bzg?oc=5",
+      "id": "tiktok_Infuriatedairportc_2",
+      "raw_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUlzUkJKRmhxN1M2Rk9mTDBCcFVlX3VFZFF0WlpwSkYxQktUWEhrWkFuektlaUdKVkhRRHJ3aEF0QTU1TnhzS1pUbUQwclVFQnlHbEkyR2tqSDNkdF9mSUlGbDV1cHFhdHlhYU1qd2dZTTNMd0lSWmJiUVo4Yk95a2xzLVVabW80bGQxXzN6V2RtaVg3b092LTFOU3dISHFyUUNKLUFDOA?oc=5",
       "platform": "tiktok",
-      "source": "El Cronista",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "A 78-year-old DoorDash driver got nearly $1 million in donations to retire. But he will keep delivering: “I feel good being useful”",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (El Cronista).",
+      "source": "New York Post",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Infuriated airport customer charged ‘employee and retention’ fee — at a self-checkout counter",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (New York Post).",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYUE2NzZ6d2NyMGN4UzlBalFkcVZFYzI1b3hYUUlXcnVjVHpTNnpmMjFpZTVFQ3N2VmhSVWZ4VzhwZENZczFQMk1PdmI5dW9MRXc2b1lVWFNkUVZXNU9NdXJuNzFUdmhvcDBBVEx3aFVmYzBlMFU3eVhreUNzMF85djJsMXdpNU1sMWlpaWx4a2VpOWd3NjBEREpQWDQ3THdRTDJZLXdzcjlkU2dMclJjaFc3TFloWlMwcnM3M0ZPUEJTN0tGRUR0QXZYSndUTmFsQXBvQkl4WS05S1VXb082Z3JIdTdISldtdEhwUWFxeXJ6bzg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUlzUkJKRmhxN1M2Rk9mTDBCcFVlX3VFZFF0WlpwSkYxQktUWEhrWkFuektlaUdKVkhRRHJ3aEF0QTU1TnhzS1pUbUQwclVFQnlHbEkyR2tqSDNkdF9mSUlGbDV1cHFhdHlhYU1qd2dZTTNMd0lSWmJiUVo4Yk95a2xzLVVabW80bGQxXzN6V2RtaVg3b092LTFOU3dISHFyUUNKLUFDOA?oc=5",
       "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 61,
+      "roast_score": 67,
       "reasons": [
-        "El Cronista",
-        "Doordash"
+        "New York Post",
+        "Fee"
       ],
-      "created_ts": 1795610146.0,
-      "age_label": "2g",
+      "created_ts": 1793779200.0,
+      "age_label": "24g",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($1 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Yön 1 · Tüketici Öfkesi",
+          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
+          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -721,9 +511,92 @@
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "youtube_wyd8xTFlsT8",
+      "raw_id": "wyd8xTFlsT8",
+      "platform": "youtube",
+      "source": "Zac V2",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Fake Guru Epidemic is Getting Worse in 2026",
+      "snippet": "Zac V2 · 928sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=wyd8xTFlsT8",
+      "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 382100,
+      "debate_ratio": 0.0,
+      "roast_score": 65,
+      "reasons": [
+        "382.1K İzlenme",
+        "Guru"
+      ],
+      "created_ts": 1795790259.114562,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "youtube_jfW6gL6hKhk",
+      "raw_id": "jfW6gL6hKhk",
+      "platform": "youtube",
+      "source": "Alex Hormozi",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
+      "snippet": "Alex Hormozi · 945sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
+      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 1700772,
+      "debate_ratio": 0.0,
+      "roast_score": 61,
+      "reasons": [
+        "1.7M İzlenme"
+      ],
+      "created_ts": 1795790257.9609063,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -749,7 +622,7 @@
         "Crypto"
       ],
       "created_ts": 1793430000.0,
-      "age_label": "27g",
+      "age_label": "28g",
       "top_comments": [],
       "directions": [
         {
@@ -791,7 +664,7 @@
         "Scam"
       ],
       "created_ts": 1793779200.0,
-      "age_label": "23g",
+      "age_label": "24g",
       "top_comments": [],
       "directions": [
         {
@@ -808,6 +681,48 @@
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
           "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
           "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_HowtoMakeMoneyonTi_0",
+      "raw_id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUzhlTmRETjhucGFEdUg2eGowRVo5S1pIclRSTEJQS1ZjUHBfcDBGNFZRNmRncEptSGFBYlYtaWJkMHhob3NLb3JRdTJiNjZabldMWmlhUkRpZDR0TjAyT01vV1dJSkIwUlRBMDE0dXEzYXZxTHo4?oc=5",
+      "platform": "tiktok",
+      "source": "NerdWallet",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "How to Make Money on TikTok",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (NerdWallet).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUzhlTmRETjhucGFEdUg2eGowRVo5S1pIclRSTEJQS1ZjUHBfcDBGNFZRNmRncEptSGFBYlYtaWJkMHhob3NLb3JRdTJiNjZabldMWmlhUkRpZDR0TjAyT01vV1dJSkIwUlRBMDE0dXEzYXZxTHo4?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 59,
+      "reasons": [
+        "NerdWallet",
+        "Money"
+      ],
+      "created_ts": 1795161600.0,
+      "age_label": "8g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     },
@@ -833,7 +748,7 @@
         "Crypto"
       ],
       "created_ts": 1793952000.0,
-      "age_label": "21g",
+      "age_label": "22g",
       "top_comments": [],
       "directions": [
         {
@@ -875,7 +790,7 @@
         "Hack"
       ],
       "created_ts": 1793516400.0,
-      "age_label": "26g",
+      "age_label": "27g",
       "top_comments": [],
       "directions": [
         {
@@ -917,7 +832,7 @@
         "Budget"
       ],
       "created_ts": 1795075200.0,
-      "age_label": "8g",
+      "age_label": "9g",
       "top_comments": [],
       "directions": [
         {
@@ -938,34 +853,75 @@
       ]
     },
     {
-      "id": "tiktok_HowtoMakeMoneyonTi_1",
-      "raw_id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUzhlTmRETjhucGFEdUg2eGowRVo5S1pIclRSTEJQS1ZjUHBfcDBGNFZRNmRncEptSGFBYlYtaWJkMHhob3NLb3JRdTJiNjZabldMWmlhUkRpZDR0TjAyT01vV1dJSkIwUlRBMDE0dXEzYXZxTHo4?oc=5",
-      "platform": "tiktok",
-      "source": "NerdWallet",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "How to Make Money on TikTok",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (NerdWallet).",
+      "id": "youtube_AzMrW4S0Znc",
+      "raw_id": "AzMrW4S0Znc",
+      "platform": "youtube",
+      "source": "Atrioc",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Worst Financial Advice on Tik Tok",
+      "snippet": "Atrioc · 730sn",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUzhlTmRETjhucGFEdUg2eGowRVo5S1pIclRSTEJQS1ZjUHBfcDBGNFZRNmRncEptSGFBYlYtaWJkMHhob3NLb3JRdTJiNjZabldMWmlhUkRpZDR0TjAyT01vV1dJSkIwUlRBMDE0dXEzYXZxTHo4?oc=5",
-      "thumbnail": "",
+      "url": "https://www.youtube.com/watch?v=AzMrW4S0Znc",
+      "thumbnail": "https://i.ytimg.com/vi/AzMrW4S0Znc/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 0,
+      "views": 2809430,
+      "debate_ratio": 0.0,
+      "roast_score": 58,
+      "reasons": [
+        "2.8M İzlenme",
+        "Worst"
+      ],
+      "created_ts": 1795790259.1143367,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "youtube_vgzeMMA4cIk",
+      "raw_id": "vgzeMMA4cIk",
+      "platform": "youtube",
+      "source": "Cam Vito",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "How I Made $32,000 in 30 Days Dropshipping With NO MONEY",
+      "snippet": "Cam Vito · 551sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=vgzeMMA4cIk",
+      "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 293378,
       "debate_ratio": 0.0,
       "roast_score": 57,
       "reasons": [
-        "NerdWallet",
-        "Money"
+        "293.4K İzlenme"
       ],
-      "created_ts": 1795161600.0,
-      "age_label": "7g",
+      "created_ts": 1795790257.9606419,
+      "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($32,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -973,9 +929,9 @@
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -993,13 +949,13 @@
       "thumbnail": "https://i.ytimg.com/vi/nnHmyAeY104/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1043230,
+      "views": 1043252,
       "debate_ratio": 0.0,
       "roast_score": 56,
       "reasons": [
         "1.0M İzlenme"
       ],
-      "created_ts": 1795740300.78945,
+      "created_ts": 1795790258.6801932,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -1034,13 +990,13 @@
       "thumbnail": "https://i.ytimg.com/vi/Lg4sXF9yHGY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 223703,
+      "views": 223785,
       "debate_ratio": 0.0,
       "roast_score": 56,
       "reasons": [
-        "223.7K İzlenme"
+        "223.8K İzlenme"
       ],
-      "created_ts": 1795740300.7893133,
+      "created_ts": 1795790258.679721,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -1104,33 +1060,75 @@
       ]
     },
     {
-      "id": "youtube_fPVxWgD83bg",
-      "raw_id": "fPVxWgD83bg",
+      "id": "youtube_ygoWKbKbUmQ",
+      "raw_id": "ygoWKbKbUmQ",
       "platform": "youtube",
-      "source": "Lander Schlessinger",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "I Tried Turning $10 into $1,000 in a Week Day Trading",
-      "snippet": "Lander Schlessinger · 1330sn",
+      "source": "YouTube",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "Let's Watch 1 Hour of The Most INSANE Credit Card Debt",
+      "snippet": "YouTube · 4919sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=fPVxWgD83bg",
-      "thumbnail": "https://i.ytimg.com/vi/fPVxWgD83bg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ygoWKbKbUmQ",
+      "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 531658,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 54,
+      "roast_score": 53,
       "reasons": [
-        "531.7K İzlenme"
+        "Credit Card"
       ],
-      "created_ts": 1795740300.7897189,
+      "created_ts": 1795790258.740687,
       "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_TravelerBuys2199Bo_3",
+      "raw_id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MXJmTDRKS2ZNb09zclJJNHVQTzhkUTRwNTM3dGxlSmFFVVNmNDN2VTljUTFNQlNuR0Y5YU1YdGhQX0U5M0hQU3Q1RDhZQ3VzUDBPNTdGcVlUN0pQWi1Ib19pakd3RU9xRXpDb3UyTFBJTDlFSW9wVWp4RHY?oc=5",
+      "platform": "tiktok",
+      "source": "BroBible",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Traveler Buys $21.99 Book At JFK Airport. Then He Checks His Receipt—And Sees A Surprise Surcharge",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (BroBible).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MXJmTDRKS2ZNb09zclJJNHVQTzhkUTRwNTM3dGxlSmFFVVNmNDN2VTljUTFNQlNuR0Y5YU1YdGhQX0U5M0hQU3Q1RDhZQ3VzUDBPNTdGcVlUN0pQWi1Ib19pakd3RU9xRXpDb3UyTFBJTDlFSW9wVWp4RHY?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 53,
+      "reasons": [
+        "BroBible",
+        "$Amount"
+      ],
+      "created_ts": 1794124800.0,
+      "age_label": "20g",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($10 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($21.99 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -1145,43 +1143,43 @@
       ]
     },
     {
-      "id": "youtube_xHU5MHuUSKI",
-      "raw_id": "xHU5MHuUSKI",
+      "id": "youtube_bCRj22g5sVc",
+      "raw_id": "bCRj22g5sVc",
       "platform": "youtube",
-      "source": "Craig Percoco",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "How To Start Day Trading As A Beginner In 2025 [Full Tutorial]",
-      "snippet": "Craig Percoco · 1646sn",
+      "source": "Coffeezilla",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "Grant Cardone's Crazy Billionaire Advice",
+      "snippet": "Coffeezilla · 725sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=xHU5MHuUSKI",
-      "thumbnail": "https://i.ytimg.com/vi/xHU5MHuUSKI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bCRj22g5sVc",
+      "thumbnail": "https://i.ytimg.com/vi/bCRj22g5sVc/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 7823546,
+      "views": 1860816,
       "debate_ratio": 0.0,
       "roast_score": 52,
       "reasons": [
-        "7.8M İzlenme"
+        "1.9M İzlenme"
       ],
-      "created_ts": 1795740300.78915,
+      "created_ts": 1795790259.1154425,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
         },
         {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
         },
         {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
         }
       ]
     }
