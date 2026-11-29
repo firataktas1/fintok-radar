@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T23:00:48.971472+00:00",
-  "updated_ts": 1795906848.9714885,
+  "updated_at": "2026-11-29T04:08:33.623354+00:00",
+  "updated_ts": 1795925313.6233742,
   "days": 7,
-  "scan_seconds": 6.8,
+  "scan_seconds": 7.2,
   "counts": {
     "total": 25,
     "reddit": 5,
@@ -86,108 +86,66 @@
       ]
     },
     {
-      "id": "instagram_MPSlost450Kinbanki_5",
-      "raw_id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLdERBSlpiS0pqbURyWk9xd2VjRWtYM0duLUdxNHl0RUNNLTBiWk1WSnJuSmtRTGVsUnlnbVctbDdtUjY0N3ZLdmhnd2UzaUR5ZTBfRG1adWFiVzdaZXhkak5RUmJ5UHM?oc=5",
-      "platform": "instagram",
-      "source": "FOX6 News Milwaukee",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "MPS lost $450K in bank impersonation scam, working to recover money",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (FOX6 News Milwaukee).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLdERBSlpiS0pqbURyWk9xd2VjRWtYM0duLUdxNHl0RUNNLTBiWk1WSnJuSmtRTGVsUnlnbVctbDdtUjY0N3ZLdmhnd2UzaUR5ZTBfRG1adWFiVzdaZXhkak5RUmJ5UHM?oc=5",
+      "id": "reddit_1y7wn37",
+      "raw_id": "1y7wn37",
+      "platform": "reddit",
+      "source": "r/wallstreetbets",
+      "category": "losses",
+      "category_label": "Borsa Kayıpları",
+      "title": "Does BTC sliding back below $60K actually matter for SPY heading into next week, or has the correlation finally decoupled?",
+      "snippet": "**With Bitcoin sliding more than 22% in November and struggling to hold the $60K level—while $SPY just closed Friday’s extended session above $730.78 on a three-day green streak—it’s hard not to wonder whether crypto weakness is a macro red flag for equities or just isolated cry…",
+      "full_text": "**With Bitcoin sliding more than 22% in November and struggling to hold the $60K level—while $SPY just closed Friday’s extended session above $730.78 on a three-day green streak—it’s hard not to wonder whether crypto weakness is a macro red flag for equities or just isolated crypto-specific noise.** **Looking at the broader picture, there are a few interesting dynamics playing out right now:** **• Diverging 2026 Performance: Over the past year, the S&P 500 is still solidly green while Bitcoin has seen steep drawdowns driven heavily by spot ETF outflows and derivatives liquidations. Historically, BTC carries 3x–5x the volatility of the S&P 500, meaning it tends to amplify equity sell-offs rather than cause them.** **• Rolling Correlation Is Misleading: Short-term 30-day Pearson correlations between BTC and SPY have spiked during macro liquidity shifts, which makes it** ***feel*** **like they move in lockstep. Yet when crypto faces asset-specific outflows ($5.7B+ in November ETF withdrawals alone), equities have repeatedly shrugged it off and traded on earnings, AI/semiconductor catalysts, and index dealer gamma instead.** **•The Weekend Liquidity Trap: Because BTC trades 24/7 while equity futures are closed until Sunday evening, weekend crypto dips often spook equity traders unnecessarily—unless BTC experiences a massive, multi-standard-deviation liquidation cascade (7%–10%+) t…",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7wn37/does_btc_sliding_back_below_60k_actually_matter/",
       "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
+      "likes": 91,
+      "comments_count": 213,
       "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 83,
+      "debate_ratio": 234.1,
+      "roast_score": 82,
       "reasons": [
-        "FOX6 News Milwaukee",
-        "Scam"
+        "%234 Tartışma",
+        "213 Yorum",
+        "Crypto"
       ],
-      "created_ts": 1793692800.0,
-      "age_label": "25g",
-      "top_comments": [],
+      "created_ts": 1795900123.0,
+      "age_label": "6sa",
+      "top_comments": [
+        {
+          "author": "u/coelomate",
+          "body": "bitcoin has no take backs. banks existed before cryptography did.",
+          "likes": 23,
+          "is_top_level": false
+        },
+        {
+          "author": "u/livingbkk",
+          "body": "Yeah, remember checks? Like we used to write \"i will give you money\" on a piece of shitty paper and stores would be like \"I totally believe you, here's what you asked for\". Fucking crazy. But it shows how centralized institutions are a huge benefit in finance. When something goes wrong, they can correct it. Crypto is fucked because there's no one to fix thi…",
+          "likes": 13,
+          "is_top_level": false
+        },
+        {
+          "author": "u/YellowBananas123",
+          "body": "This guy bros",
+          "likes": 11,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Vycid",
+          "body": "we actually don't know if there is. there's rumors there may be a polynomial-time factoring algorithm and P=NP a lot of cryptography basically comes down to the fact that it's very easy to multiply prime factors together, but very difficult to figure out what those prime factors were. so forward is easy, reverse is hard. this same \"easy to check, hard to fi…",
+          "likes": 10,
+          "is_top_level": false
+        },
+        {
+          "author": "u/CarrierAreArrived",
+          "body": "he's not even using Google AI Overview. He used GPT-3.5 back in 2022 when it went viral well before it could even search the web, asked that question and got a hallucination and never used it again, like 90% of AI deniers on reddit.",
+          "likes": 9,
+          "is_top_level": false
+        }
+      ],
       "directions": [
         {
           "badge": "Yön 1 · İfşa & Alay",
           "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($450K rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1y7oucu",
-      "raw_id": "1y7oucu",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Graduating as Nurse Anesthetist next month. Need advice.",
-      "snippet": "Will be working as a Certified Registered Nurse Anesthetist starting in February. Yearly income will be about 218k. I have $165k in loans $15k of that is interest. I only have about $5k left. My fiancé works and makes about $35 an hour but he’s not the best with money but has be…",
-      "full_text": "Will be working as a Certified Registered Nurse Anesthetist starting in February. Yearly income will be about 218k. I have $165k in loans $15k of that is interest. I only have about $5k left. My fiancé works and makes about $35 an hour but he’s not the best with money but has been supporting us both through these last 3 years of school. Example- he eats out nearly every day, buys expensive gym supplements, multiple streaming subscriptions. No retirement set up. Only a few k saved up. Maybe I’m being too harsh…We are currently paying off our wedding/ honeymoon that is set for spring. 10k left to pay-parents not helping. Neither of us have car notes. Just insurance. House we live in we have 45k left to pay. I feel like I am drowning in debt. How can I best increase my wealth as quickly as possible? What advise do you have for someone in my situation? What should I invest in? How should I pay off these loans?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1y7oucu/graduating_as_nurse_anesthetist_next_month_need/",
-      "thumbnail": "",
-      "likes": 18,
-      "comments_count": 67,
-      "views": 0,
-      "debate_ratio": 372.2,
-      "roast_score": 77,
-      "reasons": [
-        "%372 Tartışma",
-        "Interest",
-        "Taze"
-      ],
-      "created_ts": 1795880146.0,
-      "age_label": "7sa",
-      "top_comments": [
-        {
-          "author": "u/crisalis",
-          "body": "At 218k/yr you’ll be taking home a NET of ~11-12k per month, that’s after taxes, insurance, retirement etc. which is more than enough money to pay down your mortgage, living expenses, and still have plenty of money left to throw into additional retirement and towards student loans. You will absolutely be able to afford a $5k/month loan payment and pay your…",
-          "likes": 123,
-          "is_top_level": true
-        },
-        {
-          "author": "u/RDubBull",
-          "body": "Poor Guy…. She states simultaneously that he’s both “bad with money” AND that “he’s carried the financial burden for 3 years while she finished school”…. How can both be true? He’s not in school why can’t he buy supplements and have Netflix AND HULU? WTF I feel bad for the guy, she’ll graduate, instantly be in the top 5% of ALL income earners in the country…",
-          "likes": 77,
-          "is_top_level": true
-        },
-        {
-          "author": "u/MaIngallsisaracist",
-          "body": "She and her fiancé MUST talk about financial habits. “Not the best with money” can kill a marriage.",
-          "likes": 77,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Affectionate_One_969",
-          "body": "I feel awful for him too. The way she wrote this she has no appreciation for him helping her, and seems to just care about herself. It is a shame because a guy can pour everything out and help his lady, but what she gives back is complaints about his finances….",
-          "likes": 31,
-          "is_top_level": false
-        },
-        {
-          "author": "u/IDooDoodAtTheMasters",
-          "body": "Don't meet with a financial advisor (yet). Meet with a (pre)marriage counselor. They will coach you both to learn how to work together in your relationship, and help you manage behaviors that differ between you. It's not about blaming anyone, or insisting one person change for the other. It's about coaching you both through these difficult areas of your rel…",
-          "likes": 27,
-          "is_top_level": true
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı (218k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($60K rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -198,48 +156,6 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "instagram_SECSues37MCryptoSc_3",
-      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "platform": "instagram",
-      "source": "Finance Magnates",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 77,
-      "reasons": [
-        "Finance Magnates",
-        "Scam"
-      ],
-      "created_ts": 1795075200.0,
-      "age_label": "9g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -286,6 +202,80 @@
       ]
     },
     {
+      "id": "reddit_1y820yu",
+      "raw_id": "1y820yu",
+      "platform": "reddit",
+      "source": "r/personalfinance",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Moving out at 20 with $22k saved and no job lined up, bad idea?",
+      "snippet": "**20F with $22k saved, Is moving across the country without a job financially irresponsible?** I'm 20F and planning to move from Texas to northern NJ in January. My boyfriend of four years lives there, but I'd be living separately with roommates and supporting myself. I've lived…",
+      "full_text": "**20F with $22k saved, Is moving across the country without a job financially irresponsible?** I'm 20F and planning to move from Texas to northern NJ in January. My boyfriend of four years lives there, but I'd be living separately with roommates and supporting myself. I've lived with my parents since high school and really want to experience independence. I have $22k in savings, a paid-off car, and currently bring home around $3,600/month between my full-time job and two side jobs. I live rent-free, am pursuing my bachelor's in marketing online, and have professional experience in marketing, events, and administration and also licensed as an esthetician. I found a furnished room that was originally supposed to be around $1,000/month with utilities included and a month-to-month agreement. The actual lease is $1,200/month with a one-year commitment and potential rent and utility increases. My estimated living expenses are $2,700–$2,900/month, plus $3k–$4.5k in moving costs. However, I don't have a job lined up in NJ. Part of me wants to take the risk while I'm young, but I'm wondering if staying home another 6–12 months, saving $40k–$45k, and securing employment first would be smarter. Would you take the leap or postpone the move? Am I being overly cautious? I'd love to hear from anyone who has been in a similar situation.",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1y820yu/moving_out_at_20_with_22k_saved_and_no_job_lined/",
+      "thumbnail": "",
+      "likes": 23,
+      "comments_count": 125,
+      "views": 0,
+      "debate_ratio": 543.5,
+      "roast_score": 75,
+      "reasons": [
+        "%543 Tartışma",
+        "125 Yorum",
+        "Rent"
+      ],
+      "created_ts": 1795915332.0,
+      "age_label": "2sa",
+      "top_comments": [
+        {
+          "author": "u/PicklesNBacon",
+          "body": "You wouldn’t even be able to sign a lease without proof of income",
+          "likes": 48,
+          "is_top_level": false
+        },
+        {
+          "author": "u/m0rdecai665",
+          "body": "In this current economy, yes it would not be advisable. You'll eat through that 22k before you even realize it.",
+          "likes": 20,
+          "is_top_level": false
+        },
+        {
+          "author": "u/barnett9",
+          "body": "> marketing is going to be a dying field because of AI I disagree with this, I actually think marketing will become a higher demand, if more competitive industry due to AI",
+          "likes": 13,
+          "is_top_level": false
+        },
+        {
+          "author": "u/chaoticinfluencer",
+          "body": "If I stop and think of all of the people I know and what field they're in, the people who have been laid off the most over the last 5 years have all been people whose jobs fall under the marketing umbrella. Graphic designers, creative ~~designers~~ directors, and communications specifically.",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/LadiesOfLlangollen",
+          "body": "I'm going to go against the grain here and say do it. $22k goes a long way if you're thrifty and have roommates. If it doesn't work out and you have to move back in with your family and find another job, that's fine in your early 20s",
+          "likes": 7,
+          "is_top_level": true
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($22k rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
       "id": "youtube_ygoWKbKbUmQ",
       "raw_id": "ygoWKbKbUmQ",
       "platform": "youtube",
@@ -299,14 +289,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 322795,
+      "views": 322865,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "322.8K İzlenme",
+        "322.9K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1795820444.131266,
+      "created_ts": 1795838908.1484997,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -339,18 +329,18 @@
       "full_text": "",
       "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7silh/ai_labs_sitting_on_bombshell_revelations_that/",
       "thumbnail": "https://external-preview.redd.it/qjwzqjGA5LmzbG_AWtYqt0pGghWTOZdDmo3JGBKuc_o.jpeg?auto=webp&s=23c77dac77c7b4f3056840380a31e87d2b4f928d",
-      "likes": 374,
-      "comments_count": 320,
+      "likes": 375,
+      "comments_count": 317,
       "views": 0,
-      "debate_ratio": 85.6,
+      "debate_ratio": 84.5,
       "roast_score": 73,
       "reasons": [
-        "%85 Tartışma",
-        "320 Yorum",
+        "%84 Tartışma",
+        "317 Yorum",
         "Taze"
       ],
       "created_ts": 1795889536.0,
-      "age_label": "4sa",
+      "age_label": "9sa",
       "top_comments": [
         {
           "author": "u/fubar_giver",
@@ -415,14 +405,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1062066,
+      "views": 1062304,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1795820444.1322007,
+      "created_ts": 1795838908.149074,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -444,140 +434,66 @@
       ]
     },
     {
-      "id": "reddit_1y7ekn3",
-      "raw_id": "1y7ekn3",
+      "id": "reddit_1y816wl",
+      "raw_id": "1y816wl",
       "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "How do you keep up with rising costs and lack of raises?",
-      "snippet": "I am at my wits end. My pay does not increase. Work constantly talks about lack of money. Taxes are going up. Costs are rising. I just got the letter stating my house is valued 20k more than last year to justify more taxes. Please..how do i keep up with this?",
-      "full_text": "I am at my wits end. My pay does not increase. Work constantly talks about lack of money. Taxes are going up. Costs are rising. I just got the letter stating my house is valued 20k more than last year to justify more taxes. Please..how do i keep up with this?",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1y7ekn3/how_do_you_keep_up_with_rising_costs_and_lack_of/",
+      "source": "r/wallstreetbets",
+      "category": "losses",
+      "category_label": "Borsa Kayıpları",
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+      "snippet": "Guess the consumer is fine...",
+      "full_text": "Guess the consumer is fine...",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1y816wl/us_black_friday_online_spend_rises_11_to_a_new/",
       "thumbnail": "",
-      "likes": 267,
-      "comments_count": 171,
+      "likes": 1500,
+      "comments_count": 295,
       "views": 0,
-      "debate_ratio": 64.0,
+      "debate_ratio": 19.7,
       "roast_score": 72,
       "reasons": [
-        "%64 Tartışma",
-        "171 Yorum",
-        "Taxes"
-      ],
-      "created_ts": 1795845209.0,
-      "age_label": "17sa",
-      "top_comments": [
-        {
-          "author": "u/Winter_Bid7630",
-          "body": "If you're in the US, I think you have to approach adulthood with the knowledge that the system and culture are designed to squeeze every penny they can out of you and leave you dependent on work for life. Currently, the extremely wealthy and corporations hold the bulk of the power in our government; thankfully, I see that starting to change, but it's going…",
-          "likes": 17,
-          "is_top_level": true
-        },
-        {
-          "author": "u/blessedbymortarion",
-          "body": "Considering its common knowledge I don’t understand how you can have such a take.",
-          "likes": 16,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Lost-Local208",
-          "body": "This sounds like my story except I was there for 10+ years no promotion. HR blocked all attempts for me asking for a promotion and 10% increase. As soon as I got myself an outside offer there were able to give me the promotion match 40% increase, stock, etc. I decided to leave for different experience. The way it is setup these days, you have to fight for y…",
-          "likes": 12,
-          "is_top_level": false
-        },
-        {
-          "author": "u/billhillybob",
-          "body": "K shaped economy coupled with untimely job losses and over saturation in the market when we got rehired.",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/ObstinateTacos",
-          "body": "People say it because it's totally a thing. I've only ever gotten a decent raise by switching employers. Every raise given by a current employer has always been paltry.",
-          "likes": 10,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı (20k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1y7q3ge",
-      "raw_id": "1y7q3ge",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Recommendations for a credit card with points or cash back options",
-      "snippet": "Hello! I am looking for recommendations for a credit card with good perks. For the past few years I’ve been using my credit card I got through my credit union to build my credit. I love my bank but their credit card obviously doesn’t come with any perks like points or cash back.…",
-      "full_text": "Hello! I am looking for recommendations for a credit card with good perks. For the past few years I’ve been using my credit card I got through my credit union to build my credit. I love my bank but their credit card obviously doesn’t come with any perks like points or cash back. So I am looking for recommendations for a credit card I can get more out of. For context, I’m a graduate student on a stipend. So I’m trying to figure out ways to be more savvy with my money and credit. My credit score is also good as I pay my card balance on time every month. I’ve thought about the Capital One rewards card. Does anyone have other recommendations for a good card with no annual fee (or a small one)? I do buy groceries and go out to eat a decent amount, so cash back on food would be nice maybe. Happy to hear recommendations!",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1y7q3ge/recommendations_for_a_credit_card_with_points_or/",
-      "thumbnail": "",
-      "likes": 14,
-      "comments_count": 30,
-      "views": 0,
-      "debate_ratio": 214.3,
-      "roast_score": 72,
-      "reasons": [
-        "%214 Tartışma",
-        "Credit Card",
+        "295 Yorum",
+        "Black Friday",
         "Taze"
       ],
-      "created_ts": 1795883376.0,
-      "age_label": "6sa",
+      "created_ts": 1795912803.0,
+      "age_label": "3sa",
       "top_comments": [
         {
-          "author": "u/electronautix",
-          "body": "Start with a 2% catch-all. Some good credit union options include the BECU Rise, BCU Cash Rewards, Navy Federal cashRewards+, or Chartway Cash Back. Some good bank options include the PNC Cash Unlimited, Fidelity Rewards (issued by Elan Financial, a division of US Bank), or the Citi Double Cash. They all mostly do the same thing, but some have additional be…",
-          "likes": 10,
-          "is_top_level": true
-        },
-        {
-          "author": "u/AvocadoBeforeToast",
-          "body": ">Citi Custom Cash for 5% back on your top spending category up to $500 a month Just an FYI, this has been closed to new applications.",
-          "likes": 6,
+          "author": "u/SPEZ_IS_A_JABRONI",
+          "body": "no such thing as too much crysis https://i.redd.it/buxhc22fsg4i1.png",
+          "likes": 8,
           "is_top_level": false
         },
         {
-          "author": "u/TonyTheEvil",
-          "body": "The Costco card is great if you already have a membership",
+          "author": "u/obaid_alandavid",
+          "body": "I've been on reddit for 15 years. No matter how well the economy is doing, all the comments are always the same \"the economy is bad\", \"we are in a recession\", \"job market is bad\". I'm starting to think reddit just likes to complain lol",
           "likes": 5,
           "is_top_level": true
         },
         {
-          "author": "u/katie4",
-          "body": "I have two cards. No annual fees. Citi Costco Visa: 5% on Costco gas, 4% on other gas (not competing with Costco, so not Sams), 3% on restaurants, 2% at Costco, and 1% everywhere else. It is my “Costco, gas, and restaurants” card. Citi Doublecash: 1% cashback when you buy, another 1% cashback when you pay your statement, so 2% cashback on everything if you…",
+          "author": "u/southamericawolf",
+          "body": "Splitting a $30 hoodie into 4 payments on Klarna just to keep cash free for 0DTEs.",
           "likes": 4,
-          "is_top_level": true
+          "is_top_level": false
         },
         {
-          "author": "u/firebox40dash5",
-          "body": "1. It depends how much you spend on what. Getting 5% back on restaurants means diddly if you spend all your money at the grocery store because you just cook at home, etc. 2. A sign up bonus will generally beat the crap out of basically any regular rewards earnings, up to some reasonably high spending. That said, a sign up bonus on a card you'd actually bene…",
-          "likes": 4,
-          "is_top_level": true
+          "author": "u/National_Double6261",
+          "body": "Holy alpha",
+          "likes": 3,
+          "is_top_level": false
+        },
+        {
+          "author": "u/deletedalre",
+          "body": "22% APR",
+          "likes": 3,
+          "is_top_level": false
         }
       ],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Yön 1 · Tüketici Öfkesi",
+          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
+          "desc": "Görseli/fiyat hilesini ($13.1 rakamını ekrana büyütüp) yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -605,14 +521,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 885764,
+      "views": 885865,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "885.8K İzlenme",
+        "885.9K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1795820444.13103,
+      "created_ts": 1795838908.1483116,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -647,14 +563,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 364893,
+      "views": 365037,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "364.9K İzlenme",
+        "365.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1795820444.1315293,
+      "created_ts": 1795838908.148697,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -689,14 +605,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 248177,
+      "views": 248223,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
         "248.2K İzlenme",
         "Scam"
       ],
-      "created_ts": 1795820444.5026567,
+      "created_ts": 1795838908.4132283,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -718,6 +634,91 @@
       ]
     },
     {
+      "id": "youtube_tvaFA9ij5Mw",
+      "raw_id": "tvaFA9ij5Mw",
+      "platform": "youtube",
+      "source": "The Penny Hoarder",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Living Paycheck to Paycheck? Try The Zero-Based Budgeting Method Where Every Dollar Counts",
+      "snippet": "The Penny Hoarder · 71sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=tvaFA9ij5Mw",
+      "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 238928,
+      "debate_ratio": 0.0,
+      "roast_score": 68,
+      "reasons": [
+        "238.9K İzlenme",
+        "Shorts",
+        "Paycheck To Paycheck"
+      ],
+      "created_ts": 1795838908.0599775,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_g6zUpIe-d8U",
+      "raw_id": "g6zUpIe-d8U",
+      "platform": "youtube",
+      "source": "Jake Ferrin",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Paycheck to Paycheck on a Six Figure Salary",
+      "snippet": "Jake Ferrin · 471sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=g6zUpIe-d8U",
+      "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2761259,
+      "debate_ratio": 0.0,
+      "roast_score": 67,
+      "reasons": [
+        "2.8M İzlenme",
+        "Paycheck To Paycheck"
+      ],
+      "created_ts": 1795838908.0597427,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
       "id": "youtube_O8WIdjRk10o",
       "raw_id": "O8WIdjRk10o",
       "platform": "youtube",
@@ -731,14 +732,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2735569,
+      "views": 2735757,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.7M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1795820443.2200606,
+      "created_ts": 1795838907.3355768,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -802,7 +803,48 @@
       ]
     },
     {
-      "id": "instagram_Asimpleexplainerof_0",
+      "id": "youtube_jfW6gL6hKhk",
+      "raw_id": "jfW6gL6hKhk",
+      "platform": "youtube",
+      "source": "Alex Hormozi",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
+      "snippet": "Alex Hormozi · 945sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
+      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 1701442,
+      "debate_ratio": 0.0,
+      "roast_score": 61,
+      "reasons": [
+        "1.7M İzlenme"
+      ],
+      "created_ts": 1795838907.3922055,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "instagram_Asimpleexplainerof_2",
       "raw_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMnR5TTFvMkN1Z0ZLOVdZSGZkRUYyMkhNNldJU19Yb2ZXV2NqT2YxUUFuN2RyNWdjUEwwVzJSbVpxbXFzbC12OGdYdzk5RDVnaE8zTGNaN01PakU2VW5vUzVFblBmRlI1VVlyaWZjcmFwZjdYZW1ScTM2cktHc0FPeXhYSXE1ZTdhOWtfR01ucjJpQVA0Nl9HMQ?oc=5",
       "platform": "instagram",
       "source": "NPR",
@@ -817,7 +859,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 64,
+      "roast_score": 60,
       "reasons": [
         "NPR",
         "Crypto"
@@ -844,7 +886,7 @@
       ]
     },
     {
-      "id": "instagram_Wheretoreportascam_1",
+      "id": "instagram_Wheretoreportascam_3",
       "raw_id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjdpNUlvYUYyeE9lU3JqUHctVkdGUEZQSmhBZnVYYmxhRThkcTVTZ1dhWkZXOElEdXJWRElQaVU3YTJULWFfbm5GdDB3d3l1ak9BZGZ3SHNQa0NuSE1kS0xZaEd5LVo5UlZoZXB4ZlUyTW1CYzlIQ1BKZ01HM2VXdHFn?oc=5",
       "platform": "instagram",
       "source": "Bitdefender",
@@ -859,7 +901,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 64,
+      "roast_score": 60,
       "reasons": [
         "Bitdefender",
         "Scam"
@@ -886,75 +928,31 @@
       ]
     },
     {
-      "id": "instagram_CryptofirmBinancec_4",
-      "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTU5hbmZNM3NNNEZQZlRINXh5Um1jNnJaTXhrRmxlREpJNDBXNWJLNld1MjhlVzAtRjFyYzV3SmJNRmtlTHBXQmlYWWU1c1B5UDVtWnQzRm1KSXc?oc=5",
-      "platform": "instagram",
-      "source": "BBC",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (BBC).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTU5hbmZNM3NNNEZQZlRINXh5Um1jNnJaTXhrRmxlREpJNDBXNWJLNld1MjhlVzAtRjFyYzV3SmJNRmtlTHBXQmlYWWU1c1B5UDVtWnQzRm1KSXc?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 63,
-      "reasons": [
-        "BBC",
-        "Hack"
-      ],
-      "created_ts": 1793516400.0,
-      "age_label": "27g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($6.3b rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "youtube_jfW6gL6hKhk",
-      "raw_id": "jfW6gL6hKhk",
+      "id": "youtube_yct39HIoy7E",
+      "raw_id": "yct39HIoy7E",
       "platform": "youtube",
-      "source": "Alex Hormozi",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
-      "snippet": "Alex Hormozi · 945sn",
+      "source": "Mohuya Khan",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "How I'd budget a $50k salary in NYC (without falling apart)",
+      "snippet": "Mohuya Khan · 1109sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
-      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yct39HIoy7E",
+      "thumbnail": "https://i.ytimg.com/vi/yct39HIoy7E/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1701227,
+      "views": 43303,
       "debate_ratio": 0.0,
-      "roast_score": 61,
-      "reasons": [
-        "1.7M İzlenme"
-      ],
-      "created_ts": 1795820443.4271688,
+      "roast_score": 59,
+      "reasons": [],
+      "created_ts": 1795838908.0603764,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı ($50k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -962,9 +960,9 @@
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     },
@@ -1011,33 +1009,34 @@
       ]
     },
     {
-      "id": "youtube_vgzeMMA4cIk",
-      "raw_id": "vgzeMMA4cIk",
-      "platform": "youtube",
-      "source": "Cam Vito",
+      "id": "instagram_FSUlawandbusinesss_0",
+      "raw_id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNenZncTJVWWZzZmpCTTZNQUNGN0NLdC1BUWpXMm5FaThraTFIM3pXdHdYQzgzdXlyWDBiMmx2NUJmM194SUVJa0lLZUJHOVptODJWdm51SEo4d25wWEJUZmRCck1XLXFjU05uTTlCQUZEV0JSUDAyb2luYzZjSHR4dm1WeHFkQVlrbm9SWU9OVllnS0tZWGthUUlrcXVCb1dFSTFvTXEwUTdzZWNTMVFoNzY1bkRRNVlnS3N6a0FtWVYtYUFBNGRLa0lR?oc=5",
+      "platform": "instagram",
+      "source": "Florida State University News",
       "category": "gurus",
       "category_label": "Sahte Gurular",
-      "title": "How I Made $32,000 in 30 Days Dropshipping With NO MONEY",
-      "snippet": "Cam Vito · 551sn",
+      "title": "FSU law and business students tackle crypto fraud case in AI competition",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Florida State University News).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=vgzeMMA4cIk",
-      "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNenZncTJVWWZzZmpCTTZNQUNGN0NLdC1BUWpXMm5FaThraTFIM3pXdHdYQzgzdXlyWDBiMmx2NUJmM194SUVJa0lLZUJHOVptODJWdm51SEo4d25wWEJUZmRCck1XLXFjU05uTTlCQUZEV0JSUDAyb2luYzZjSHR4dm1WeHFkQVlrbm9SWU9OVllnS0tZWGthUUlrcXVCb1dFSTFvTXEwUTdzZWNTMVFoNzY1bkRRNVlnS3N6a0FtWVYtYUFBNGRLa0lR?oc=5",
+      "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
-      "views": 293465,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 57,
+      "roast_score": 59,
       "reasons": [
-        "293.5K İzlenme"
+        "Florida State University News",
+        "Crypto"
       ],
-      "created_ts": 1795820443.42742,
-      "age_label": "Trend",
+      "created_ts": 1793952000.0,
+      "age_label": "22g",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($32,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -1052,31 +1051,76 @@
       ]
     },
     {
-      "id": "youtube_oh7v6rw4-Jg",
-      "raw_id": "oh7v6rw4-Jg",
-      "platform": "youtube",
-      "source": "Numeral Media",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "What My $250k Salary ACTUALLY Looks Like In NYC (Product Manager)",
-      "snippet": "Numeral Media · 431sn",
+      "id": "instagram_CryptofirmBinancec_6",
+      "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTU5hbmZNM3NNNEZQZlRINXh5Um1jNnJaTXhrRmxlREpJNDBXNWJLNld1MjhlVzAtRjFyYzV3SmJNRmtlTHBXQmlYWWU1c1B5UDVtWnQzRm1KSXc?oc=5",
+      "platform": "instagram",
+      "source": "BBC",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (BBC).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=oh7v6rw4-Jg",
-      "thumbnail": "https://i.ytimg.com/vi/oh7v6rw4-Jg/hqdefault.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTU5hbmZNM3NNNEZQZlRINXh5Um1jNnJaTXhrRmxlREpJNDBXNWJLNld1MjhlVzAtRjFyYzV3SmJNRmtlTHBXQmlYWWU1c1B5UDVtWnQzRm1KSXc?oc=5",
+      "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
-      "views": 78073,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 57,
-      "reasons": [],
-      "created_ts": 1795820444.433359,
-      "age_label": "Trend",
+      "roast_score": 59,
+      "reasons": [
+        "BBC",
+        "Hack"
+      ],
+      "created_ts": 1793516400.0,
+      "age_label": "27g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($6.3b rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "instagram_SZAVybzKartelQuest_0",
+      "raw_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzE4R19QcGtEZEp6c3lrS3hHM2Rnc3loaHZtMXp4bzdVVV85b2tWWHNidnBxallCN2xNdWFYVkdMNWx4QUxvTVhNUmNLZXpYbHVCOC1VS050Q21PZ2hIS3NUU2hwbG9fQUNYeFYwOGZzRUl1V2xGeS1zekZPOTh3SXJtNV9hWUkwazd5Ql9od2pKSWlXMW42RmRwVHpyMDBNV3QxRHo4TlZhaHItN3RJ?oc=5",
+      "platform": "instagram",
+      "source": "Complex",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "SZA, Vybz Kartel, Questlove, and More React to Viral 'Low-Budget Vagina' Housewives Read",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Complex).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzE4R19QcGtEZEp6c3lrS3hHM2Rnc3loaHZtMXp4bzdVVV85b2tWWHNidnBxallCN2xNdWFYVkdMNWx4QUxvTVhNUmNLZXpYbHVCOC1VS050Q21PZ2hIS3NUU2hwbG9fQUNYeFYwOGZzRUl1V2xGeS1zekZPOTh3SXJtNV9hWUkwazd5Ql9od2pKSWlXMW42RmRwVHpyMDBNV3QxRHo4TlZhaHItN3RJ?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 59,
+      "reasons": [
+        "Complex",
+        "Budget"
+      ],
+      "created_ts": 1795075200.0,
+      "age_label": "9g",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Acı Matematik",
           "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı ($250k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -1091,33 +1135,34 @@
       ]
     },
     {
-      "id": "youtube_Lg4sXF9yHGY",
-      "raw_id": "Lg4sXF9yHGY",
-      "platform": "youtube",
-      "source": "Invest with Henry",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "Options Trading in 7 Minutes (How to Make $100 DAY As A Beginner)",
-      "snippet": "Invest with Henry · 424sn",
+      "id": "tiktok_HowIndependentLabe_1",
+      "raw_id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc21ZREhBOFg1Z1pINHlWalJJSkgyYk5sa2FRYU9WUXlEd01Va2lfclZRVU9HRmJrZlVTU1p5cThHRVJRVE9sNTM5S2Y2WDR3eWxpaW1kVWJGQ1FiV3lOb3VWYlQ4enJTOVpnRk9nVDY4ejRrU2ZxWGNOLUlKZ3gzLTRuMEwzZTQ?oc=5",
+      "platform": "tiktok",
+      "source": "InterSpace Music Distribution",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "How Independent Labels Should Budget for Viral Music Discovery",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (InterSpace Music Distribution).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=Lg4sXF9yHGY",
-      "thumbnail": "https://i.ytimg.com/vi/Lg4sXF9yHGY/hqdefault.jpg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc21ZREhBOFg1Z1pINHlWalJJSkgyYk5sa2FRYU9WUXlEd01Va2lfclZRVU9HRmJrZlVTU1p5cThHRVJRVE9sNTM5S2Y2WDR3eWxpaW1kVWJGQ1FiV3lOb3VWYlQ4enJTOVpnRk9nVDY4ejRrU2ZxWGNOLUlKZ3gzLTRuMEwzZTQ?oc=5",
+      "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
-      "views": 223844,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 56,
+      "roast_score": 57,
       "reasons": [
-        "223.8K İzlenme"
+        "InterSpace Music Distribution",
+        "Budget"
       ],
-      "created_ts": 1795820444.2451837,
-      "age_label": "Trend",
+      "created_ts": 1795919797.0,
+      "age_label": "1sa",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -1125,14 +1170,14 @@
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     },
     {
-      "id": "tiktok_TheBudgetFriendlyW_2",
+      "id": "tiktok_TheBudgetFriendlyW_3",
       "raw_id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05d1NXcy1NZS1HV1lJamlTWGtBOVIzX0FMVDgzTk40TVZ1QTF1YzF6R293a1NQMWtwVU5BSGJEZnlJWHNUSndoemFScGgwcThOMTU1clBOcjNUWUk3VlgtclJWaWE4WHg5ZllKQUZGWGE1eXVoR1BsR2xLNW1RTG8?oc=5",
       "platform": "tiktok",
       "source": "Tasting Table",
@@ -1147,7 +1192,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 55,
+      "roast_score": 53,
       "reasons": [
         "Tasting Table",
         "Budget"
@@ -1170,48 +1215,6 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_TravelerBuys2199Bo_3",
-      "raw_id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MXJmTDRKS2ZNb09zclJJNHVQTzhkUTRwNTM3dGxlSmFFVVNmNDN2VTljUTFNQlNuR0Y5YU1YdGhQX0U5M0hQU3Q1RDhZQ3VzUDBPNTdGcVlUN0pQWi1Ib19pakd3RU9xRXpDb3UyTFBJTDlFSW9wVWp4RHY?oc=5",
-      "platform": "tiktok",
-      "source": "BroBible",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Traveler Buys $21.99 Book At JFK Airport. Then He Checks His Receipt—And Sees A Surprise Surcharge",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (BroBible).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MXJmTDRKS2ZNb09zclJJNHVQTzhkUTRwNTM3dGxlSmFFVVNmNDN2VTljUTFNQlNuR0Y5YU1YdGhQX0U5M0hQU3Q1RDhZQ3VzUDBPNTdGcVlUN0pQWi1Ib19pakd3RU9xRXpDb3UyTFBJTDlFSW9wVWp4RHY?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 53,
-      "reasons": [
-        "BroBible",
-        "$Amount"
-      ],
-      "created_ts": 1794124800.0,
-      "age_label": "20g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($21.99 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     }
