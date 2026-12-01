@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T17:33:26.320246+00:00",
-  "updated_ts": 1796060006.32027,
+  "updated_at": "2026-12-01T07:59:06.607609+00:00",
+  "updated_ts": 1796111946.6076283,
   "days": 7,
   "scan_seconds": 4.2,
   "counts": {
@@ -54,39 +54,262 @@
       ]
     },
     {
-      "id": "instagram_SECSues37MCryptoSc_3",
-      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "platform": "instagram",
-      "source": "Finance Magnates",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
+      "id": "reddit_1y9aehx",
+      "raw_id": "1y9aehx",
+      "platform": "reddit",
+      "source": "r/MiddleClassFinance",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "YTD average spending. I don’t need to hear about the cat expense. I know already. Total of $27K so far this year.",
+      "snippet": "",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
+      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1y9aehx/ytd_average_spending_i_dont_need_to_hear_about/",
+      "thumbnail": "https://i.redd.it/pt9itkfjmr4i1.jpeg",
+      "likes": 92,
+      "comments_count": 238,
       "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 77,
+      "debate_ratio": 258.7,
+      "roast_score": 82,
       "reasons": [
-        "Finance Magnates",
-        "Scam"
+        "%258 Tartışma",
+        "238 Yorum",
+        "$K"
       ],
-      "created_ts": 1795075200.0,
-      "age_label": "11g",
+      "created_ts": 1796051271.0,
+      "age_label": "16sa",
+      "top_comments": [
+        {
+          "author": "u/chaoticuseless",
+          "body": "My cat passed away in September but my spend in 2026 for him until then was about $9.5k, aka an average of like $1k monthly. He was 16yo and was sick before he passed, which is why the spend was so high, but I have no regrets about the expenses whatsoever.",
+          "likes": 22,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Front-Pomegranate435",
+          "body": "Yeah I fully recognize it’s insane. But we’re DINKS and we’re on the upper end of middle class income. We have a house, paid off cars, and max our retirements/ HSAs, so our pets are what we splurge on.",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/CohoesMastadon",
+          "body": "now that I know it's split 3 ways I'm wondering how utilities are so high 🤣",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Front-Pomegranate435",
+          "body": "We have 10 pets. Again, I realize this is way outside the norm. It’s what we choose to splurge on.",
+          "likes": 5,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Aint_EZ_bein_AZ",
+          "body": "How is that even possible. Jesus",
+          "likes": 4,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($27K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1y8h8wc",
+      "raw_id": "1y8h8wc",
+      "platform": "reddit",
+      "source": "r/MiddleClassFinance",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "How do you stop yourself at christmas?",
+      "snippet": "I budget every single week, I will put money aside for christmas every paycheck until the month finally arrives, and then I feel like christmas completely details me. I love watching the kids open up their presents and the wife getting all excited opening hers... but almost ever…",
+      "full_text": "I budget every single week, I will put money aside for christmas every paycheck until the month finally arrives, and then I feel like christmas completely details me. I love watching the kids open up their presents and the wife getting all excited opening hers... but almost every year, I end up throwing my finances off by a week or 2. I load up on black Friday-cyber monday and then declare \"finished\" only to buy a bunch more stuff i think my people would love. I thankfully always cash flow everything past my budgeted amount, but it does make me wonder if im being financially reckless or irresponsible. So I gotta ask, am I the only one? Or do you guys also find yourselves struggling to say no?",
+      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1y8h8wc/how_do_you_stop_yourself_at_christmas/",
+      "thumbnail": "",
+      "likes": 70,
+      "comments_count": 105,
+      "views": 0,
+      "debate_ratio": 150.0,
+      "roast_score": 82,
+      "reasons": [
+        "%150 Tartışma",
+        "105 Yorum",
+        "Black Friday"
+      ],
+      "created_ts": 1795965947.0,
+      "age_label": "1g",
+      "top_comments": [
+        {
+          "author": "u/Bitter_Researcher759",
+          "body": "I dont do this. I have one daughter. I give myself a budget of about $200 for her gifts, and I stick to it. I buy my partner something relatively cheap. And I do not buy any other gifts. I take this approach because I personally dislike receiving a bunch of gifts that I frankly, do not really want or need every year. It causes clutter and stress in my life.",
+          "likes": 15,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Professional-Ant4599",
+          "body": "Saving 40% and then dropping to 20% for a month to give your loved ones extra around the holidays is all I needed to hear to decide you’re not being financially reckless",
+          "likes": 7,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Gunnyb2006",
+          "body": "Being honest, have you paid off last year's debt, second have an honest conversation with the people family or not you care for. Most important is is this out of obligation or expectations if so stop the hole only gets deeper.",
+          "likes": 5,
+          "is_top_level": true
+        },
+        {
+          "author": "u/ChartreusePeriwinkle",
+          "body": "Spread out the spending. My parents and friends' parents would buy stuff all year and hide it.",
+          "likes": 5,
+          "is_top_level": true
+        },
+        {
+          "author": "u/redeyedandblue32",
+          "body": "If I realized I was getting literally every thing I asked for my christmas list would start getting pretty outrageous",
+          "likes": 5,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1y8vv6y",
+      "raw_id": "1y8vv6y",
+      "platform": "reddit",
+      "source": "r/EndTipping",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "No one has ever been able to fully articulate why tipping the person handing you your food deserves 10-20% or more.",
+      "snippet": "Or why it’s the customer’s job to pay the establishment’s employees. If a painting company came and spent 5 days painting my house from top to bottom, wearing white suits and respirators, they wouldn’t ask me for $500 tip. I’d argue painting is infinitely harder than taking food…",
+      "full_text": "Or why it’s the customer’s job to pay the establishment’s employees. If a painting company came and spent 5 days painting my house from top to bottom, wearing white suits and respirators, they wouldn’t ask me for $500 tip. I’d argue painting is infinitely harder than taking food from the kitchen to the table and filling drinks. Coming from a person who always tips 20% because I feel obligated.",
+      "url": "https://www.reddit.com/r/EndTipping/comments/1y8vv6y/no_one_has_ever_been_able_to_fully_articulate_why/",
+      "thumbnail": "",
+      "likes": 312,
+      "comments_count": 188,
+      "views": 0,
+      "debate_ratio": 60.3,
+      "roast_score": 78,
+      "reasons": [
+        "%60 Tartışma",
+        "188 Yorum",
+        "Tip"
+      ],
+      "created_ts": 1796003978.0,
+      "age_label": "1g",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı ($500 rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1y8x08u",
+      "raw_id": "1y8x08u",
+      "platform": "reddit",
+      "source": "r/EndTipping",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "the “tell your server you’re not tipping beforehand” argument is incredibly telling.",
+      "snippet": "i keep seeing people respond to discussions about tipping with “then tell your server you’re not tipping before they serve you.” and i genuinely want to know why. what exactly is that supposed to accomplish? are you suggesting the server will intentionally provide worse service,…",
+      "full_text": "i keep seeing people respond to discussions about tipping with “then tell your server you’re not tipping before they serve you.” and i genuinely want to know why. what exactly is that supposed to accomplish? are you suggesting the server will intentionally provide worse service, refuse to do their job, or that customers should be concerned about retaliation or their food being tampered with because they aren’t leaving extra money? because that’s the implication. customers walk into restaurants, order food, pay the prices set by the business, and expect the service that comes with their purchase. good service is part of the job. taking orders, bringing food, and treating customers respectfully are basic job responsibilities. why should anyone have to announce their tipping intentions before receiving service? your employer hired you to do a job and is responsible for compensating you. customers aren’t responsible for your paycheck or personal expenses. what’s interesting is how quickly the frustration gets directed at customers instead of employers. if your compensation is inadequate, take that issue up with the business responsible for paying you. tipping is optional. you can dislike people who don’t tip, but customers aren’t obligated to provide additional money for employees to perform the duties they were hired to do. customers are expected to pay for their meals, subsidize…",
+      "url": "https://www.reddit.com/r/EndTipping/comments/1y8x08u/the_tell_your_server_youre_not_tipping_beforehand/",
+      "thumbnail": "",
+      "likes": 842,
+      "comments_count": 445,
+      "views": 0,
+      "debate_ratio": 52.9,
+      "roast_score": 76,
+      "reasons": [
+        "%52 Tartışma",
+        "445 Yorum",
+        "Tipping"
+      ],
+      "created_ts": 1796007305.0,
+      "age_label": "1g",
+      "top_comments": [
+        {
+          "author": "u/bonezx101",
+          "body": "The whole tip culture is bribery and begging now.",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Xeno9116",
+          "body": "So, you don't earn tips because you're a shitty server.",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Xeno9116",
+          "body": "Waste their time? You are a good server, hired by the restaurant to provide SERVICE to their customers. You think you don't have to do that because, why? Because customers don't want to pay your wages? Just do your job or get another one.",
+          "likes": 6,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Xeno9116",
+          "body": "What's your job title?",
+          "likes": 5,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Dobby068",
+          "body": "I never needed nor wanted a server to show up at my table once the food is served, so that is perfectly fine.",
+          "likes": 4,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Tüketici Öfkesi",
+          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
+          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
         },
         {
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
@@ -108,49 +331,18 @@
       "url": "https://www.reddit.com/r/assholedesign/comments/1y8lb07/uber_eats_randomly_charged_109_extra_after/",
       "thumbnail": "",
       "likes": 543,
-      "comments_count": 183,
+      "comments_count": 182,
       "views": 0,
-      "debate_ratio": 33.7,
+      "debate_ratio": 33.5,
       "roast_score": 75,
       "reasons": [
-        "183 Yorum",
+        "182 Yorum",
         "Lost",
         "Taze"
       ],
       "created_ts": 1795975988.0,
-      "age_label": "23sa",
-      "top_comments": [
-        {
-          "author": "u/Worf_Of_Wall_St",
-          "body": "I especially hate how it will generate text like \"I understand that <the stuff you said>\" but it has zero understanding, it just generates that text because the prompt says to or because that's the kind of thing human reps say since they can understand things. My favorite instance of this is \"I understand that the item was missing from the package so you do…",
-          "likes": 40,
-          "is_top_level": false
-        },
-        {
-          "author": "u/SoapyMacNCheese",
-          "body": "But in that situation I don’t think OPs order payment would go through Uber, OP would pay Best Buy and Best Buy would send the order through Uber.",
-          "likes": 18,
-          "is_top_level": false
-        },
-        {
-          "author": "u/angie456",
-          "body": "Bc everyone prides themselves so much on not using these services but also refuse to admit they have no clue how many of them work.",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/PIPXIll",
-          "body": "Neat trick I found works well is: Just use profanity til you have a human. I had to call my cell provider and they had a robot ask \"what are you calling about\" when I had already done the \"press # for [department\" bullshit. So I just started to say \"Fuck, shit, ass, cunt!\" And suddenly the bot was like \"I'll get you a rep\"",
-          "likes": 7,
-          "is_top_level": false
-        },
-        {
-          "author": "u/SteveCastGames",
-          "body": "There are a lot of very valid reasons to use a credit card. You can get a lot of points, airline miles, cash back, rewards, that sort of stuff. You just have to have the self discipline to pay it off every month before the interest hits, and to not spend money you don’t have.",
-          "likes": 7,
-          "is_top_level": false
-        }
-      ],
+      "age_label": "1g",
+      "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Tüketici Öfkesi",
@@ -170,271 +362,39 @@
       ]
     },
     {
-      "id": "youtube_ygoWKbKbUmQ",
-      "raw_id": "ygoWKbKbUmQ",
-      "platform": "youtube",
-      "source": "The Zac Rios Show",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of The Most INSANE Credit Card Debt",
-      "snippet": "The Zac Rios Show · 4919sn",
+      "id": "instagram_InsidetheGrowingSt_2",
+      "raw_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
+      "platform": "instagram",
+      "source": "Newsweek",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Inside the Growing Student Loan Fraud Scam and What’s Being Done to Stop It",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Newsweek).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=ygoWKbKbUmQ",
-      "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 323246,
-      "debate_ratio": 0.0,
-      "roast_score": 75,
-      "reasons": [
-        "323.2K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1795973604.0975556,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1y8vv6y",
-      "raw_id": "1y8vv6y",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "No one has ever been able to fully articulate why tipping the person handing you your food deserves 10-20% or more.",
-      "snippet": "Or why it’s the customer’s job to pay the establishment’s employees. If a painting company came and spent 5 days painting my house from top to bottom, wearing white suits and respirators, they wouldn’t ask me for $500 tip. I’d argue painting is infinitely harder than taking food…",
-      "full_text": "Or why it’s the customer’s job to pay the establishment’s employees. If a painting company came and spent 5 days painting my house from top to bottom, wearing white suits and respirators, they wouldn’t ask me for $500 tip. I’d argue painting is infinitely harder than taking food from the kitchen to the table and filling drinks. Coming from a person who always tips 20% because I feel obligated.",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1y8vv6y/no_one_has_ever_been_able_to_fully_articulate_why/",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
       "thumbnail": "",
-      "likes": 195,
-      "comments_count": 110,
+      "likes": 0,
+      "comments_count": 0,
       "views": 0,
-      "debate_ratio": 56.4,
-      "roast_score": 73,
-      "reasons": [
-        "%56 Tartışma",
-        "110 Yorum",
-        "Tip"
-      ],
-      "created_ts": 1796003978.0,
-      "age_label": "15sa",
-      "top_comments": [
-        {
-          "author": "u/ryos555",
-          "body": "The entire scheme is to dodge taxes. Both the business owner pays less taxes if their staff is underpaid. And the servers pay less taxes because cash tips are under reported.",
-          "likes": 12,
-          "is_top_level": false
-        },
-        {
-          "author": "u/MeatResident2697",
-          "body": "Yup. They make more than me ($ per hour) wise and I'm the one tipping them?",
-          "likes": 8,
-          "is_top_level": false
-        },
-        {
-          "author": "u/VainTrix",
-          "body": "And somehow you’ve articulated nothing",
-          "likes": 8,
-          "is_top_level": false
-        },
-        {
-          "author": "u/natgasfan911",
-          "body": "The practice is so distorted. \\-Paying a server for a service. \\-Pay them not based on what they do but the cost of the item \\-Tip a person who makes a coffee drink from an automated machine at Starbucks but don’t tip a person making a coffee drink from an automated machine at McDonalds. \\-Tip a person if they provide a service to you. Massage, wait staff,…",
-          "likes": 7,
-          "is_top_level": true
-        },
-        {
-          "author": "u/the_last_0ne",
-          "body": "Noone ever makes less than minimum wage.",
-          "likes": 7,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı ($500 rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "youtube_tIToA7BH1xo",
-      "raw_id": "tIToA7BH1xo",
-      "platform": "youtube",
-      "source": "Zac Rios",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "32 Minutes of AWFUL Credit Card Debt in 2024...",
-      "snippet": "Zac Rios · 1936sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=tIToA7BH1xo",
-      "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1063310,
-      "debate_ratio": 0.0,
-      "roast_score": 73,
-      "reasons": [
-        "1.1M İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1795973604.097729,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_jafjJWxj0a8",
-      "raw_id": "jafjJWxj0a8",
-      "platform": "youtube",
-      "source": "Zac Rios",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "27 Minutes of AWFUL Credit Card Debt in 2025",
-      "snippet": "Zac Rios · 1636sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=jafjJWxj0a8",
-      "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 886451,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "886.5K İzlenme",
-        "Credit Card"
+        "Newsweek",
+        "Scam"
       ],
-      "created_ts": 1795973604.0971553,
-      "age_label": "Trend",
+      "created_ts": 1796079540.0,
+      "age_label": "9sa",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1y8x08u",
-      "raw_id": "1y8x08u",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "the “tell your server you’re not tipping beforehand” argument is incredibly telling.",
-      "snippet": "i keep seeing people respond to discussions about tipping with “then tell your server you’re not tipping before they serve you.” and i genuinely want to know why. what exactly is that supposed to accomplish? are you suggesting the server will intentionally provide worse service,…",
-      "full_text": "i keep seeing people respond to discussions about tipping with “then tell your server you’re not tipping before they serve you.” and i genuinely want to know why. what exactly is that supposed to accomplish? are you suggesting the server will intentionally provide worse service, refuse to do their job, or that customers should be concerned about retaliation or their food being tampered with because they aren’t leaving extra money? because that’s the implication. customers walk into restaurants, order food, pay the prices set by the business, and expect the service that comes with their purchase. good service is part of the job. taking orders, bringing food, and treating customers respectfully are basic job responsibilities. why should anyone have to announce their tipping intentions before receiving service? your employer hired you to do a job and is responsible for compensating you. customers aren’t responsible for your paycheck or personal expenses. what’s interesting is how quickly the frustration gets directed at customers instead of employers. if your compensation is inadequate, take that issue up with the business responsible for paying you. tipping is optional. you can dislike people who don’t tip, but customers aren’t obligated to provide additional money for employees to perform the duties they were hired to do. customers are expected to pay for their meals, subsidize…",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1y8x08u/the_tell_your_server_youre_not_tipping_beforehand/",
-      "thumbnail": "",
-      "likes": 651,
-      "comments_count": 292,
-      "views": 0,
-      "debate_ratio": 44.9,
-      "roast_score": 71,
-      "reasons": [
-        "292 Yorum",
-        "Tipping",
-        "Taze"
-      ],
-      "created_ts": 1796007305.0,
-      "age_label": "14sa",
-      "top_comments": [
-        {
-          "author": "u/jsand2",
-          "body": "> I think both sides should discuss the terms of payments before service Isnt that what a menu is for? I shouldnt have to think about employee wages when I order a meal out. I am not their employer... that shit is irrelevant to me.",
-          "likes": 12,
-          "is_top_level": false
-        },
-        {
-          "author": "u/HolidayMeasurement62",
-          "body": "This is my thinking as well. Let's say my table order steaks, and next table orders cold sandwiches. Let's agree both tables get the same service, and conclude their meals within the same time frame. My tablets bill is $100, and the other table is $40. Please explain how/why I am expected to pay additional $25 where other table $10 for exactly same service…",
-          "likes": 6,
-          "is_top_level": false
-        },
-        {
-          "author": "u/MadtownLems",
-          "body": "Less to mess with their food, and more to spend minimal effort taking doing their job. Their plates will come out late, won't get refills, etc",
-          "likes": 4,
-          "is_top_level": false
-        },
-        {
-          "author": "u/scodagama",
-          "body": "No, the custom/tradition is 10%, 15% if you're a bit younger and 20% is modern invention",
-          "likes": 4,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Redcarborundum",
-          "body": "Absolutely incorrect. Tipping itself is a tradition, but the industry continuously breaks it by changing the percentage. In the early 2000s it was 15%, I personally know because I’m old. Up until Covid it was 18% in most places, hell it’s still 18% in most places today. Then the industry pushed again for 20%. Customer has the moral and legal right to change…",
-          "likes": 4,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
@@ -486,121 +446,6 @@
       ]
     },
     {
-      "id": "reddit_1y99vrs",
-      "raw_id": "1y99vrs",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Lump Sum of Money. To Save or To Pay Debts?",
-      "snippet": "Hi, I'm new to this so forgive me if I miss any information. I've been keeping track of my finances for a while now and have been using things like Affirm and Cashapp Loans to help supplement income or purchases in order to hold on the actual cash in my accounts. This has gotten…",
-      "full_text": "Hi, I'm new to this so forgive me if I miss any information. I've been keeping track of my finances for a while now and have been using things like Affirm and Cashapp Loans to help supplement income or purchases in order to hold on the actual cash in my accounts. This has gotten me a little over 2k in debt, however I have mapped out all of the payments and given them all dates to be paid on with money I will have in my checking account for them, so I'm not too stressed over it. I recently looked on my state's unclaimed property website, discovered, filed, and eventually received a lump sum of 10k from an uncollected life insurance check through my late father's estate. I've been going back and forth on what to do, but for the time being, I've shoved it all away in a hysa and am just sitting on it. I've been paying my debts out of my regular income the same as I was when I didnt have the large sum, but I've had this thought stuck in the back of my head about whether I should continue doing that, or if I want to just take out what I need and get my debts cleared, but at the same time I really dont wanna touch it at all and just continue stacking money away on top of it. Its hard to save out of my income right now because I usually have to make some sort of payment on a debt rather than putting it back in my savings, so that makes me wonder if I would benefit more from clearing m…",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1y99vrs/lump_sum_of_money_to_save_or_to_pay_debts/",
-      "thumbnail": "",
-      "likes": 13,
-      "comments_count": 20,
-      "views": 0,
-      "debate_ratio": 153.8,
-      "roast_score": 69,
-      "reasons": [
-        "Debt",
-        "Taze"
-      ],
-      "created_ts": 1796049970.0,
-      "age_label": "2sa",
-      "top_comments": [
-        {
-          "author": "u/MommotDe",
-          "body": "This shouldn't even be a question. You just got $10,000 you didn't have before and you have $2,000 in non-mortgage debt. Just pay it off. You can math out the interest rates, but it's just not even worth worrying about here unless it's 0%. Also, \"have been using things like Affirm and Cashapp Loans to help supplement income or purchases in order to hold on…",
-          "likes": 17,
-          "is_top_level": true
-        },
-        {
-          "author": "u/BaaBaaTurtle",
-          "body": "At 36% you should knock out those Affirm loans and plan to never take one out again.",
-          "likes": 15,
-          "is_top_level": false
-        },
-        {
-          "author": "u/BoxingRaptor",
-          "body": "I know what you stated in your post. Find. Out. The Interest. Rates. We don't want to \"believe,\" we want to \"know.\" It doesn't matter that they're not large amounts. If the interest rates are high, it's still in your best interest to pay the debts off, because of how math works.",
-          "likes": 12,
-          "is_top_level": false
-        },
-        {
-          "author": "u/BaaBaaTurtle",
-          "body": "What are the rates on the debts? Less than 5% - use the money to bolster an emergency fund or invest for retirement. More than 10% - pay it off immediately. In between - depends on where you are in your retirement savings but probably a split between debts and long term savings.",
-          "likes": 10,
-          "is_top_level": true
-        },
-        {
-          "author": "u/BoxingRaptor",
-          "body": "You pay those off immediately, particularly the 36% one. You're saving at an interest rate of maybe 3-4%, and paying 36%. Doesn't make mathematical sense.",
-          "likes": 10,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "youtube_U8jVacQS9DI",
-      "raw_id": "U8jVacQS9DI",
-      "platform": "youtube",
-      "source": "The Zac Rios Show",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
-      "snippet": "The Zac Rios Show · 4226sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
-      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 365695,
-      "debate_ratio": 0.0,
-      "roast_score": 69,
-      "reasons": [
-        "365.7K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1795973604.0973713,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
       "id": "youtube_uuUt9rVUzFQ",
       "raw_id": "uuUt9rVUzFQ",
       "platform": "youtube",
@@ -614,14 +459,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 248489,
+      "views": 248623,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "248.5K İzlenme",
+        "248.6K İzlenme",
         "Scam"
       ],
-      "created_ts": 1795973604.0727053,
+      "created_ts": 1796025544.398151,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -656,15 +501,15 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 238971,
+      "views": 239298,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "239.0K İzlenme",
+        "239.3K İzlenme",
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1795973603.8162434,
+      "created_ts": 1796025544.221782,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -699,14 +544,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2761325,
+      "views": 2761361,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1795973603.8160193,
+      "created_ts": 1796025544.221532,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -724,79 +569,6 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1y7pzqr",
-      "raw_id": "1y7pzqr",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "You gotta be kidding me...",
-      "snippet": "Went to a jack in the box, here in Fontana California, a state where tipping is pretty stupid since nobody legally works for tips and I've never seen this before here. They also forgot my straw and ketchup and still expect a tip🤣🤣 They gave me a weird look when they saw me looki…",
-      "full_text": "Went to a jack in the box, here in Fontana California, a state where tipping is pretty stupid since nobody legally works for tips and I've never seen this before here. They also forgot my straw and ketchup and still expect a tip🤣🤣 They gave me a weird look when they saw me looking at their box with shock and not putting money on it, payed with card, and even if I had cash, I would most definitely not put it in there 😂",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1y7pzqr/you_gotta_be_kidding_me/",
-      "thumbnail": "https://i.redd.it/njub1g2jqd4i1.jpeg",
-      "likes": 598,
-      "comments_count": 143,
-      "views": 0,
-      "debate_ratio": 23.9,
-      "roast_score": 66,
-      "reasons": [
-        "143 Yorum",
-        "Tip"
-      ],
-      "created_ts": 1795883114.0,
-      "age_label": "2g",
-      "top_comments": [
-        {
-          "author": "u/AsANetflixSubscriber",
-          "body": "Every minimum wage worker in California makes $20 an hour and they have the gall to beg for tips.",
-          "likes": 22,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Meefie",
-          "body": "So the workers who are at that window passing food to customers don’t see the big ass box?",
-          "likes": 21,
-          "is_top_level": false
-        },
-        {
-          "author": "u/clayhead1",
-          "body": "Wonder if the franchisee owner is aware of this. This is very unprofessional, tacky and a complete customer turn off.",
-          "likes": 12,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Legitimate-Log-6542",
-          "body": "Report this to corporate, they don’t allow this",
-          "likes": 9,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Crusty-Dick",
-          "body": "Tipping is supposed to be optional, not mandatory. At least that how is was back in the day when I worked at restaurants. The audacity of people nowadays with tips is really something else.",
-          "likes": 9,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -843,6 +615,90 @@
       ]
     },
     {
+      "id": "youtube_wyd8xTFlsT8",
+      "raw_id": "wyd8xTFlsT8",
+      "platform": "youtube",
+      "source": "Zac V2",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Fake Guru Epidemic is Getting Worse in 2026",
+      "snippet": "Zac V2 · 928sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=wyd8xTFlsT8",
+      "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 383491,
+      "debate_ratio": 0.0,
+      "roast_score": 65,
+      "reasons": [
+        "383.5K İzlenme",
+        "Guru"
+      ],
+      "created_ts": 1796025544.3973458,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "youtube_AUOyDLfY6xY",
+      "raw_id": "AUOyDLfY6xY",
+      "platform": "youtube",
+      "source": "Half as Interesting",
+      "category": "hacks",
+      "category_label": "FinTok Hileleri",
+      "title": "The ATM Glitch That Gave Out Infinite Money",
+      "snippet": "Half as Interesting · 325sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=AUOyDLfY6xY",
+      "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 926689,
+      "debate_ratio": 0.0,
+      "roast_score": 62,
+      "reasons": [
+        "926.7K İzlenme",
+        "Glitch"
+      ],
+      "created_ts": 1796025543.3338652,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
       "id": "youtube_jfW6gL6hKhk",
       "raw_id": "jfW6gL6hKhk",
       "platform": "youtube",
@@ -856,13 +712,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1703140,
+      "views": 1703925,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1795973603.0448828,
+      "created_ts": 1796025543.4033284,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -884,100 +740,16 @@
       ]
     },
     {
-      "id": "instagram_CryptofirmBinancec_5",
-      "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTU5hbmZNM3NNNEZQZlRINXh5Um1jNnJaTXhrRmxlREpJNDBXNWJLNld1MjhlVzAtRjFyYzV3SmJNRmtlTHBXQmlYWWU1c1B5UDVtWnQzRm1KSXc?oc=5",
+      "id": "instagram_SZAVybzKartelQuest_0",
+      "raw_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzE4R19QcGtEZEp6c3lrS3hHM2Rnc3loaHZtMXp4bzdVVV85b2tWWHNidnBxallCN2xNdWFYVkdMNWx4QUxvTVhNUmNLZXpYbHVCOC1VS050Q21PZ2hIS3NUU2hwbG9fQUNYeFYwOGZzRUl1V2xGeS1zekZPOTh3SXJtNV9hWUkwazd5Ql9od2pKSWlXMW42RmRwVHpyMDBNV3QxRHo4TlZhaHItN3RJ?oc=5",
       "platform": "instagram",
-      "source": "BBC",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (BBC).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTU5hbmZNM3NNNEZQZlRINXh5Um1jNnJaTXhrRmxlREpJNDBXNWJLNld1MjhlVzAtRjFyYzV3SmJNRmtlTHBXQmlYWWU1c1B5UDVtWnQzRm1KSXc?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 61,
-      "reasons": [
-        "BBC",
-        "Hack"
-      ],
-      "created_ts": 1793516400.0,
-      "age_label": "29g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($6.3b rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "instagram_Californiabarmocks_4",
-      "raw_id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFdFSHdJQXBnZjNicldsT0FWbTlGaFVZY0Q1bWt1WTlvLXE5UFg0RFBoeWRvdHhUTDlZMm5wcUJvY3NkUUx1ZkFjRVNrV0lGZEk2bDJTX2MtM0J5RVFFemJjZGhkM0UxVDFQR0lDTVk1a0VIMzFPUWE0NDFyUDFhdVI3R3I3Zw?oc=5",
-      "platform": "instagram",
-      "source": "AOL.com",
+      "source": "Complex",
       "category": "budget",
       "category_label": "Bütçe & Borç",
-      "title": "California bar mocks diners for tipping ‘like they were splitting a Happy Meal’ on $375 bill. Then its public shaming backfires",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (AOL.com).",
+      "title": "SZA, Vybz Kartel, Questlove, and More React to Viral 'Low-Budget Vagina' Housewives Read",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Complex).",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFdFSHdJQXBnZjNicldsT0FWbTlGaFVZY0Q1bWt1WTlvLXE5UFg0RFBoeWRvdHhUTDlZMm5wcUJvY3NkUUx1ZkFjRVNrV0lGZEk2bDJTX2MtM0J5RVFFemJjZGhkM0UxVDFQR0lDTVk1a0VIMzFPUWE0NDFyUDFhdVI3R3I3Zw?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 61,
-      "reasons": [
-        "AOL.com",
-        "Tipping"
-      ],
-      "created_ts": 1794816000.0,
-      "age_label": "14g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini ($375 rakamını ekrana büyütüp) yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_HowtoMakeMoneyonTi_0",
-      "raw_id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUzhlTmRETjhucGFEdUg2eGowRVo5S1pIclRSTEJQS1ZjUHBfcDBGNFZRNmRncEptSGFBYlYtaWJkMHhob3NLb3JRdTJiNjZabldMWmlhUkRpZDR0TjAyT01vV1dJSkIwUlRBMDE0dXEzYXZxTHo4?oc=5",
-      "platform": "tiktok",
-      "source": "NerdWallet",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "How to Make Money on TikTok",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (NerdWallet).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUzhlTmRETjhucGFEdUg2eGowRVo5S1pIclRSTEJQS1ZjUHBfcDBGNFZRNmRncEptSGFBYlYtaWJkMHhob3NLb3JRdTJiNjZabldMWmlhUkRpZDR0TjAyT01vV1dJSkIwUlRBMDE0dXEzYXZxTHo4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzE4R19QcGtEZEp6c3lrS3hHM2Rnc3loaHZtMXp4bzdVVV85b2tWWHNidnBxallCN2xNdWFYVkdMNWx4QUxvTVhNUmNLZXpYbHVCOC1VS050Q21PZ2hIS3NUU2hwbG9fQUNYeFYwOGZzRUl1V2xGeS1zekZPOTh3SXJtNV9hWUkwazd5Ql9od2pKSWlXMW42RmRwVHpyMDBNV3QxRHo4TlZhaHItN3RJ?oc=5",
       "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
@@ -985,17 +757,17 @@
       "debate_ratio": 0.0,
       "roast_score": 59,
       "reasons": [
-        "NerdWallet",
-        "Money"
+        "Complex",
+        "Budget"
       ],
-      "created_ts": 1795161600.0,
-      "age_label": "10g",
+      "created_ts": 1795075200.0,
+      "age_label": "11g",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -1010,44 +782,44 @@
       ]
     },
     {
-      "id": "tiktok_A78yearoldDoorDash_6",
-      "raw_id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYUE2NzZ6d2NyMGN4UzlBalFkcVZFYzI1b3hYUUlXcnVjVHpTNnpmMjFpZTVFQ3N2VmhSVWZ4VzhwZENZczFQMk1PdmI5dW9MRXc2b1lVWFNkUVZXNU9NdXJuNzFUdmhvcDBBVEx3aFVmYzBlMFU3eVhreUNzMF85djJsMXdpNU1sMWlpaWx4a2VpOWd3NjBEREpQWDQ3THdRTDJZLXdzcjlkU2dMclJjaFc3TFloWlMwcnM3M0ZPUEJTN0tGRUR0QXZYSndUTmFsQXBvQkl4WS05S1VXb082Z3JIdTdISldtdEhwUWFxeXJ6bzg?oc=5",
-      "platform": "tiktok",
-      "source": "El Cronista",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "A 78-year-old DoorDash driver got nearly $1 million in donations to retire. But he will keep delivering: “I feel good being useful”",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (El Cronista).",
+      "id": "youtube_AzMrW4S0Znc",
+      "raw_id": "AzMrW4S0Znc",
+      "platform": "youtube",
+      "source": "Atrioc",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Worst Financial Advice on Tik Tok",
+      "snippet": "Atrioc · 730sn",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYUE2NzZ6d2NyMGN4UzlBalFkcVZFYzI1b3hYUUlXcnVjVHpTNnpmMjFpZTVFQ3N2VmhSVWZ4VzhwZENZczFQMk1PdmI5dW9MRXc2b1lVWFNkUVZXNU9NdXJuNzFUdmhvcDBBVEx3aFVmYzBlMFU3eVhreUNzMF85djJsMXdpNU1sMWlpaWx4a2VpOWd3NjBEREpQWDQ3THdRTDJZLXdzcjlkU2dMclJjaFc3TFloWlMwcnM3M0ZPUEJTN0tGRUR0QXZYSndUTmFsQXBvQkl4WS05S1VXb082Z3JIdTdISldtdEhwUWFxeXJ6bzg?oc=5",
-      "thumbnail": "",
+      "url": "https://www.youtube.com/watch?v=AzMrW4S0Znc",
+      "thumbnail": "https://i.ytimg.com/vi/AzMrW4S0Znc/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 0,
+      "views": 2810398,
       "debate_ratio": 0.0,
-      "roast_score": 59,
+      "roast_score": 58,
       "reasons": [
-        "El Cronista",
-        "Doordash"
+        "2.8M İzlenme",
+        "Worst"
       ],
-      "created_ts": 1795610146.0,
-      "age_label": "5g",
+      "created_ts": 1796025544.3977394,
+      "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($1 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
         },
         {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
         },
         {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
         }
       ]
     },
@@ -1065,13 +837,13 @@
       "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 293872,
+      "views": 294070,
       "debate_ratio": 0.0,
       "roast_score": 57,
       "reasons": [
-        "293.9K İzlenme"
+        "294.1K İzlenme"
       ],
-      "created_ts": 1795973603.0446644,
+      "created_ts": 1796025543.402986,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -1093,48 +865,7 @@
       ]
     },
     {
-      "id": "youtube_Lg4sXF9yHGY",
-      "raw_id": "Lg4sXF9yHGY",
-      "platform": "youtube",
-      "source": "Invest with Henry",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "Options Trading in 7 Minutes (How to Make $100 DAY As A Beginner)",
-      "snippet": "Invest with Henry · 424sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=Lg4sXF9yHGY",
-      "thumbnail": "https://i.ytimg.com/vi/Lg4sXF9yHGY/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 224176,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "224.2K İzlenme"
-      ],
-      "created_ts": 1795973603.9146135,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_ItriedTikToksviral_2",
+      "id": "tiktok_ItriedTikToksviral_1",
       "raw_id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZXJqazFxdmxvTzlyV1hGZGJKOHY5cDFMMWRkOHdIcG9aaWxuaEswT2FiUjlXZmtzZm16STdaWFBMc3F5LUw4dTZyeVFjbko4ZXpnc1d3Um8xTnBsbnRjTVVNbFI4cGx3NXY2WS1hVGlUUll1MTF2WW16d1djUTZxbjM4aWNCOXBuTnlyRm1GRVZ6RVJJVHBPYjAtaEZMQUgwWkxNbXYtckFVa3pKcURHMk14QV83bG9DaUJ3Y0NFczhaTTgyV1FlUQ?oc=5",
       "platform": "tiktok",
       "source": "MarketWatch",
@@ -1149,7 +880,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 55,
+      "roast_score": 57,
       "reasons": [
         "MarketWatch",
         "$Amount"
@@ -1162,6 +893,90 @@
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
           "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($20 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "instagram_SZAandVybzKartelRe_1",
+      "raw_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYnQya2VacWlKZ3JXdkxxeDUzSFpqQmRTNlZMUTdCbTdzVUl2LUh2dndoeFFKMlhoTkM2LWZka1VQQ1hyYzJOYkxvbVpyRm9ReVh4ZmtfRDRHRzFTRHgzeDRaMEwtOWY2dkVxeWQ4cGE5NXROTVQ2blNIZUFsLXBvekRoYWcxaTJoaDJpWGZldkFDd05HQXdsVWt1dw?oc=5",
+      "platform": "instagram",
+      "source": "Yahoo",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "SZA and Vybz Kartel React to 'Low-Budget Vagina' Insult",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Yahoo).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYnQya2VacWlKZ3JXdkxxeDUzSFpqQmRTNlZMUTdCbTdzVUl2LUh2dndoeFFKMlhoTkM2LWZka1VQQ1hyYzJOYkxvbVpyRm9ReVh4ZmtfRDRHRzFTRHgzeDRaMEwtOWY2dkVxeWQ4cGE5NXROTVQ2blNIZUFsLXBvekRoYWcxaTJoaDJpWGZldkFDd05HQXdsVWt1dw?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 57,
+      "reasons": [
+        "Yahoo",
+        "Budget"
+      ],
+      "created_ts": 1795534391.0,
+      "age_label": "6g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_TheBudgetFriendlyW_3",
+      "raw_id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05d1NXcy1NZS1HV1lJamlTWGtBOVIzX0FMVDgzTk40TVZ1QTF1YzF6R293a1NQMWtwVU5BSGJEZnlJWHNUSndoemFScGgwcThOMTU1clBOcjNUWUk3VlgtclJWaWE4WHg5ZllKQUZGWGE1eXVoR1BsR2xLNW1RTG8?oc=5",
+      "platform": "tiktok",
+      "source": "Tasting Table",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "The Budget-Friendly Way To Make Quick 'Sushi' With Trader Joe's Products",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (Tasting Table).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05d1NXcy1NZS1HV1lJamlTWGtBOVIzX0FMVDgzTk40TVZ1QTF1YzF6R293a1NQMWtwVU5BSGJEZnlJWHNUSndoemFScGgwcThOMTU1clBOcjNUWUk3VlgtclJWaWE4WHg5ZllKQUZGWGE1eXVoR1BsR2xLNW1RTG8?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 53,
+      "reasons": [
+        "Tasting Table",
+        "Budget"
+      ],
+      "created_ts": 1794988800.0,
+      "age_label": "12g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -1214,6 +1029,130 @@
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
           "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
           "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "youtube_ygoWKbKbUmQ",
+      "raw_id": "ygoWKbKbUmQ",
+      "platform": "youtube",
+      "source": "YouTube",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "Let's Watch 1 Hour of The Most INSANE Credit Card Debt",
+      "snippet": "YouTube · 4919sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=ygoWKbKbUmQ",
+      "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 53,
+      "reasons": [
+        "Credit Card"
+      ],
+      "created_ts": 1796025544.2968025,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "youtube_8RoRUP-k9ho",
+      "raw_id": "8RoRUP-k9ho",
+      "platform": "youtube",
+      "source": "Zac Rios",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "This AWFUL TikTok Money Advice Needs A Reality Check",
+      "snippet": "Zac Rios · 1399sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=8RoRUP-k9ho",
+      "thumbnail": "https://i.ytimg.com/vi/8RoRUP-k9ho/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 274248,
+      "debate_ratio": 0.0,
+      "roast_score": 52,
+      "reasons": [
+        "274.2K İzlenme"
+      ],
+      "created_ts": 1796025544.397945,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_HowIndependentLabe_4",
+      "raw_id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc21ZREhBOFg1Z1pINHlWalJJSkgyYk5sa2FRYU9WUXlEd01Va2lfclZRVU9HRmJrZlVTU1p5cThHRVJRVE9sNTM5S2Y2WDR3eWxpaW1kVWJGQ1FiV3lOb3VWYlQ4enJTOVpnRk9nVDY4ejRrU2ZxWGNOLUlKZ3gzLTRuMEwzZTQ?oc=5",
+      "platform": "tiktok",
+      "source": "InterSpace Music Distribution",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "How Independent Labels Should Budget for Viral Music Discovery",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (InterSpace Music Distribution).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc21ZREhBOFg1Z1pINHlWalJJSkgyYk5sa2FRYU9WUXlEd01Va2lfclZRVU9HRmJrZlVTU1p5cThHRVJRVE9sNTM5S2Y2WDR3eWxpaW1kVWJGQ1FiV3lOb3VWYlQ4enJTOVpnRk9nVDY4ejRrU2ZxWGNOLUlKZ3gzLTRuMEwzZTQ?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 51,
+      "reasons": [
+        "InterSpace Music Distribution",
+        "Budget"
+      ],
+      "created_ts": 1795919797.0,
+      "age_label": "2g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     }
