@@ -1,16 +1,132 @@
 {
-  "updated_at": "2026-12-11T22:32:23.871409+00:00",
-  "updated_ts": 1797028343.871428,
+  "updated_at": "2026-12-12T12:37:45.150693+00:00",
+  "updated_ts": 1797079065.1507113,
   "days": 7,
-  "scan_seconds": 6.4,
+  "scan_seconds": 5.1,
   "counts": {
-    "total": 23,
+    "total": 25,
     "reddit": 5,
     "youtube": 10,
-    "tiktok": 3,
+    "tiktok": 5,
     "instagram": 5
   },
   "items": [
+    {
+      "id": "reddit_1yggf6n",
+      "raw_id": "1yggf6n",
+      "platform": "reddit",
+      "source": "r/EndTipping",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "15-20% on carryout?",
+      "snippet": "Really? I wonder how the servers actually providing service for sit-down diners feel about the takeout folks getting 15-20% for much LESS work. And wouldn’t this be on top of minimum wage for the take out folks, not not the lowered “tips wage”? So the carryout folks may actually…",
+      "full_text": "Really? I wonder how the servers actually providing service for sit-down diners feel about the takeout folks getting 15-20% for much LESS work. And wouldn’t this be on top of minimum wage for the take out folks, not not the lowered “tips wage”? So the carryout folks may actually be earning MORE than the servers? I’m waving the BS flag on this one. Notice it’s a restaurant owner saying carryover tipping should be at 15-20% to show thanks for what can be a thankless job. If his employees think it’s thankless, maybe he should try paying them more instead of foisting the responsibility onto his customers. Customers continuing to order from his restaurant lets him know they are valued and appreciated….or they’d take their business elsewhere. I know how to cook. It’s cheaper and usually much healthier than eating out, without all the added fat and salt most restaurants use to make it taste good. This culture of tips being expected for EVERYTHING now is ridiculous. Why should I tip you for doing your job? Restaurants will lose my business if they keep insisting on this. I’ll repeat what my father told me decades ago when I used to complain I wasn’t appreciated in my military job…”You get a paycheck every two weeks, don’t you? THAT’S your thanks.”",
+      "url": "https://www.reddit.com/r/EndTipping/comments/1yggf6n/1520_on_carryout/",
+      "thumbnail": "https://i.redd.it/r5lbmkncfg6i1.jpeg",
+      "likes": 539,
+      "comments_count": 644,
+      "views": 0,
+      "debate_ratio": 119.5,
+      "roast_score": 81,
+      "reasons": [
+        "%119 Tartışma",
+        "644 Yorum",
+        "Tipping"
+      ],
+      "created_ts": 1796787371.0,
+      "age_label": "3g",
+      "top_comments": [
+        {
+          "author": "u/TheRealGageEndal",
+          "body": "Tip on takeout or carryout is easy math. It's zero.",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Smartypants5678",
+          "body": "I have no idea what it is you're trying to say.",
+          "likes": 4,
+          "is_top_level": false
+        },
+        {
+          "author": "u/haleboy44",
+          "body": "Thankless job. Ive always thought of my paycheck as my thanks.",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/calicoconduit1",
+          "body": "0",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Mental_Camel_4954",
+          "body": "0% for takeout. I'm doing the work.",
+          "likes": 2,
+          "is_top_level": true
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "instagram_SECSues37MCryptoSc_3",
+      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
+      "platform": "instagram",
+      "source": "Finance Magnates",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 77,
+      "reasons": [
+        "Finance Magnates",
+        "Scam"
+      ],
+      "created_ts": 1795075200.0,
+      "age_label": "23g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
     {
       "id": "tiktok_ShadyAFJeweleraccu_0",
       "raw_id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNxNW1TVDlpS3VOOU5hRHFuQ2tDX3JLVHJvMkswSENkaHpnX3JZNzJ4cjV2ZUhUcFA1SldQSUEyQzlPTHhvQUt5dk5aZ0tnQnU4S1ZibmZFc1F5T0xfOUFzV2NDVXVIT0MxQXY0NF9uYnNnbHdpU1Z5RF9VZUc2dzNPY2htaXA2a0U0NkMta09GZEk?oc=5",
@@ -33,7 +149,7 @@
         "Tip"
       ],
       "created_ts": 1794816000.0,
-      "age_label": "25g",
+      "age_label": "26g",
       "top_comments": [],
       "directions": [
         {
@@ -54,49 +170,6 @@
       ]
     },
     {
-      "id": "reddit_1yijhgf",
-      "raw_id": "1yijhgf",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Credit card opened in my name Fraudulently",
-      "snippet": "This is a really odd situation but I need advice. Basically my mother opened a credit card in my name in July (to utilize my good credit), and I am just finding out now. She opened it as a joint account between the two of us. She has racked up about $1k in debt on the card. Now…",
-      "full_text": "This is a really odd situation but I need advice. Basically my mother opened a credit card in my name in July (to utilize my good credit), and I am just finding out now. She opened it as a joint account between the two of us. She has racked up about $1k in debt on the card. Now I don't know what to do. Should I make her pay it off and then close the account? Should I report it as opened fraudulently? Would the cc company even allow that as It is jointly held/opened? Would I be considered liable to pay it off still??? I don't want to file a police report, so would they still consider it fraudulent? I have no idea how this works. I don't want to go through a bunch of administrative bullshit, filings, etc. I'm aware I may need to. But I do want it off my credit report and want to do the thing that will impact my finances the least.",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1yijhgf/credit_card_opened_in_my_name_fraudulently/",
-      "thumbnail": "",
-      "likes": 22,
-      "comments_count": 43,
-      "views": 0,
-      "debate_ratio": 195.5,
-      "roast_score": 75,
-      "reasons": [
-        "%195 Tartışma",
-        "Credit Card",
-        "Taze"
-      ],
-      "created_ts": 1797015668.0,
-      "age_label": "3sa",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($1k rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "youtube_ygoWKbKbUmQ",
       "raw_id": "ygoWKbKbUmQ",
       "platform": "youtube",
@@ -110,14 +183,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 325836,
+      "views": 325959,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "325.8K İzlenme",
+        "326.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1796941939.3243115,
+      "created_ts": 1796992661.7599456,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -139,66 +212,35 @@
       ]
     },
     {
-      "id": "reddit_1yikg7v",
-      "raw_id": "1yikg7v",
+      "id": "reddit_1yhjadf",
+      "raw_id": "1yhjadf",
       "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Company forced me to take ambulance ride, any chance of recourse?",
-      "snippet": "Yesterday morning I fainted at work and was back awake and alert in under 10 seconds, it was the first time this has ever happened to me so i was a bit confused but other than that I was okay by my own admission by that time and didn’t want them to call an ambulance. They said t…",
-      "full_text": "Yesterday morning I fainted at work and was back awake and alert in under 10 seconds, it was the first time this has ever happened to me so i was a bit confused but other than that I was okay by my own admission by that time and didn’t want them to call an ambulance. They said they had to because of company policy, when the ambulance arrived they checked me out and i said i didn’t want to take the ambulance to the hospital because i couldn’t afford it and if anything i would uber myself. At work we have what we call first responders which are just people who are cpr certified that know what to do in an emergency. The first responder from work said it was company policy that i must take the ambulance even though i refused multiple times. I’m not on company insurance still on my dads policy since im under 26, is there any chance the company will pick up at least some of the ambulance costs? I’m in Pennsylvania for those wondering.",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1yikg7v/company_forced_me_to_take_ambulance_ride_any/",
+      "source": "r/EndTipping",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Tip altered by server. Request that server is fired?",
+      "snippet": "I'll get my money back in the credit card dispute. But there should be serious consequences to this. This is credit card fraud. And it couldn't have been accidental -- they literally added a \"1\" in front of the charged amount.",
+      "full_text": "I'll get my money back in the credit card dispute. But there should be serious consequences to this. This is credit card fraud. And it couldn't have been accidental -- they literally added a \"1\" in front of the charged amount.",
+      "url": "https://www.reddit.com/r/EndTipping/comments/1yhjadf/tip_altered_by_server_request_that_server_is_fired/",
       "thumbnail": "",
-      "likes": 192,
-      "comments_count": 185,
+      "likes": 516,
+      "comments_count": 162,
       "views": 0,
-      "debate_ratio": 96.4,
-      "roast_score": 73,
+      "debate_ratio": 31.4,
+      "roast_score": 74,
       "reasons": [
-        "%96 Tartışma",
-        "185 Yorum",
-        "Afford"
+        "162 Yorum",
+        "Credit Card",
+        "Taze"
       ],
-      "created_ts": 1797018098.0,
-      "age_label": "2sa",
-      "top_comments": [
-        {
-          "author": "u/Kmelloww",
-          "body": "99% of the time it will be a straight denial for it.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/redracer67",
-          "body": "You should file for worksman comp. I don't know the environment you work in, but, I've been a production manager and operations manager for most of my career. If there is an onsite injury or medical emergency, we have to send the individual to the hospital. One time the case was urgent because the employee got burned and I drove them to the hospital to get…",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Thinking_too_much101",
-          "body": "Unless you do drugs your company should file a workers com claim. Honestly if you are at the hospital right now best time to tell them everything that happened to you while being at work. You can always file a charity application with the ambulance company or negotiate to pay less.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/the_cardfather",
-          "body": "It sounds like to me if they made the decision then it's a workmans comp claim. If you get a bill ask them where to send it to.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/MHal9000",
-          "body": "Just because it happened at work, doesn't mean it was work related, as info. The OP had the right to refuse treatment, but the company would also be within their rights to require a fit-for-duty examination on the OP's dime before letting them come back to work. |**1904.5(b)(2)**|**You are not required to record injuries and illnesses if . . .**| |:-|:-| |(…",
-          "likes": 1,
-          "is_top_level": true
-        }
-      ],
+      "created_ts": 1796910937.0,
+      "age_label": "1g",
+      "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -206,9 +248,9 @@
           "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
         },
         {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -226,14 +268,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1075735,
+      "views": 1076492,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1796941939.324675,
+      "created_ts": 1796992661.760686,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -268,14 +310,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 891387,
+      "views": 891657,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "891.4K İzlenme",
+        "891.7K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1796941939.3241158,
+      "created_ts": 1796992661.7597067,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -318,7 +360,7 @@
         "Scam"
       ],
       "created_ts": 1796025600.0,
-      "age_label": "11g",
+      "age_label": "12g",
       "top_comments": [],
       "directions": [
         {
@@ -339,39 +381,40 @@
       ]
     },
     {
-      "id": "instagram_USFreezesOver1Bill_3",
-      "raw_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEt3Q2lCTGRGcUc5SGJHUk1GUkRiT2FWSy1NVGdkVTg5RFBQam1lWHpqOW4xVXFhOTVla2VyWk5vdmRacFZHeHVTcThXVTdERlpfc3dwb2tQM29CWDJtUTNoRE1XZFhDY1BzSm1rOTdBdkhSTDQtQmIwdldqTVNkT0hNRTVwbzZZb1ZWclY4U2pLVEo0TDV4YVlBQ2dnZ3A5QlVxczU0MjNEMjBSemVJcnFiVlVxckZaWU1B?oc=5",
-      "platform": "instagram",
-      "source": "Finance Magnates",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "US Freezes Over $1 Billion in Crypto as Anti-Scam Campaign Targets 800+ Defendants",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEt3Q2lCTGRGcUc5SGJHUk1GUkRiT2FWSy1NVGdkVTg5RFBQam1lWHpqOW4xVXFhOTVla2VyWk5vdmRacFZHeHVTcThXVTdERlpfc3dwb2tQM29CWDJtUTNoRE1XZFhDY1BzSm1rOTdBdkhSTDQtQmIwdldqTVNkT0hNRTVwbzZZb1ZWclY4U2pLVEo0TDV4YVlBQ2dnZ3A5QlVxczU0MjNEMjBSemVJcnFiVlVxckZaWU1B?oc=5",
+      "id": "reddit_1yh5jb0",
+      "raw_id": "1yh5jb0",
+      "platform": "reddit",
+      "source": "r/EndTipping",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Anyone notice this new scam?",
+      "snippet": "I guess we live in a \"cashless\" society now, so drivers see it as an excuse to not carry change. Twice now, I've been suckered into handing out an exorbitant tip for paying in cash. Once to a dominos driver, only had 3 dollars in change and tried to hand me the rest in quarters,…",
+      "full_text": "I guess we live in a \"cashless\" society now, so drivers see it as an excuse to not carry change. Twice now, I've been suckered into handing out an exorbitant tip for paying in cash. Once to a dominos driver, only had 3 dollars in change and tried to hand me the rest in quarters, leading to me dismissing the change and handing him an over 11$ tip on a 29$ bill.. The second was most recently to a taxi driver who didn't have any change and suckered me out of a 15$ tip on a 25$ fare. Beware the \\*Cashless\\* ripoff scam.",
+      "url": "https://www.reddit.com/r/EndTipping/comments/1yh5jb0/anyone_notice_this_new_scam/",
       "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
+      "likes": 141,
+      "comments_count": 86,
       "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 70,
+      "debate_ratio": 61.0,
+      "roast_score": 69,
       "reasons": [
-        "Finance Magnates",
+        "%61 Tartışma",
+        "86 Yorum",
         "Scam"
       ],
-      "created_ts": 1795507200.0,
-      "age_label": "17g",
+      "created_ts": 1796863063.0,
+      "age_label": "2g",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · İfşa & Alay",
           "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($1 rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
         },
         {
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
@@ -394,56 +437,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 369608,
+      "views": 369851,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "369.6K İzlenme",
+        "369.9K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1796941939.3245049,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_uuUt9rVUzFQ",
-      "raw_id": "uuUt9rVUzFQ",
-      "platform": "youtube",
-      "source": "Zac V2",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Why The Online Guru Scam is Worse Than You Thought",
-      "snippet": "Zac V2 · 1038sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=uuUt9rVUzFQ",
-      "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 250267,
-      "debate_ratio": 0.0,
-      "roast_score": 68,
-      "reasons": [
-        "250.3K İzlenme",
-        "Scam"
-      ],
-      "created_ts": 1796941939.642704,
+      "created_ts": 1796992661.7602158,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -478,7 +479,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 241568,
+      "views": 241615,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -486,7 +487,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1796941939.245257,
+      "created_ts": 1796992661.9333062,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -499,80 +500,6 @@
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
           "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1yiefu4",
-      "raw_id": "1yiefu4",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Is this new apartment a good idea for us financially?",
-      "snippet": "My fiancé and I are looking to move into a better apartment and are trying to see if this is something we can afford. Our current rent is $799/month. They are raising it next year and we hate this place and the company, so we are desperately trying to find something nicer, but i…",
-      "full_text": "My fiancé and I are looking to move into a better apartment and are trying to see if this is something we can afford. Our current rent is $799/month. They are raising it next year and we hate this place and the company, so we are desperately trying to find something nicer, but in my area, anything under $1k is terrible and slummy. Currently, our total rent expenses including all utilities, we spend $1338/month. We make $5308 combined per month and our total monthly expenses (non-housing) are about $2315/month. This includes car payments, groceries, gas, debt payments, subscriptions, etc. Everything except \"fun money\". The place we are looking into is base $1370/month. With pet rent, their tenant package, utilities except electric, it'd be $1750/month. It feels like a big jump, but we can't find anything cheaper that would work for us. That would leave us with around $1,193/month remaining. Would you say this is a smart move for us? Any help is appreciated and I can provide more details if needed.",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1yiefu4/is_this_new_apartment_a_good_idea_for_us/",
-      "thumbnail": "",
-      "likes": 8,
-      "comments_count": 34,
-      "views": 0,
-      "debate_ratio": 425.0,
-      "roast_score": 67,
-      "reasons": [
-        "%425 Tartışma",
-        "Rent",
-        "Taze"
-      ],
-      "created_ts": 1797003397.0,
-      "age_label": "6sa",
-      "top_comments": [
-        {
-          "author": "u/phillyphilly19",
-          "body": "I'm a little confused. Your rent is $799, and then you are spending over 500 in utilities? Something seems off there. You may want to look at the utility bills for the new apartment. If it's newer or has a different system you may end up paying about the same!",
-          "likes": 18,
-          "is_top_level": true
-        },
-        {
-          "author": "u/tinselt",
-          "body": "If I was paying less than 1k in rent anywhere id never move. Rent is ungodly high everywhere right now. Ive lived in some real shitty apartments in order to put myself ahead financially. Do yall have a anything in savings?",
-          "likes": 14,
-          "is_top_level": true
-        },
-        {
-          "author": "u/phillyphilly19",
-          "body": "$200 a month for water? Where the heck do you live?",
-          "likes": 14,
-          "is_top_level": false
-        },
-        {
-          "author": "u/phillyphilly19",
-          "body": "I think you're getting ripped off!",
-          "likes": 9,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Soleilunamas",
-          "body": "What do your savings look like?",
-          "likes": 8,
-          "is_top_level": true
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı ($799 rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
         },
         {
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
@@ -595,14 +522,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762250,
+      "views": 2762295,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1796941939.2454545,
+      "created_ts": 1796992661.933529,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -637,14 +564,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2748617,
+      "views": 2749055,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.7M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1796941938.4816158,
+      "created_ts": 1796992661.2154665,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -652,6 +579,89 @@
           "badge": "Yön 1 · İfşa & Alay",
           "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
           "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_RichardCoffinAudit_1",
+      "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BLXV1bnZxLWFsTkdmZWdqR2NERXdDN1RGZWpUZ2tXMXRweUgwTkpRTXMtWTZyd1lEUEl3Ni1iRWo5Q29hS0lqRkJkQjF6WmpNdXY2LV8zVTFOUHM?oc=5",
+      "platform": "tiktok",
+      "source": "BigGo Finance",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Richard Coffin Audits the Finance TikTok Boom: 12.7% Returns, $300 Trillion Nvidia Math and the Hidden Assumptions Behind Viral Money Advice",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (BigGo Finance).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BLXV1bnZxLWFsTkdmZWdqR2NERXdDN1RGZWpUZ2tXMXRweUgwTkpRTXMtWTZyd1lEUEl3Ni1iRWo5Q29hS0lqRkJkQjF6WmpNdXY2LV8zVTFOUHM?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 67,
+      "reasons": [
+        "BigGo Finance",
+        "$Amount"
+      ],
+      "created_ts": 1797012480.0,
+      "age_label": "18sa",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($300 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "youtube_4QLWlcneJig",
+      "raw_id": "4QLWlcneJig",
+      "platform": "youtube",
+      "source": "The Diary Of A CEO and Chris Koerner on The Koerner Office Podcast",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Passive Income Expert: How To Make $10k Per Month In 90 Days!",
+      "snippet": "The Diary Of A CEO and Chris Koerner on The Koerner Office Podcast · 7904sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=4QLWlcneJig",
+      "thumbnail": "https://i.ytimg.com/vi/4QLWlcneJig/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 7309278,
+      "debate_ratio": 0.0,
+      "roast_score": 66,
+      "reasons": [
+        "7.3M İzlenme"
+      ],
+      "created_ts": 1796992661.2161663,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı ($10k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -687,7 +697,7 @@
         "Scam"
       ],
       "created_ts": 1796883675.0,
-      "age_label": "1g",
+      "age_label": "2g",
       "top_comments": [],
       "directions": [
         {
@@ -729,7 +739,7 @@
         "Debt"
       ],
       "created_ts": 1797023653.0,
-      "age_label": "1sa",
+      "age_label": "15sa",
       "top_comments": [],
       "directions": [
         {
@@ -746,47 +756,6 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1yfu312",
-      "raw_id": "1yfu312",
-      "platform": "reddit",
-      "source": "r/antiMLM",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Disney didn't appreciate her Christian, Young Living, Percy Jackson story",
-      "snippet": "Suggested Facebook posts can be an absolute trip",
-      "full_text": "Suggested Facebook posts can be an absolute trip",
-      "url": "https://www.reddit.com/r/antiMLM/comments/1yfu312/disney_didnt_appreciate_her_christian_young/",
-      "thumbnail": "",
-      "likes": 1233,
-      "comments_count": 422,
-      "views": 0,
-      "debate_ratio": 34.2,
-      "roast_score": 65,
-      "reasons": [
-        "422 Yorum"
-      ],
-      "created_ts": 1796725365.0,
-      "age_label": "3g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -813,8 +782,39 @@
         "$K"
       ],
       "created_ts": 1796972239.0,
-      "age_label": "15sa",
-      "top_comments": [],
+      "age_label": "1g",
+      "top_comments": [
+        {
+          "author": "u/afternever",
+          "body": "He's settling for Ms Anything with a pulse",
+          "likes": 21,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Blindtothesided",
+          "body": "💀 That was my exact thought when I got to slide 5. Talk about a rough pic, yikes 🤣",
+          "likes": 16,
+          "is_top_level": false
+        },
+        {
+          "author": "u/meowgler",
+          "body": "Damned",
+          "likes": 13,
+          "is_top_level": false
+        },
+        {
+          "author": "u/djbow",
+          "body": "The world is full of them.",
+          "likes": 12,
+          "is_top_level": false
+        },
+        {
+          "author": "u/flytojupiter2",
+          "body": "Well you’re not wrong, especially since her LI post says she shared with him her realisation..",
+          "likes": 11,
+          "is_top_level": false
+        }
+      ],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
@@ -830,6 +830,80 @@
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
           "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
           "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yii3fy",
+      "raw_id": "1yii3fy",
+      "platform": "reddit",
+      "source": "r/Debt",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Pay Off Debt Or Bankruptcy. Ugh.",
+      "snippet": "I was in an at fault car accident. My car was declared a total. I owe more on it than what it's worth and I was an idiot and didn't have GAP insurance. I know I fucked up real bad there. I am 24. There's a chance I could end up around $15,000 in debt from a car that I can unfort…",
+      "full_text": "I was in an at fault car accident. My car was declared a total. I owe more on it than what it's worth and I was an idiot and didn't have GAP insurance. I know I fucked up real bad there. I am 24. There's a chance I could end up around $15,000 in debt from a car that I can unfortunately no longer drive. I am lucky that I live at home. I will continue to have a place with my family for as long as I need. I do pay rent, however my parents are extremely supportive. I have a backup vehicle I can use. I have a decent job that offers plenty of overtime opportunities. I am hoping that my lender is willing to work with me and let me continue paying on it. They said they usually work with people, but companies like that all only care about money. I am torn though. Extremely torn. I want to suck it up, tighten up my expenses and focus on throwing money at the debt, not mess up my credit, and hopefully get another car and come out of this okay. However I am concerned that I might have to consider bankruptcy too. I'm not sure which could be the better option. Both are pretty shit. I keep getting told different opinions on each side. I am capable of paying it off I just have to be much, much smarter with budgeting. I don't have to have bankruptcy on my record. Then I got others saying if I file bankruptcy I can start over, still get a car down the road. I don't plan on buying a house or any…",
+      "url": "https://www.reddit.com/r/Debt/comments/1yii3fy/pay_off_debt_or_bankruptcy_ugh/",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 43,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 64,
+      "reasons": [
+        "%999 Tartışma",
+        "Debt",
+        "Taze"
+      ],
+      "created_ts": 1797012245.0,
+      "age_label": "18sa",
+      "top_comments": [
+        {
+          "author": "u/OwMyUvula",
+          "body": "Bankrupt on 15k? That's not even a question. You need to pay off the 15k. You're right, the lender only cares about the money. Which is good for you. If you keep paying on this--which you can because you have been--the lender doesn't care about the car. Just keep sending them checks.",
+          "likes": 7,
+          "is_top_level": true
+        },
+        {
+          "author": "u/oldmanlikesguitars",
+          "body": "I once knew a guy who was approaching his last years in the Army and didn't know what he was going to do with he got out. He did, however, know how much debt he had. So, for about a year, he got off work and then delivered pizzas. I realize it takes a lot of pizzas (or time at whatever party time second job) to cover $15k and that might not be practical. Bu…",
+          "likes": 6,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Hakkai_23",
+          "body": "You live at home and have a back up car, and you have a job willing to allow overtime. Work as much overtime as you can. Budget your personal expenses and dont buy dumb shit. Try to Make a deal with your parents to not pay rent, they sound like theyd be willing to have you live there for free, at least until you pay off the debt. 15k is not that bad of debt…",
+          "likes": 3,
+          "is_top_level": true
+        },
+        {
+          "author": "u/jmilred",
+          "body": "This sub is way too quick to jump on the bankruptcy bandwagon. Everyone is acting like you can just stand up like Michael Scott and shout \"I declare bankruptcy!\" and everything just disappears and it is an easy reset button. That is far from the case. It definitely has its place and is something to seriously consider when your unsecured debt starts to get t…",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/0rsch0",
+          "body": "Thank you. OP: I read quickly so I don’t see if you put a number but to me this is a Numbers game. If it’s less than 30,000, I’m not sure I’d bother if it’s over that I do it in a heartbeat and I’d include every other debt I have to, and I’d be delighted to start fresh like every other rich person in the world gets to do through their shady financials. Furt…",
+          "likes": 2,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($15,000 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     },
@@ -854,56 +928,14 @@
         "Yahoo Finance",
         "Scam"
       ],
-      "created_ts": 1796296666.0,
-      "age_label": "8g",
+      "created_ts": 1796284800.0,
+      "age_label": "9g",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · İfşa & Alay",
           "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
           "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "youtube_AUOyDLfY6xY",
-      "raw_id": "AUOyDLfY6xY",
-      "platform": "youtube",
-      "source": "Half as Interesting",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "The ATM Glitch That Gave Out Infinite Money",
-      "snippet": "Half as Interesting · 325sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=AUOyDLfY6xY",
-      "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 928228,
-      "debate_ratio": 0.0,
-      "roast_score": 62,
-      "reasons": [
-        "928.2K İzlenme",
-        "Glitch"
-      ],
-      "created_ts": 1796941938.425385,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -931,13 +963,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1714215,
+      "views": 1714663,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1796941938.6485872,
+      "created_ts": 1796992661.1824496,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -980,7 +1012,7 @@
         "Doordash"
       ],
       "created_ts": 1796112000.0,
-      "age_label": "10g",
+      "age_label": "11g",
       "top_comments": [],
       "directions": [
         {
@@ -1001,7 +1033,91 @@
       ]
     },
     {
-      "id": "tiktok_This59vibrationpla_6",
+      "id": "youtube_GlhDJV_RPa4",
+      "raw_id": "GlhDJV_RPa4",
+      "platform": "youtube",
+      "source": "Zac Rios",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "26 Minutes of The Most INSANE Financial Decisions Ever Made",
+      "snippet": "Zac Rios · 1570sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=GlhDJV_RPa4",
+      "thumbnail": "https://i.ytimg.com/vi/GlhDJV_RPa4/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 606834,
+      "debate_ratio": 0.0,
+      "roast_score": 56,
+      "reasons": [
+        "606.8K İzlenme",
+        "Insane"
+      ],
+      "created_ts": 1796992661.7609172,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_Doorbellcameracapt_6",
+      "raw_id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmFvZk82VkZndmd5S1JERDd6YThndnNQZ0RmWDFndjMybFQwNWpQU3ctZUZkeFdYdEpPekRMRFlyYTNkcVVQRFNGLUN1cFVFQ3MzTE10RTdqYnNDMWNQRVFjWjV1aFlHdXVJV2lKSE03ckNhUkx1enRIVXZNMTRENE1ndnBvRzJBdGlWWQ?oc=5",
+      "platform": "tiktok",
+      "source": "AOL.com",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Doorbell camera captures DoorDash driver hurling single cookie at neighbor’s door. Woman says, ‘I wouldn’t order just 1 cookie. That’s just mean’",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (AOL.com).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmFvZk82VkZndmd5S1JERDd6YThndnNQZ0RmWDFndjMybFQwNWpQU3ctZUZkeFdYdEpPekRMRFlyYTNkcVVQRFNGLUN1cFVFQ3MzTE10RTdqYnNDMWNQRVFjWjV1aFlHdXVJV2lKSE03ckNhUkx1enRIVXZNMTRENE1ndnBvRzJBdGlWWQ?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 54,
+      "reasons": [
+        "AOL.com",
+        "Doordash"
+      ],
+      "created_ts": 1796112000.0,
+      "age_label": "11g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_This59vibrationpla_5",
       "raw_id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOczFNYm9zYlQ4RHpMaXc2cS1USHUwR3R3QTkzTFZfcVhrNGlQYXFGZS1HTkZ6UzR6SkhkN3pXd3lMcVBLY0R3Rml3c2NlVlNHVU94WWhqOEFBeDY5RWFCM2otUVRfaEhJWVh4a3dKdVV4TDZqRExmaW45Z25RVFpEclhZTmxiX1YtNGVsem1BQTBoVzlVVVM5c3BFTlNfSEk1TFVmcm0yeDJDdVhPRndMT2lDWU1PSGY3LVNfSWlNczZRS2Nuc1E?oc=5",
       "platform": "tiktok",
       "source": "USA Today",
@@ -1016,7 +1132,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 47,
+      "roast_score": 49,
       "reasons": [
         "USA Today",
         "$Amount"
