@@ -1,92 +1,18 @@
 {
-  "updated_at": "2026-12-13T07:07:42.080198+00:00",
-  "updated_ts": 1797145662.0802207,
+  "updated_at": "2026-12-14T02:45:08.847714+00:00",
+  "updated_ts": 1797216308.8477314,
   "days": 7,
-  "scan_seconds": 4.4,
+  "scan_seconds": 5.7,
   "counts": {
     "total": 23,
-    "reddit": 5,
+    "reddit": 4,
     "youtube": 10,
-    "tiktok": 3,
+    "tiktok": 4,
     "instagram": 5
   },
   "items": [
     {
-      "id": "reddit_1ygdzva",
-      "raw_id": "1ygdzva",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Permanent Car Debt? Didn't this guy ever consider a used Civic?",
-      "snippet": "Just sayin' a middle-class person shouldn't pay $1k per month to finance a car. I currently pay $600/month for two Subaru Crosstrek leases after about $5k down on each.",
-      "full_text": "Just sayin' a middle-class person shouldn't pay $1k per month to finance a car. I currently pay $600/month for two Subaru Crosstrek leases after about $5k down on each.",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1ygdzva/permanent_car_debt_didnt_this_guy_ever_consider_a/",
-      "thumbnail": "https://i.redd.it/x9j3x20csf6i1.png",
-      "likes": 175,
-      "comments_count": 209,
-      "views": 0,
-      "debate_ratio": 119.4,
-      "roast_score": 85,
-      "reasons": [
-        "%119 Tartışma",
-        "209 Yorum",
-        "Debt"
-      ],
-      "created_ts": 1796779724.0,
-      "age_label": "4g",
-      "top_comments": [
-        {
-          "author": "u/FlyEaglesFly536",
-          "body": "I'm driving a 2006 Corolla with 192K miles. I'm driving that thing until it dies, hopefully until 300-350K miles at least. I've had it for 14 years. I'll have 18K in cash by February for a newer car, and that's going into a CD until it's needed. Never have had a car payment and don't ever want one.",
-          "likes": 5,
-          "is_top_level": false
-        },
-        {
-          "author": "u/browneyedgirlpie",
-          "body": "It's the best idea for people who want a new car every two years. Personally, I prefer to pay off a car and keep it until it needs replaced. But for people resigned to having a car payment and switching cars frequently, it's better than buying.",
-          "likes": 5,
-          "is_top_level": false
-        },
-        {
-          "author": "u/No_Dragonfruit_9656",
-          "body": "I'll give you my real life reason why I will not buy. I've been leasing 10 years. I want the car with the most coverage and least risk in my wallet. I sign 36 month leases every time and get something brand new. I'm covered for 36 months. I work from home/travel for a living and don't drive personally but I do actually need my own car for when I am at home…",
-          "likes": 5,
-          "is_top_level": false
-        },
-        {
-          "author": "u/iJ_A_R",
-          "body": "I tried to save up and buy cash but some fucking idiot kept bombing Iran",
-          "likes": 4,
-          "is_top_level": false
-        },
-        {
-          "author": "u/NewSeaworthiness8814",
-          "body": "I cannot imagine living life like this. Sounds like just voluntarily giving yourself anxiety and financial hardship",
-          "likes": 4,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($1k rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "instagram_SECSues37MCryptoSc_3",
+      "id": "instagram_SECSues37MCryptoSc_2",
       "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
       "platform": "instagram",
       "source": "Finance Magnates",
@@ -101,13 +27,13 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 77,
+      "roast_score": 79,
       "reasons": [
         "Finance Magnates",
         "Scam"
       ],
       "created_ts": 1795075200.0,
-      "age_label": "23g",
+      "age_label": "24g",
       "top_comments": [],
       "directions": [
         {
@@ -149,7 +75,7 @@
         "Tip"
       ],
       "created_ts": 1794816000.0,
-      "age_label": "26g",
+      "age_label": "27g",
       "top_comments": [],
       "directions": [
         {
@@ -183,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 326144,
+      "views": 326321,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "326.1K İzlenme",
+        "326.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797059259.443973,
+      "created_ts": 1797129904.9332144,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -212,90 +138,6 @@
       ]
     },
     {
-      "id": "reddit_1yh65em",
-      "raw_id": "1yh65em",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Active-duty E-7, 17 years in, ~$300K net worth, military retirement at 38 - How can I better prepare for retirement at 58?",
-      "snippet": "Update from my last post approximately two months ago, took recommendations and ran with them! Also, recently married now and trying for our first child! Active-duty military, E-7 with 17 years in. First Excel screenshot show after-taxes paycheck, $4,187.36 hits my checking ever…",
-      "full_text": "Update from my last post approximately two months ago, took recommendations and ran with them! Also, recently married now and trying for our first child! Active-duty military, E-7 with 17 years in. First Excel screenshot show after-taxes paycheck, $4,187.36 hits my checking every two weeks. This is a typical month's worth of expenses; no credit card debt, no student loans, no car payment (drive a 2013 Corolla), and renting a townhouse. Below are my account balances. Second Excel screenshots show my projected promotion coming up where $4,565.36 will hit my checking every two weeks and potentially lower rent (trying to negotiate from $3,850 to $3,450, figuring we're going to meet in the middle at $3,650). Last Excel screenshot shows how I'm trying to capture all of this and progress throughout the year. Checking 50%: $9,515.74 Checking 30%: $2,791.55 Savings 20%: $25,727.39 Emergency Savings: $25,670.11 Roth IRA: $15,503.75 50% - FZILX - Fidelity Zero International Index Fund 50% - FZROX - Fidelity Zero Total Market Index Fund Brokerage: $220,607.40 45% - FSKAX - Fidelity Total Market Index Fund 35% - FTIHX - Fidelity Total International Index Fund 10% - FXNAX - Fidelity U.S. Bond Index Fund 10% - SCHD - Schwab U.S. Dividend Equity ETF Projecting a military pension of around $3,509/month starting at 38 years old. Will graduate next year with a M.S. in Cybersecurity (3 classes le…",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1yh65em/activeduty_e7_17_years_in_300k_net_worth_military/",
-      "thumbnail": "",
-      "likes": 38,
-      "comments_count": 51,
-      "views": 0,
-      "debate_ratio": 134.2,
-      "roast_score": 74,
-      "reasons": [
-        "%134 Tartışma",
-        "Credit Card"
-      ],
-      "created_ts": 1796864873.0,
-      "age_label": "3g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı ($300K rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "instagram_InsidetheGrowingSt_1",
-      "raw_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
-      "platform": "instagram",
-      "source": "Newsweek",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Inside the Growing Student Loan Fraud Scam and What’s Being Done to Stop It",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Newsweek).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 74,
-      "reasons": [
-        "Newsweek",
-        "Scam"
-      ],
-      "created_ts": 1796025600.0,
-      "age_label": "12g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_tIToA7BH1xo",
       "raw_id": "tIToA7BH1xo",
       "platform": "youtube",
@@ -309,14 +151,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1077854,
+      "views": 1079333,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797059259.444458,
+      "created_ts": 1797129904.9339545,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -351,14 +193,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 891970,
+      "views": 892269,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "892.0K İzlenme",
+        "892.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797059259.4438145,
+      "created_ts": 1797129904.9329753,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -380,149 +222,44 @@
       ]
     },
     {
-      "id": "reddit_1yfg4e3",
-      "raw_id": "1yfg4e3",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "i move half my mortgage to a separate account every payday and the 1st stopped feeling like a cliff",
-      "snippet": "my mortgage is $1,840 and for a long time the first week of the month was just wrecked. rent before this was smaller and more spread out in my head i guess, but this payment landing all at once made the rest of the month feel tight even when the math technically worked. so now e…",
-      "full_text": "my mortgage is $1,840 and for a long time the first week of the month was just wrecked. rent before this was smaller and more spread out in my head i guess, but this payment landing all at once made the rest of the month feel tight even when the math technically worked. so now every payday i move $920 into a separate checking account that literally only pays the mortgage. it comes out on the 1st from that account and i just do not touch it otherwise. nothing fancy, no app doing it for me. honestly the total is exactly the same, that is the dumb part. but my main account stopped doing that huge dip and i stopped doing the mental math every time i bought something in week one. months with three paychecks i just leave the extra alone and it builds a small cushion in there. curious if anyone else splits the big bills up like this or if most people just let it hit",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1yfg4e3/i_move_half_my_mortgage_to_a_separate_account/",
+      "id": "instagram_InsidetheGrowingSt_3",
+      "raw_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
+      "platform": "instagram",
+      "source": "Newsweek",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Inside the Growing Student Loan Fraud Scam and What’s Being Done to Stop It",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Newsweek).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
       "thumbnail": "",
-      "likes": 184,
-      "comments_count": 153,
+      "likes": 0,
+      "comments_count": 0,
       "views": 0,
-      "debate_ratio": 83.2,
-      "roast_score": 71,
-      "reasons": [
-        "%83 Tartışma",
-        "153 Yorum",
-        "Rent"
-      ],
-      "created_ts": 1796681332.0,
-      "age_label": "5g",
-      "top_comments": [
-        {
-          "author": "u/Comfortable_Ad_8051",
-          "body": "I’m sure it’s helped someone who has seen it.",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/armchairracer",
-          "body": "For bonus points, set up all of your monthly bills on autopay put of that same account and put enough in to cover all those bills. See if your company's payroll will let you split your direct deposit so you can have enough money going into the bills account without you even needing to transfer it. I haven't manually paid a recurring bill in years.",
-          "likes": 9,
-          "is_top_level": true
-        },
-        {
-          "author": "u/unlimitedSunshine",
-          "body": "High Yield Savings Account",
-          "likes": 9,
-          "is_top_level": false
-        },
-        {
-          "author": "u/emmyjag",
-          "body": "I tried to do this and got hit with a late fee despite having paid the full amount on time. the stupid thing is that I called and asked if I could do that and they said it was ok, but then when I called back after getting the late payment notice, they said they don't do suspense accounts (where they hold the first half of your payment separately until they…",
-          "likes": 6,
-          "is_top_level": false
-        },
-        {
-          "author": "u/JackAndTheBeanStonk",
-          "body": "appreciate that, honestly. the direct deposit thing is smart, i might look into doing it that way too",
-          "likes": 5,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı ($1,840 rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1yjhofj",
-      "raw_id": "1yjhofj",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "What to do with retirement funds?",
-      "snippet": "Please solve my dilemma. For various reasons I have to close my small business and retire. I’ll be 65 when this is finalized in mid 2027. I’m married and my wife is 50. No kids. We are both healthy and young for our ages so we probably have years to plan for. We have about 500k…",
-      "full_text": "Please solve my dilemma. For various reasons I have to close my small business and retire. I’ll be 65 when this is finalized in mid 2027. I’m married and my wife is 50. No kids. We are both healthy and young for our ages so we probably have years to plan for. We have about 500k in saving. Our house is valued around 1.3 million and we have around 120k left on the mortgage. We have credit card debt of almost 90k. We live in a nice part of LA and cannot afford to stay here when the business closes. SS is not much of a factor for us as we are both immigrants (I am from the UK and my wife is a Filipina). I will get $15k per year when I retire next year. We have considered moving to moving somewhere cheaper in the US, moving to Spain which we like a lot or going back to my home town in the UK. I’m projecting that I’ll have about 1.3 million in hand after our house is sold and we have paid off our credit cards. This sounds like a lot in one sense but when you take into consideration that you need to buy a place to live and survive as a couple for however many years it’s not a great deal. I see 3 options at the moment. 1. Leave our net funds in the market and hope for good returns year over year. 2. Go with high yield savings for a safe investment and keep capital. 3. Buy a large annuity with survivor payments for the spouse and have a fixed income. Opinions and advice appreciated!",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1yjhofj/what_to_do_with_retirement_funds/",
-      "thumbnail": "",
-      "likes": 13,
-      "comments_count": 22,
-      "views": 0,
-      "debate_ratio": 169.2,
+      "debate_ratio": 0.0,
       "roast_score": 70,
       "reasons": [
-        "Credit Card",
-        "Taze"
+        "Newsweek",
+        "Scam"
       ],
-      "created_ts": 1797120891.0,
-      "age_label": "6sa",
-      "top_comments": [
-        {
-          "author": "u/I_Dont_Know_jfc",
-          "body": "I’m confused why do you have $500k in savings and $90k in credit card debt???",
-          "likes": 68,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Unlucky-Clock5230",
-          "body": "$1.3m at the standard assumption of 4% being a safe return is $54k, plus $15k social security you are looking at $67k, which is not pocket change in many parts of Spain. A straight annuity is usually an option later, when you are older, and the payout is higher; often it can turn that 4% safe return into a 7%+ return. But your young wife would nuke that ret…",
-          "likes": 15,
-          "is_top_level": true
-        },
-        {
-          "author": "u/c-5-s",
-          "body": "If rose those are your only assets I wound not tie up a big chunk with another home purchase. Rent!",
-          "likes": 13,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Unknown_Geek027",
-          "body": "Your main financial obstacle to staying in the U.S. is health insurance for your wife. Even moving to a lower cost state isn't going to solve this problem. Are you eligible for Medicare? Need to know your status in the U.S. Being an immigrant does not tell us if you both now have citizenship or PR status. Do you have a legal immigration path to move to Spai…",
-          "likes": 9,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Independent_Pen_4887",
-          "body": "65 or not, you don't have enough money to retire. Sorry.",
-          "likes": 6,
-          "is_top_level": true
-        }
-      ],
+      "created_ts": 1796025600.0,
+      "age_label": "13g",
+      "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını (500k rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -540,14 +277,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 370065,
+      "views": 370291,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "370.1K İzlenme",
+        "370.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797059259.4441373,
+      "created_ts": 1797129904.93373,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -569,79 +306,6 @@
       ]
     },
     {
-      "id": "reddit_1yh0w2v",
-      "raw_id": "1yh0w2v",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Young Savers Are Preparing for a Future With No Social Security",
-      "snippet": "",
-      "full_text": "",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1yh0w2v/young_savers_are_preparing_for_a_future_with_no/",
-      "thumbnail": "https://external-preview.redd.it/qMgtnufblGEQgl8i9IAoBqNHTECgiAxNOKoNfPmJQT0.jpeg?auto=webp&s=07347b59751b85fa65894fdbc6535823ff216d90",
-      "likes": 587,
-      "comments_count": 364,
-      "views": 0,
-      "debate_ratio": 62.0,
-      "roast_score": 68,
-      "reasons": [
-        "%62 Tartışma",
-        "364 Yorum"
-      ],
-      "created_ts": 1796850228.0,
-      "age_label": "3g",
-      "top_comments": [
-        {
-          "author": "u/FearlessPark4588",
-          "body": "That's only when the trust fund runs out. When you factor in the demographic changes (fewer workers per retiree) the cuts go into the 30-40% range by the time millennials reach retirement age.",
-          "likes": 4,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Somnifor",
-          "body": "You are in the top 1% to 2% of earners. There aren't enough of you to matter electorally.",
-          "likes": 4,
-          "is_top_level": false
-        },
-        {
-          "author": "u/maniacreturns",
-          "body": "I'm just curious what you think it is now? People on social security today are already taking out more than they put in, adjusted for inflation and economic conditions. It's only going to get worse as a ration of what was put in vs what comes out. The alternative is going back to what happened before social security was enacted with old people dying in thei…",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Fancy-North5597",
-          "body": "The reality is its not possible to fund these programs without increasing taxes on the upper middle class. Reddit will tell you we can just tax the billionaires more and fund everything like that but the math doesn't line up",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/maniacreturns",
-          "body": "You can count borrowing against stocks and options for a personal loan as a realization event and tax the loan as income. For a simple obvious one.",
-          "likes": 2,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "youtube_uuUt9rVUzFQ",
       "raw_id": "uuUt9rVUzFQ",
       "platform": "youtube",
@@ -655,14 +319,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 250480,
+      "views": 250596,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "250.5K İzlenme",
+        "250.6K İzlenme",
         "Scam"
       ],
-      "created_ts": 1797059259.143885,
+      "created_ts": 1797129905.021912,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -697,7 +361,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 241636,
+      "views": 241649,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -705,7 +369,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797059259.223222,
+      "created_ts": 1797129904.8839529,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -740,14 +404,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762339,
+      "views": 2762410,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797059259.2233844,
+      "created_ts": 1797129904.8841767,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -782,14 +446,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2749729,
+      "views": 2750486,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
-        "2.7M İzlenme",
+        "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797059258.463646,
+      "created_ts": 1797129904.1250262,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -807,6 +471,79 @@
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
           "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
           "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yk2jmv",
+      "raw_id": "1yk2jmv",
+      "platform": "reddit",
+      "source": "r/Debt",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Help Please - Need Financial Advice on How to Make a Dent in my Debt",
+      "snippet": "I have a LOT of debt - about 170k - between CC debt and 2 loans. The loans were taken out to consolidate CC debt and then it spiraled again. I’m barely making it happen; between rent and payments I’m drowning. I make good money; I just need a fundamental change. I can’t do anyth…",
+      "full_text": "I have a LOT of debt - about 170k - between CC debt and 2 loans. The loans were taken out to consolidate CC debt and then it spiraled again. I’m barely making it happen; between rent and payments I’m drowning. I make good money; I just need a fundamental change. I can’t do anything about it until I’ve paid things off or at least down substantially. I usually get something back on my taxes it’s been nothing less than about 6k, but has been as much as 12k. I have a 401k that I can take out of and will get about 17k if I do that. Is there a downside? Assuming I get 10k back in taxes this year and take 17k out of my 401k, what would the best course of action be? Do I pay down/off something big and put that high minimum payment towards something else or do I snowball it and pay off a few smaller things? Or do I pay off the higher interest things first and divide it up?",
+      "url": "https://www.reddit.com/r/Debt/comments/1yk2jmv/help_please_need_financial_advice_on_how_to_make/",
+      "thumbnail": "",
+      "likes": 2,
+      "comments_count": 23,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 66,
+      "reasons": [
+        "Debt",
+        "Taze"
+      ],
+      "created_ts": 1797188750.0,
+      "age_label": "7sa",
+      "top_comments": [
+        {
+          "author": "u/nkyguy1988",
+          "body": "Why are you getting 10k back in a refund? Fix your withholding. Taking from your 401k is a horrendous idea.",
+          "likes": 16,
+          "is_top_level": true
+        },
+        {
+          "author": "u/evangin",
+          "body": "Start selling the things you bought that you could not afford. Start with the car. Get into the cheapest that will get you to work.",
+          "likes": 5,
+          "is_top_level": true
+        },
+        {
+          "author": "u/blmatthews",
+          "body": "A 10K refund means you’ve given the government a 10K interest free loan, when you could have applied that to your debt, so fix your withholding first. You don’t say anything at all about your spending habits, which I suspect points to the heart of your problem, you’re ignoring that side of the equation. Make a list of all your spending over the last year or…",
+          "likes": 5,
+          "is_top_level": true
+        },
+        {
+          "author": "u/totallyawesome1313",
+          "body": "Your 401k would be protected in bankruptcy - I would consider that before pulling from my retirement to pay debt.",
+          "likes": 4,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Prestigious-Rich-129",
+          "body": "You are in a bad spot. But pulling your 401k probably still isn’t worth it. You will pay so many damn fees and taxes you’ll get a painfully small amount of it. Fix your tax withholdings. A 10k refund is madness. Mathematically it will always make more sense to pay the highest interest debt first. But mentally I preferred paying the lowest balance first to s…",
+          "likes": 3,
+          "is_top_level": true
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına (170k rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     },
@@ -874,7 +611,7 @@
         "Debt"
       ],
       "created_ts": 1797023653.0,
-      "age_label": "1g",
+      "age_label": "2g",
       "top_comments": [],
       "directions": [
         {
@@ -895,34 +632,108 @@
       ]
     },
     {
-      "id": "youtube_AUOyDLfY6xY",
-      "raw_id": "AUOyDLfY6xY",
-      "platform": "youtube",
-      "source": "Half as Interesting",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "The ATM Glitch That Gave Out Infinite Money",
-      "snippet": "Half as Interesting · 325sn",
+      "id": "reddit_1yk7ht1",
+      "raw_id": "1yk7ht1",
+      "platform": "reddit",
+      "source": "r/Debt",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "585 credit score, drowning financially, and looking for advice on a $3,000 personal loan",
+      "snippet": "I’m honestly feeling pretty overwhelmed and could really use some advice from people who have been in a similar situation. I’m a full-time employee with a steady income, but I’ve gotten myself into a financial hole that I’m struggling to get out of. I’m paying off an old college…",
+      "full_text": "I’m honestly feeling pretty overwhelmed and could really use some advice from people who have been in a similar situation. I’m a full-time employee with a steady income, but I’ve gotten myself into a financial hole that I’m struggling to get out of. I’m paying off an old college credit card, I’m behind on my car payment, and I’ve started relying on cash advance apps just to make it between paychecks. It’s become a cycle. I get paid, pay what I can, use the advance apps to cover what I can’t, and then end up right back where I started. My credit score is around 585, which I know makes things more difficult. Ideally, I’d like to borrow around $3,000 to catch up on my car payment, pay off the cash advance apps, and get myself back on track. I’d much rather have one fixed monthly payment that I can budget for than continue juggling multiple payments and advances. I’ve tried looking into personal loans through places like National Debt Relief, but haven’t had any luck getting approved. Has anyone with a credit score in the 580s successfully gotten a $3,000 personal loan? Are there legitimate lenders that work with lower credit scores? Or is there another route you’d recommend? I’m not looking for a payday loan or anything predatory. I just feel like I need a little breathing room to get caught up and finally break this cycle. I’d really appreciate any advice. I’m feeling pretty los…",
+      "url": "https://www.reddit.com/r/Debt/comments/1yk7ht1/585_credit_score_drowning_financially_and_looking/",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 28,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 65,
+      "reasons": [
+        "%999 Tartışma",
+        "Credit Card",
+        "Taze"
+      ],
+      "created_ts": 1797202231.0,
+      "age_label": "3sa",
+      "top_comments": [
+        {
+          "author": "u/figarozero",
+          "body": "You don't need a loan, you need a drastic change in income or expenses. Like, live for free with a relative or rent a room for under 500 a month drastic change in expenses. You're in the land of death by papercuts and you need something, somewhere to shift significantly to get out of the loop. 3k unfortunately doesn't get you a balanced budget or enough eme…",
+          "likes": 19,
+          "is_top_level": true
+        },
+        {
+          "author": "u/aamfilochios",
+          "body": "Dont take more debt to pay other debt... its like making a hole in the water...",
+          "likes": 10,
+          "is_top_level": true
+        },
+        {
+          "author": "u/too_many_shoes14",
+          "body": "It's neither. It's the truth. More debt is not your answer. You aren't getting a personal loan at anywhere near market rates with a 585 credit score. Live like you are poorer than dirt, increase your income if you can, and pay off your highest interest debt first is the advice. Lenders don't exist to \"work with you\". it's not a partnership. They exist to ma…",
+          "likes": 10,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Wonderful_Shame_4986",
+          "body": "Why take on more debt? You clearly cannot manage the debt you already have.",
+          "likes": 8,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Important-Lead5652",
+          "body": "A $3000 a month salary with a $725 car payment is wild. You say you don’t pay rent or utilities, so clearly your money is going somewhere. Simply stated, you are living way beyond your means. Start looking at your bank statements as to where exactly your money is going and what you’re using these credit cards for. Consider selling the car and getting a chea…",
+          "likes": 6,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı ($3,000 rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "instagram_EUsaysMetafailingt_1",
+      "raw_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
+      "platform": "instagram",
+      "source": "Yahoo Finance",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Yahoo Finance).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=AUOyDLfY6xY",
-      "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
+      "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
-      "views": 928465,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 62,
+      "roast_score": 64,
       "reasons": [
-        "928.5K İzlenme",
-        "Glitch"
+        "Yahoo Finance",
+        "Scam"
       ],
-      "created_ts": 1797059258.4090672,
-      "age_label": "Trend",
+      "created_ts": 1796284800.0,
+      "age_label": "10g",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -958,7 +769,7 @@
         "Doordash"
       ],
       "created_ts": 1796112000.0,
-      "age_label": "11g",
+      "age_label": "12g",
       "top_comments": [],
       "directions": [
         {
@@ -979,48 +790,6 @@
       ]
     },
     {
-      "id": "instagram_EUsaysMetafailingt_2",
-      "raw_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
-      "platform": "instagram",
-      "source": "Yahoo Finance",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Yahoo Finance).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 62,
-      "reasons": [
-        "Yahoo Finance",
-        "Scam"
-      ],
-      "created_ts": 1796284800.0,
-      "age_label": "9g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_jfW6gL6hKhk",
       "raw_id": "jfW6gL6hKhk",
       "platform": "youtube",
@@ -1034,13 +803,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1715272,
+      "views": 1715850,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1797059258.60243,
+      "created_ts": 1797129904.299764,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -1062,7 +831,48 @@
       ]
     },
     {
-      "id": "tiktok_This59vibrationpla_5",
+      "id": "youtube_vgzeMMA4cIk",
+      "raw_id": "vgzeMMA4cIk",
+      "platform": "youtube",
+      "source": "Cam Vito",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "How I Made $32,000 in 30 Days Dropshipping With NO MONEY",
+      "snippet": "Cam Vito · 551sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=vgzeMMA4cIk",
+      "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 296808,
+      "debate_ratio": 0.0,
+      "roast_score": 57,
+      "reasons": [
+        "296.8K İzlenme"
+      ],
+      "created_ts": 1797129904.2994998,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($32,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_This59vibrationpla_4",
       "raw_id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOczFNYm9zYlQ4RHpMaXc2cS1USHUwR3R3QTkzTFZfcVhrNGlQYXFGZS1HTkZ6UzR6SkhkN3pXd3lMcVBLY0R3Rml3c2NlVlNHVU94WWhqOEFBeDY5RWFCM2otUVRfaEhJWVh4a3dKdVV4TDZqRExmaW45Z25RVFpEclhZTmxiX1YtNGVsem1BQTBoVzlVVVM5c3BFTlNfSEk1TFVmcm0yeDJDdVhPRndMT2lDWU1PSGY3LVNfSWlNczZRS2Nuc1E?oc=5",
       "platform": "tiktok",
       "source": "USA Today",
@@ -1077,13 +887,13 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 49,
+      "roast_score": 51,
       "reasons": [
         "USA Today",
         "$Amount"
       ],
       "created_ts": 1796908920.0,
-      "age_label": "2g",
+      "age_label": "3g",
       "top_comments": [],
       "directions": [
         {
@@ -1095,6 +905,163 @@
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
           "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_16yearoldstayedupa_5",
+      "raw_id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEhHYWVuUEVxYnZTX3VTNmxnTFNxcjFGNkVNNmZrb1RtOEFVanVjTk14ZWRjc040OU5iSjl6Uy1VUldHLVRSeDhMN0Y3Q0FvYTM2RkFyajdfSlYtSU9VMzNhWDlYWExoZnAwRzZBWnkzeUZNdjNkdWg5bHRpVkZ3azN3SzDSAYoBQVVfeXFMT1lYY0tvM2JxVVlZWlFvbGJmdVotVmJPemRUQXRiNnlpd2tacVhLeGN6S3pveF9EUTh5T0kxSUU0dTBZUFFXUFdYZ2tFd2FoNTBPcXB4WmNrU1RYekc1OGhSeTBHam1QS0VkeXdJRl9WOGgybEtrT2hhOGNXQ0VZYTg0ZVlDOC1VaG5n?oc=5",
+      "platform": "tiktok",
+      "source": "CNBC",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (CNBC).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEhHYWVuUEVxYnZTX3VTNmxnTFNxcjFGNkVNNmZrb1RtOEFVanVjTk14ZWRjc040OU5iSjl6Uy1VUldHLVRSeDhMN0Y3Q0FvYTM2RkFyajdfSlYtSU9VMzNhWDlYWExoZnAwRzZBWnkzeUZNdjNkdWg5bHRpVkZ3azN3SzDSAYoBQVVfeXFMT1lYY0tvM2JxVVlZWlFvbGJmdVotVmJPemRUQXRiNnlpd2tacVhLeGN6S3pveF9EUTh5T0kxSUU0dTBZUFFXUFdYZ2tFd2FoNTBPcXB4WmNrU1RYekc1OGhSeTBHam1QS0VkeXdJRl9WOGgybEtrT2hhOGNXQ0VZYTg0ZVlDOC1VaG5n?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 49,
+      "reasons": [
+        "CNBC",
+        "$Amount"
+      ],
+      "created_ts": 1797080401.0,
+      "age_label": "1g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($23,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yjii1z",
+      "raw_id": "1yjii1z",
+      "platform": "reddit",
+      "source": "r/Debt",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "I feel like I’m in financial ruin",
+      "snippet": "I'm in my early twenties, working alongside university, and trying to get my finances under control. My biggest issue isn't necessarily the amount of debt, but how little disposable income I have each month. My current debt is approximately £14,497: Credit cards (£4,588): • Capi…",
+      "full_text": "I'm in my early twenties, working alongside university, and trying to get my finances under control. My biggest issue isn't necessarily the amount of debt, but how little disposable income I have each month. My current debt is approximately £14,497: Credit cards (£4,588): • Capital One: £1,428 • Monzo: £1,526 • Creation: £1,071 • Aqua: £563 Loans/finance (£9,909): • Klarna: £453 • Novuna: £2,953 • Novuna: £6,503 My biggest monthly commitment is my loans at £310/ month, followed by £110/month for the other. I'm also paying at a minimum about £160 a week (40 an hour:\\\\) for driving lessons for my practical test coming up. I'm working my placement which is about 25k and another side job earning about 300 pound a month as well. I feel like I'm constantly drowning and stuck in an overdraft trying to pay this all off. Can anyone suggest any ways to stay disciplined or how to pay this off faster? Im considering balance transfer cards and loans consolidation but I'm not sure and I have no else around me to advise me on what is most efficient. I'm so embarrassed by my debt and I'm so scared of financially ruining my life. My credit score is so poor and I feel like I'm ruining my chances of getting approved for finance in the future. If anyone has any advice or has been in this position I'd really appreciate any help or wisdom to get me through this. This is something that is making me…",
+      "url": "https://www.reddit.com/r/Debt/comments/1yjii1z/i_feel_like_im_in_financial_ruin/",
+      "thumbnail": "",
+      "likes": 2,
+      "comments_count": 10,
+      "views": 0,
+      "debate_ratio": 500.0,
+      "roast_score": 40,
+      "reasons": [
+        "Klarna",
+        "Taze"
+      ],
+      "created_ts": 1797123530.0,
+      "age_label": "1g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yk23jq",
+      "raw_id": "1yk23jq",
+      "platform": "reddit",
+      "source": "r/Debt",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Should I just pay it now?",
+      "snippet": "I have been paying off my debt for about 2 years and I have $3,850 left. (Debt is old, I have since closed all CCs and become responsible with my money) I’m able to put $210 a week towards it, however I do have $4,500 in an emergency fund. Weekly $210 will go into savings after…",
+      "full_text": "I have been paying off my debt for about 2 years and I have $3,850 left. (Debt is old, I have since closed all CCs and become responsible with my money) I’m able to put $210 a week towards it, however I do have $4,500 in an emergency fund. Weekly $210 will go into savings after I’m debt free anyway, but I’m wondering if I’m being silly by not just paying my balance right now and letting the savings rebuild. It would either take about 4 months to rebuild my savings or 4 months to pay off my debt, which is such a short period of time, but I do feel a little bit anxious about only having $650 left over for now. But it would be so nice to go into 2027 debt-free!! What would you do?",
+      "url": "https://www.reddit.com/r/Debt/comments/1yk23jq/should_i_just_pay_it_now/",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 13,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 35,
+      "reasons": [
+        "Debt",
+        "Taze"
+      ],
+      "created_ts": 1797187608.0,
+      "age_label": "7sa",
+      "top_comments": [
+        {
+          "author": "u/Just_n_Here",
+          "body": "I would pay it off to save interest. Just pay yourself back and you will be fine.",
+          "likes": 4,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Illustrious_Fix_5858",
+          "body": "Use all but $1,000 to do a balloon payment. Then use 2 to 3 months to wipe it out. Then rebuild the emergency fund to 3-6 months of expenses.",
+          "likes": 3,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Famous_Target5184",
+          "body": "Paid off enjoy the holidays and the new season",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Grouchy_Fall_7876",
+          "body": "I’m in similar situation and I prioritize having some cash available for emergencies.. I agree the idea of being debt free is very satisfying but waiting 4 months while keeping your emergency fund is safer",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/JayMKMagnum",
+          "body": "Okay. So paying it off early OP saves $244 overall. And OP loses... What, exactly? Even *if* an emergency comes up during the five months it takes to build their savings back up to the current level, they can put it on the card and be in the exact same place they would've been under the \"pay it off gradually\" approach except they'll have paid less interest…",
+          "likes": 2,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Sert Roast",
+          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
+          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($3,850 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
         },
         {
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
