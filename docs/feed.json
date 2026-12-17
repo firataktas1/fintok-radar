@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T03:39:22.541947+00:00",
-  "updated_ts": 1797478762.541964,
+  "updated_at": "2026-12-17T11:58:41.349236+00:00",
+  "updated_ts": 1797508721.3492553,
   "days": 7,
-  "scan_seconds": 6.3,
+  "scan_seconds": 5.0,
   "counts": {
     "total": 21,
     "reddit": 5,
@@ -12,240 +12,7 @@
   },
   "items": [
     {
-      "id": "reddit_1ylmgi9",
-      "raw_id": "1ylmgi9",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Keep Walmart Delivery FREE",
-      "snippet": "Who else doesn't tip? I thank the driver by giving them the opportunity to work lol. I pay Walmart + and one of the perks is getting free delivery. AND I'M GONNA KEEP IT FREE. 💁🏿‍♀️",
-      "full_text": "Who else doesn't tip? I thank the driver by giving them the opportunity to work lol. I pay Walmart + and one of the perks is getting free delivery. AND I'M GONNA KEEP IT FREE. 💁🏿‍♀️",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ylmgi9/keep_walmart_delivery_free/",
-      "thumbnail": "https://i.redd.it/ep4vdfssgr7i1.jpeg",
-      "likes": 542,
-      "comments_count": 631,
-      "views": 0,
-      "debate_ratio": 116.4,
-      "roast_score": 87,
-      "reasons": [
-        "%116 Tartışma",
-        "631 Yorum",
-        "Tip"
-      ],
-      "created_ts": 1797356882.0,
-      "age_label": "1g",
-      "top_comments": [
-        {
-          "author": "u/fnoguei1",
-          "body": "Passing the bill to the customer rather than having the employer pay a higher rate is one of the dumbest systems. No other country in the world pulls this shit besides the US.",
-          "likes": 2,
-          "is_top_level": true
-        },
-        {
-          "author": "u/grandinosour",
-          "body": "Yes...this thread is ridiculous and getting worse with all the pro-tipper (greedy) delivery drivers laying a guilt trip to try to con money from customers. If you look closely at the amount of time consumed and total pay not including tips.... these greedy clowns make an average of $20 an hour....all for a job anyone can do.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/ExpressionFine8542",
-          "body": "Technically base pay has a $10 minimum for shops, but that only applies to each trip. If you don't tip and live pretty far from the store/order a bunch of items then the order will be batched with up to 2 other shopping orders, in which case the base pay is adjusted for 1 single trip. So you can have 3 orders to do for $10 base pay. If you're order is fulfi…",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/naut_psycho",
-          "body": "I am so on board with not tipping, but it has to be known that independent contractors using personal vehicles is not the same as an employee asking for a tip. And anyone saying they should get a different job is neglecting the fact that delivery is an incredibly useful service that should not go away.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Ok_Party_8102",
-          "body": "If you can’t understand why you would tip an independent contractor using their own car and own gas to hand deliver your purchase idk what to tell you. Tell me you at least understand that you should tip for sit down restaurant service because there is no logic you can come up with on why you shouldn’t.",
-          "likes": 2,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1ylvhyr",
-      "raw_id": "1ylvhyr",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "The whole “then don’t go out to eat” argument is unfair.",
-      "snippet": "I say let’s change the word “tip” to “wage” - since that’s what it is. It’s so obvious that servers want tips because they get paid outrageously and often can evade taxes on cash tips. But that’s not fair anymore. The consumer needs to fight back by not tipping. This is the only…",
-      "full_text": "I say let’s change the word “tip” to “wage” - since that’s what it is. It’s so obvious that servers want tips because they get paid outrageously and often can evade taxes on cash tips. But that’s not fair anymore. The consumer needs to fight back by not tipping. This is the only way to win this fight. Otherwise the restaurant industry will not survive. If we all “stay home and don’t go out” then say goodbye to your restaurant and jobs. Guys we have way more leverage as consumers than you think. Go out and tip based on your own comfort. If that means no tip then so be it.",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ylvhyr/the_whole_then_dont_go_out_to_eat_argument_is/",
-      "thumbnail": "",
-      "likes": 458,
-      "comments_count": 369,
-      "views": 0,
-      "debate_ratio": 80.6,
-      "roast_score": 84,
-      "reasons": [
-        "%80 Tartışma",
-        "369 Yorum",
-        "Tip"
-      ],
-      "created_ts": 1797379720.0,
-      "age_label": "1g",
-      "top_comments": [
-        {
-          "author": "u/Mk1Racer25",
-          "body": "I did exactly this at a place with one of the portable pay machines. I try to always tip in cash, as I want the server to get it, not their boss or the establishment. I had left a $10 cash tip on the table, and when I clicked 'no tip' as I paid, the server gave me a dirty look. As they were standing there, I reached over and grabbed the $10 that I had left,…",
-          "likes": 15,
-          "is_top_level": false
-        },
-        {
-          "author": "u/yawa-wor",
-          "body": "The fact that those are the only choices is absolutely wild",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/rummhamm87",
-          "body": "But that's any customer facing role. I don't see other jobs involving retail, grocery, or fast food paying tips.",
-          "likes": 8,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Positive-Guess-9867",
-          "body": "I don’t think it was humility—maybe surprise. At the end of the day, the genius of the situation wasn't just that she took the money back, but that she completely avoided trying to justify her actions. Most people, myself included, would have tried to soften the moment by explaining their reasoning, yet there was no need for it. We had talked several times…",
-          "likes": 6,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Organic-Mix-5784",
-          "body": "You’re right. Everything and everyone wants a tip and the tip they want has gotten bigger. The wife and I went to a breakfast spot here years ago that’s really good, but when we went to pay, the little tablet STARTED at 25% tip. We’ve never been back on principal. Steak and Shake is another one. I never had a problem tipping them before, but during Covid th…",
-          "likes": 6,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1ymbji7",
-      "raw_id": "1ymbji7",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "How much do you have in your emergency fund?",
-      "snippet": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend…",
-      "full_text": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend that but any emergency could go on card and I could pay it off in a few days, that was my mindset). I recently thought maybe I should be upping it. Like let’s say 5,000? Just looking to see what others do, to gage if I’m crazy or not. Thanks!",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1ymbji7/how_much_do_you_have_in_your_emergency_fund/",
-      "thumbnail": "",
-      "likes": 150,
-      "comments_count": 740,
-      "views": 0,
-      "debate_ratio": 493.3,
-      "roast_score": 82,
-      "reasons": [
-        "%493 Tartışma",
-        "740 Yorum",
-        "$K"
-      ],
-      "created_ts": 1797432945.0,
-      "age_label": "12sa",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı (75k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "instagram_SECSues37MCryptoSc_1",
-      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "platform": "instagram",
-      "source": "Finance Magnates",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 81,
-      "reasons": [
-        "Finance Magnates",
-        "Scam"
-      ],
-      "created_ts": 1795075200.0,
-      "age_label": "27g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "instagram_Manlost10kinfakeMa_2",
+      "id": "instagram_Manlost10kinfakeMa_1",
       "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EUUlpZEd4SGI2ME1zVEhob0FQaFhSR2NfeXZqZW1QT3ZaSzgyOUkyWGtxcGEwUWFBdHVRVE0xdDk1QlJLc2pUQ0pTUUNsemJnXzFVRVVFYzBSeVU?oc=5",
       "platform": "instagram",
       "source": "BBC",
@@ -260,13 +27,13 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 81,
+      "roast_score": 83,
       "reasons": [
         "BBC",
         "Scam"
       ],
       "created_ts": 1795680000.0,
-      "age_label": "20g",
+      "age_label": "21g",
       "top_comments": [],
       "directions": [
         {
@@ -287,80 +54,6 @@
       ]
     },
     {
-      "id": "reddit_1ymoj29",
-      "raw_id": "1ymoj29",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "27 YO and $15,000 in credit card debt - Advice?",
-      "snippet": "Hello all, 27 YO male looking for finance advice. Over the years I've found myself in some credit card debt, totaling close to $15,000 across 2 cards ($13,000 on one, close to $2,000 on the other.) I realize this is not ideal, and I would like to get out of this hole so I can lo…",
-      "full_text": "Hello all, 27 YO male looking for finance advice. Over the years I've found myself in some credit card debt, totaling close to $15,000 across 2 cards ($13,000 on one, close to $2,000 on the other.) I realize this is not ideal, and I would like to get out of this hole so I can look at a new truck. (EDIT: Used truck. Not new off the lot.) I've recently found myself in a new position at a new job, and it leaves me an extra $2,000 each month. I am going to start using this to pay down the debt owed, but not sure which path to choose. Here's what I'm thinking: 1. Pay $2,000 each month on the card(s) until they are paid off. $1,000 every two weeks. But this does leave the monthly interest, which on the higher limit card is $300/Month. 2. Get a 0% APR / 12Month loan, and use that to pay off the balances. Then pay off the loan within 1 year to save me from the APR penalties. If you can think of any other ideas, or ways to handle this, I'm more than open to ideas. Happy to provide any other information if needed. Thanks for your time!",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1ymoj29/27_yo_and_15000_in_credit_card_debt_advice/",
-      "thumbnail": "",
-      "likes": 11,
-      "comments_count": 58,
-      "views": 0,
-      "debate_ratio": 527.3,
-      "roast_score": 75,
-      "reasons": [
-        "%527 Tartışma",
-        "Credit Card",
-        "Taze"
-      ],
-      "created_ts": 1797465629.0,
-      "age_label": "3sa",
-      "top_comments": [
-        {
-          "author": "u/Comfortable-Salt6617",
-          "body": "looking to get out of cc debt to get a new truck...",
-          "likes": 48,
-          "is_top_level": true
-        },
-        {
-          "author": "u/PghSubie",
-          "body": "When you get paid, send the money. There's no sense in hanging on to it. Mage sure your monthly minimums arrive by the due date. The interest is calculated based on your daily balance. Pay off the lower balance first. When that's done, pay off the other one . Buckle down and be super frugal for 8 months",
-          "likes": 18,
-          "is_top_level": true
-        },
-        {
-          "author": "u/josh_josh_josh_",
-          "body": "The fact that you’re looking to get out of debt so you can get into another kind of debt (new truck) tells you everything you need to know.",
-          "likes": 11,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Psychological_Tap590",
-          "body": "So I can save for a used truck. Goal is less than $10K. Not a brand new off the lot. My current vehicle is 25 years old and does not have much life left. Thanks northern roads!",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/al_capone420",
-          "body": "If you don’t use a truck weekly to haul shit then you don’t need a truck",
-          "likes": 7,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($15,000 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "youtube_ygoWKbKbUmQ",
       "raw_id": "ygoWKbKbUmQ",
       "platform": "youtube",
@@ -374,14 +67,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327092,
+      "views": 327198,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "327.1K İzlenme",
+        "327.2K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797392358.0432572,
+      "created_ts": 1797422318.0137029,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -399,49 +92,6 @@
           "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
           "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
           "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1ylxdsv",
-      "raw_id": "1ylxdsv",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Found on Twitter",
-      "snippet": "Comments included",
-      "full_text": "Comments included",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ylxdsv/found_on_twitter/",
-      "thumbnail": "",
-      "likes": 840,
-      "comments_count": 570,
-      "views": 0,
-      "debate_ratio": 67.9,
-      "roast_score": 73,
-      "reasons": [
-        "%67 Tartışma",
-        "570 Yorum",
-        "Taze"
-      ],
-      "created_ts": 1797385284.0,
-      "age_label": "1g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -459,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1088734,
+      "views": 1089310,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797392358.043836,
+      "created_ts": 1797422318.0139987,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -488,6 +138,48 @@
       ]
     },
     {
+      "id": "instagram_SECSues37MCryptoSc_5",
+      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
+      "platform": "instagram",
+      "source": "Finance Magnates",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 73,
+      "reasons": [
+        "Finance Magnates",
+        "Scam"
+      ],
+      "created_ts": 1795075200.0,
+      "age_label": "28g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
       "id": "youtube_jafjJWxj0a8",
       "raw_id": "jafjJWxj0a8",
       "platform": "youtube",
@@ -501,14 +193,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 893155,
+      "views": 893263,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "893.2K İzlenme",
+        "893.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797392358.0430682,
+      "created_ts": 1797422318.0135467,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -593,7 +285,7 @@
         "Scam"
       ],
       "created_ts": 1796025600.0,
-      "age_label": "16g",
+      "age_label": "17g",
       "top_comments": [],
       "directions": [
         {
@@ -627,14 +319,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 371159,
+      "views": 371278,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "371.2K İzlenme",
+        "371.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797392358.0436628,
+      "created_ts": 1797422318.014154,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -669,14 +361,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 251003,
+      "views": 251051,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "251.0K İzlenme",
+        "251.1K İzlenme",
         "Scam"
       ],
-      "created_ts": 1797392358.75127,
+      "created_ts": 1797422318.6541436,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -711,7 +403,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242181,
+      "views": 242197,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -719,7 +411,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797392357.9222894,
+      "created_ts": 1797422317.983043,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -754,14 +446,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762673,
+      "views": 2762716,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797392357.9226646,
+      "created_ts": 1797422317.9831853,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -796,14 +488,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2752810,
+      "views": 2753020,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797392357.1803522,
+      "created_ts": 1797422317.2454417,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -867,6 +559,80 @@
       ]
     },
     {
+      "id": "reddit_1ylky27",
+      "raw_id": "1ylky27",
+      "platform": "reddit",
+      "source": "r/shrinkflation",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Is there a different term when the price increases AND the size decreases?",
+      "snippet": "Is it shrinkflinktion?",
+      "full_text": "Is it shrinkflinktion?",
+      "url": "https://www.reddit.com/r/shrinkflation/comments/1ylky27/is_there_a_different_term_when_the_price/",
+      "thumbnail": "https://i.redd.it/9hnvbff06r7i1.jpeg",
+      "likes": 282,
+      "comments_count": 141,
+      "views": 0,
+      "debate_ratio": 50.0,
+      "roast_score": 63,
+      "reasons": [
+        "%50 Tartışma",
+        "141 Yorum",
+        "Price"
+      ],
+      "created_ts": 1797353264.0,
+      "age_label": "1g",
+      "top_comments": [
+        {
+          "author": "u/aliceroyal",
+          "body": "It’s killing me because this is what both I and my husband use and it works so damn well. I broke up with ‘women’s deodorant’ ages ago.",
+          "likes": 21,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Warthog_Formal",
+          "body": "Nah I'm willing to steal before im one of \"those nerds\" at the con without deodorant.",
+          "likes": 14,
+          "is_top_level": false
+        },
+        {
+          "author": "u/danisnotstan",
+          "body": "Imagine being able to SAVE $40 or $50 buying deodorant elsewhere… what a time to be alive! lol",
+          "likes": 8,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Cold_Barber_4761",
+          "body": "Same here! I am a woman and learned about using this brand in the r/perimenopause subreddit and it's been a miracle for my funky hormonal sweating and body smell. But it's infuriating to see it increase in price while decreasing in size!",
+          "likes": 7,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Routine-Fee-79",
+          "body": "Yea, I refuse to pay those prices and buy the same 5 pack when it’s on sale at Costco. It’s truly worth it.",
+          "likes": 6,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
       "id": "youtube_AUOyDLfY6xY",
       "raw_id": "AUOyDLfY6xY",
       "platform": "youtube",
@@ -880,14 +646,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 928932,
+      "views": 928957,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
-        "928.9K İzlenme",
+        "929.0K İzlenme",
         "Glitch"
       ],
-      "created_ts": 1797392357.2468753,
+      "created_ts": 1797422317.3365204,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -930,7 +696,7 @@
         "Tip"
       ],
       "created_ts": 1794988800.0,
-      "age_label": "28g",
+      "age_label": "29g",
       "top_comments": [],
       "directions": [
         {
@@ -964,13 +730,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1718417,
+      "views": 1718676,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1797392357.2981973,
+      "created_ts": 1797422317.1862183,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -978,6 +744,290 @@
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
           "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yj88do",
+      "raw_id": "1yj88do",
+      "platform": "reddit",
+      "source": "r/shrinkflation",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Shrinkflation is real!!!",
+      "snippet": "Size difference is crazy given only one month of manufacturing date difference.",
+      "full_text": "Size difference is crazy given only one month of manufacturing date difference.",
+      "url": "https://www.reddit.com/r/shrinkflation/comments/1yj88do/shrinkflation_is_real/",
+      "thumbnail": "https://i.redd.it/ex1yx2rks57i1.jpeg",
+      "likes": 0,
+      "comments_count": 24,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 50,
+      "reasons": [
+        "Shrinkflation"
+      ],
+      "created_ts": 1797094493.0,
+      "age_label": "4g",
+      "top_comments": [
+        {
+          "author": "u/Ordinary-Finger-8595",
+          "body": "There are different sized cans. This alone is not proof of anything",
+          "likes": 16,
+          "is_top_level": true
+        },
+        {
+          "author": "u/HumansMung",
+          "body": "Show the volume printed on the can!",
+          "likes": 14,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Gingerbreadtenement",
+          "body": "You're arguing in such bad faith it's absurd. Shrinkflation is when the amount of product is smaller for the same price. If you can't clearly demonstrate that by showing the mass or volume *of actual product* decreasing between product iterations, **it is not evidence of shrinkflation**. Showing two differently sized cans is not evidence that the actual amo…",
+          "likes": 10,
+          "is_top_level": false
+        },
+        {
+          "author": "u/PuzzleheadedLab6019",
+          "body": "What volume of liquid does each can contain?",
+          "likes": 5,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Equivalent-Chance-39",
+          "body": "That’s not even the same soda 🙄",
+          "likes": 4,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Tüketici Öfkesi",
+          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
+          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yjp5l5",
+      "raw_id": "1yjp5l5",
+      "platform": "reddit",
+      "source": "r/shrinkflation",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Mistletoe Mix - Year over Year Shrinkage.",
+      "snippet": "I am once again tracking the Mistletoe Mix shenanigans at Aldi. This is trending towards 1oz single-serves by 2033. 📉 2023: 9oz | 2024: 8oz | 2026: 7oz.",
+      "full_text": "I am once again tracking the Mistletoe Mix shenanigans at Aldi. This is trending towards 1oz single-serves by 2033. 📉 2023: 9oz | 2024: 8oz | 2026: 7oz.",
+      "url": "https://www.reddit.com/r/shrinkflation/comments/1yjp5l5/mistletoe_mix_year_over_year_shrinkage/",
+      "thumbnail": "https://i.redd.it/nenoml9j3a7i1.jpeg",
+      "likes": 1692,
+      "comments_count": 30,
+      "views": 0,
+      "debate_ratio": 1.8,
+      "roast_score": 44,
+      "reasons": [],
+      "created_ts": 1797146604.0,
+      "age_label": "4g",
+      "top_comments": [
+        {
+          "author": "u/KaraAuden",
+          "body": "Eventually once it gets really small they'll offer \"party size\" which will just be the original size but it costs three times as much.",
+          "likes": 412,
+          "is_top_level": true
+        },
+        {
+          "author": "u/xlerate",
+          "body": "😂 This is 100% how it plays out.",
+          "likes": 112,
+          "is_top_level": false
+        },
+        {
+          "author": "u/jcoddinc",
+          "body": "Just like toilet paper companies shrinking the size of the roll after covid and now are having \"new larger sizes\"",
+          "likes": 59,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Raterus_",
+          "body": "Oh while we're talking Christmas food, those popcorn bins used to be the size of a 5 gallon bucket!",
+          "likes": 46,
+          "is_top_level": true
+        },
+        {
+          "author": "u/UniqueSaucer",
+          "body": "Chip companies too. Shrunk and shrunk until “oh look, family sharing size! It’s 30% more\\*” \\*of the shrunk version and we’re gonna charge 3x as much for it",
+          "likes": 32,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yjyvx0",
+      "raw_id": "1yjyvx0",
+      "platform": "reddit",
+      "source": "r/shrinkflation",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "What's 30 ft. amongst friends?",
+      "snippet": "",
+      "full_text": "",
+      "url": "https://www.reddit.com/r/shrinkflation/comments/1yjyvx0/whats_30_ft_amongst_friends/",
+      "thumbnail": "https://i.redd.it/1twgtvttsc7i1.jpeg",
+      "likes": 567,
+      "comments_count": 23,
+      "views": 0,
+      "debate_ratio": 4.1,
+      "roast_score": 40,
+      "reasons": [],
+      "created_ts": 1797179378.0,
+      "age_label": "3g",
+      "top_comments": [
+        {
+          "author": "u/canyonero__",
+          "body": "That’s like $40 worth of aluminum foil. Sort of kidding, but the price of foil has gotten ridiculous",
+          "likes": 96,
+          "is_top_level": true
+        },
+        {
+          "author": "u/jimbo2150",
+          "body": "It's actually 60 feet. 150 ft x 2 = 300 ft 120 ft x 2 = 240 ft 300 ft - 240 ft = 60 ft difference (30 ft less per roll)",
+          "likes": 80,
+          "is_top_level": true
+        },
+        {
+          "author": "u/YoghurtHistorical527",
+          "body": "This is 100% because of aluminum tariffs. Thank the orange clown.",
+          "likes": 60,
+          "is_top_level": false
+        },
+        {
+          "author": "u/CarboGeach",
+          "body": "Thanks for showing your work, I would never have understood what you were saying",
+          "likes": 30,
+          "is_top_level": false
+        },
+        {
+          "author": "u/krumpstead",
+          "body": "Same 2-pack I've been buying for years at Sam's. Sam's only sells one two pack of Extra Wide Heavy Duty.",
+          "likes": 24,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1ylhohb",
+      "raw_id": "1ylhohb",
+      "platform": "reddit",
+      "source": "r/shrinkflation",
+      "category": "traps",
+      "category_label": "Şirket Tuzakları",
+      "title": "Compliments/Sobeys brand peaches and cream oatmeal no longer has fruit pieces in it.",
+      "snippet": "",
+      "full_text": "",
+      "url": "https://www.reddit.com/r/shrinkflation/comments/1ylhohb/complimentssobeys_brand_peaches_and_cream_oatmeal/",
+      "thumbnail": "https://i.redd.it/9tov6p7ohq7i1.jpeg",
+      "likes": 155,
+      "comments_count": 15,
+      "views": 0,
+      "debate_ratio": 9.7,
+      "roast_score": 37,
+      "reasons": [
+        "Taze"
+      ],
+      "created_ts": 1797345128.0,
+      "age_label": "1g",
+      "top_comments": [
+        {
+          "author": "u/evange",
+          "body": "This product traditionally contains apple slices that are dyed and favoured like peaches. I'm not upset about there not being real peach, I'm upset that the fake peaches have been removed.",
+          "likes": 34,
+          "is_top_level": false
+        },
+        {
+          "author": "u/iAmSpAKkaHearMeROAR",
+          "body": "To be fair, they wrote “flavour” on the box so you’re not fully surprised when you don’t find any peach bits in there. You have to watch out for the relabeling on these products. Another favorite is “chocolatey flavour”.",
+          "likes": 29,
+          "is_top_level": true
+        },
+        {
+          "author": "u/evange",
+          "body": "I'll have to open another packet to investigate, but the ingredients list doesn't have the fruit pieces anymore, so I suspect that's just sugar or oat dust.",
+          "likes": 11,
+          "is_top_level": false
+        },
+        {
+          "author": "u/evange",
+          "body": "I like the flavor of the fake stuff, and cannot replicate it from scratch. Also these are convenient for work and travel, as you just need hot water.",
+          "likes": 9,
+          "is_top_level": false
+        },
+        {
+          "author": "u/iAmSpAKkaHearMeROAR",
+          "body": "That’s very interesting about the apple slices! TIL! Yes, I can agree that if you’re expecting flavored bits in your cereal, there had be some flavored bits in there. Especially if it’s on the label lol!!! Maybe you’ve got some flavored wannabe peach dust in between those flakes?",
+          "likes": 6,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
