@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T11:58:41.349236+00:00",
-  "updated_ts": 1797508721.3492553,
+  "updated_at": "2026-12-17T17:36:39.509577+00:00",
+  "updated_ts": 1797528999.5096014,
   "days": 7,
-  "scan_seconds": 5.0,
+  "scan_seconds": 5.3,
   "counts": {
     "total": 21,
     "reddit": 5,
@@ -54,6 +54,48 @@
       ]
     },
     {
+      "id": "instagram_SECSues37MCryptoSc_3",
+      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
+      "platform": "instagram",
+      "source": "Finance Magnates",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 77,
+      "reasons": [
+        "Finance Magnates",
+        "Scam"
+      ],
+      "created_ts": 1795075200.0,
+      "age_label": "28g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
       "id": "youtube_ygoWKbKbUmQ",
       "raw_id": "ygoWKbKbUmQ",
       "platform": "youtube",
@@ -67,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327198,
+      "views": 327260,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "327.2K İzlenme",
+        "327.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797422318.0137029,
+      "created_ts": 1797442596.0427783,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -109,14 +151,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1089310,
+      "views": 1089637,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797422318.0139987,
+      "created_ts": 1797442596.0420718,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -138,48 +180,6 @@
       ]
     },
     {
-      "id": "instagram_SECSues37MCryptoSc_5",
-      "raw_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "platform": "instagram",
-      "source": "Finance Magnates",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "SEC Sues $37M Crypto Scam That Used Real SEC Filings and Fake Certificates to Lure Victims",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Finance Magnates).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdVRThVbmR1M19zTUd1ZHhpd1NPYTRSZWJpZjFKUnJnRnlrVWpwWXcwWnhpZG9ITVktYndhOXAtbjRrbFpqYzdIWDZ6eVRZTEhoekxUelpySE9kelRqVWdkQlE1QVNUOXNHVXVDdU5Fc2VDZjk4dWRZUGMya2tMSHA0MUVPZHQxVHNnM1pRYmZESmcxSmk3dlZCbnl5aVprc0tzaWRCR2pBcXctV2lrQ2NiTUpCbGdNajZBZ1VneTN5ckNwel9J?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 73,
-      "reasons": [
-        "Finance Magnates",
-        "Scam"
-      ],
-      "created_ts": 1795075200.0,
-      "age_label": "28g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($37M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_jafjJWxj0a8",
       "raw_id": "jafjJWxj0a8",
       "platform": "youtube",
@@ -193,14 +193,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 893263,
+      "views": 893332,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
         "893.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797422318.0135467,
+      "created_ts": 1797442596.04184,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -264,48 +264,6 @@
       ]
     },
     {
-      "id": "instagram_InsidetheGrowingSt_3",
-      "raw_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
-      "platform": "instagram",
-      "source": "Newsweek",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Inside the Growing Student Loan Fraud Scam and What’s Being Done to Stop It",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Newsweek).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 70,
-      "reasons": [
-        "Newsweek",
-        "Scam"
-      ],
-      "created_ts": 1796025600.0,
-      "age_label": "17g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_U8jVacQS9DI",
       "raw_id": "U8jVacQS9DI",
       "platform": "youtube",
@@ -319,56 +277,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 371278,
+      "views": 371342,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
         "371.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797422318.014154,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_uuUt9rVUzFQ",
-      "raw_id": "uuUt9rVUzFQ",
-      "platform": "youtube",
-      "source": "Zac V2",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Why The Online Guru Scam is Worse Than You Thought",
-      "snippet": "Zac V2 · 1038sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=uuUt9rVUzFQ",
-      "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 251051,
-      "debate_ratio": 0.0,
-      "roast_score": 68,
-      "reasons": [
-        "251.1K İzlenme",
-        "Scam"
-      ],
-      "created_ts": 1797422318.6541436,
+      "created_ts": 1797442596.042326,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -403,7 +319,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242197,
+      "views": 242211,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -411,7 +327,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797422317.983043,
+      "created_ts": 1797442596.2158449,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -446,14 +362,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762716,
+      "views": 2762728,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797422317.9831853,
+      "created_ts": 1797442596.2155116,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -488,14 +404,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2753020,
+      "views": 2753247,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797422317.2454417,
+      "created_ts": 1797442595.288324,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -559,71 +475,81 @@
       ]
     },
     {
-      "id": "reddit_1ylky27",
-      "raw_id": "1ylky27",
-      "platform": "reddit",
-      "source": "r/shrinkflation",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Is there a different term when the price increases AND the size decreases?",
-      "snippet": "Is it shrinkflinktion?",
-      "full_text": "Is it shrinkflinktion?",
-      "url": "https://www.reddit.com/r/shrinkflation/comments/1ylky27/is_there_a_different_term_when_the_price/",
-      "thumbnail": "https://i.redd.it/9hnvbff06r7i1.jpeg",
-      "likes": 282,
-      "comments_count": 141,
-      "views": 0,
-      "debate_ratio": 50.0,
-      "roast_score": 63,
+      "id": "youtube_wyd8xTFlsT8",
+      "raw_id": "wyd8xTFlsT8",
+      "platform": "youtube",
+      "source": "Zac V2",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Fake Guru Epidemic is Getting Worse in 2026",
+      "snippet": "Zac V2 · 928sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=wyd8xTFlsT8",
+      "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 390722,
+      "debate_ratio": 0.0,
+      "roast_score": 65,
       "reasons": [
-        "%50 Tartışma",
-        "141 Yorum",
-        "Price"
+        "390.7K İzlenme",
+        "Guru"
       ],
-      "created_ts": 1797353264.0,
-      "age_label": "1g",
-      "top_comments": [
-        {
-          "author": "u/aliceroyal",
-          "body": "It’s killing me because this is what both I and my husband use and it works so damn well. I broke up with ‘women’s deodorant’ ages ago.",
-          "likes": 21,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Warthog_Formal",
-          "body": "Nah I'm willing to steal before im one of \"those nerds\" at the con without deodorant.",
-          "likes": 14,
-          "is_top_level": false
-        },
-        {
-          "author": "u/danisnotstan",
-          "body": "Imagine being able to SAVE $40 or $50 buying deodorant elsewhere… what a time to be alive! lol",
-          "likes": 8,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Cold_Barber_4761",
-          "body": "Same here! I am a woman and learned about using this brand in the r/perimenopause subreddit and it's been a miracle for my funky hormonal sweating and body smell. But it's infuriating to see it increase in price while decreasing in size!",
-          "likes": 7,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Routine-Fee-79",
-          "body": "Yea, I refuse to pay those prices and buy the same 5 pack when it’s on sale at Costco. It’s truly worth it.",
-          "likes": 6,
-          "is_top_level": false
-        }
-      ],
+      "created_ts": 1797442596.6189303,
+      "age_label": "Trend",
+      "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
         },
         {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "instagram_InsidetheGrowingSt_6",
+      "raw_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
+      "platform": "instagram",
+      "source": "Newsweek",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Inside the Growing Student Loan Fraud Scam and What’s Being Done to Stop It",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Newsweek).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 64,
+      "reasons": [
+        "Newsweek",
+        "Scam"
+      ],
+      "created_ts": 1796025600.0,
+      "age_label": "17g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
@@ -646,14 +572,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 928957,
+      "views": 928972,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
         "929.0K İzlenme",
         "Glitch"
       ],
-      "created_ts": 1797422317.3365204,
+      "created_ts": 1797442595.2100027,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -730,13 +656,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1718676,
+      "views": 1718899,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1797422317.1862183,
+      "created_ts": 1797442595.1262035,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -758,64 +684,35 @@
       ]
     },
     {
-      "id": "reddit_1yj88do",
-      "raw_id": "1yj88do",
+      "id": "reddit_1ylky27",
+      "raw_id": "1ylky27",
       "platform": "reddit",
       "source": "r/shrinkflation",
       "category": "traps",
       "category_label": "Şirket Tuzakları",
-      "title": "Shrinkflation is real!!!",
-      "snippet": "Size difference is crazy given only one month of manufacturing date difference.",
-      "full_text": "Size difference is crazy given only one month of manufacturing date difference.",
-      "url": "https://www.reddit.com/r/shrinkflation/comments/1yj88do/shrinkflation_is_real/",
-      "thumbnail": "https://i.redd.it/ex1yx2rks57i1.jpeg",
-      "likes": 0,
-      "comments_count": 24,
+      "title": "Is there a different term when the price increases AND the size decreases?",
+      "snippet": "Is it shrinkflinktion?",
+      "full_text": "Is it shrinkflinktion?",
+      "url": "https://www.reddit.com/r/shrinkflation/comments/1ylky27/is_there_a_different_term_when_the_price/",
+      "thumbnail": "https://i.redd.it/9hnvbff06r7i1.jpeg",
+      "likes": 282,
+      "comments_count": 141,
       "views": 0,
-      "debate_ratio": 999.0,
-      "roast_score": 50,
+      "debate_ratio": 50.0,
+      "roast_score": 60,
       "reasons": [
-        "Shrinkflation"
+        "%50 Tartışma",
+        "141 Yorum",
+        "Price"
       ],
-      "created_ts": 1797094493.0,
-      "age_label": "4g",
-      "top_comments": [
-        {
-          "author": "u/Ordinary-Finger-8595",
-          "body": "There are different sized cans. This alone is not proof of anything",
-          "likes": 16,
-          "is_top_level": true
-        },
-        {
-          "author": "u/HumansMung",
-          "body": "Show the volume printed on the can!",
-          "likes": 14,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Gingerbreadtenement",
-          "body": "You're arguing in such bad faith it's absurd. Shrinkflation is when the amount of product is smaller for the same price. If you can't clearly demonstrate that by showing the mass or volume *of actual product* decreasing between product iterations, **it is not evidence of shrinkflation**. Showing two differently sized cans is not evidence that the actual amo…",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/PuzzleheadedLab6019",
-          "body": "What volume of liquid does each can contain?",
-          "likes": 5,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Equivalent-Chance-39",
-          "body": "That’s not even the same soda 🙄",
-          "likes": 4,
-          "is_top_level": false
-        }
-      ],
+      "created_ts": 1797353264.0,
+      "age_label": "2g",
+      "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
         },
         {
           "badge": "Yön 2 · Yorum Kavgası",
@@ -830,196 +727,170 @@
       ]
     },
     {
-      "id": "reddit_1yjp5l5",
-      "raw_id": "1yjp5l5",
+      "id": "reddit_1ymehps",
+      "raw_id": "1ymehps",
       "platform": "reddit",
-      "source": "r/shrinkflation",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Mistletoe Mix - Year over Year Shrinkage.",
-      "snippet": "I am once again tracking the Mistletoe Mix shenanigans at Aldi. This is trending towards 1oz single-serves by 2033. 📉 2023: 9oz | 2024: 8oz | 2026: 7oz.",
-      "full_text": "I am once again tracking the Mistletoe Mix shenanigans at Aldi. This is trending towards 1oz single-serves by 2033. 📉 2023: 9oz | 2024: 8oz | 2026: 7oz.",
-      "url": "https://www.reddit.com/r/shrinkflation/comments/1yjp5l5/mistletoe_mix_year_over_year_shrinkage/",
-      "thumbnail": "https://i.redd.it/nenoml9j3a7i1.jpeg",
-      "likes": 1692,
-      "comments_count": 30,
-      "views": 0,
-      "debate_ratio": 1.8,
-      "roast_score": 44,
-      "reasons": [],
-      "created_ts": 1797146604.0,
-      "age_label": "4g",
-      "top_comments": [
-        {
-          "author": "u/KaraAuden",
-          "body": "Eventually once it gets really small they'll offer \"party size\" which will just be the original size but it costs three times as much.",
-          "likes": 412,
-          "is_top_level": true
-        },
-        {
-          "author": "u/xlerate",
-          "body": "😂 This is 100% how it plays out.",
-          "likes": 112,
-          "is_top_level": false
-        },
-        {
-          "author": "u/jcoddinc",
-          "body": "Just like toilet paper companies shrinking the size of the roll after covid and now are having \"new larger sizes\"",
-          "likes": 59,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Raterus_",
-          "body": "Oh while we're talking Christmas food, those popcorn bins used to be the size of a 5 gallon bucket!",
-          "likes": 46,
-          "is_top_level": true
-        },
-        {
-          "author": "u/UniqueSaucer",
-          "body": "Chip companies too. Shrunk and shrunk until “oh look, family sharing size! It’s 30% more\\*” \\*of the shrunk version and we’re gonna charge 3x as much for it",
-          "likes": 32,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1yjyvx0",
-      "raw_id": "1yjyvx0",
-      "platform": "reddit",
-      "source": "r/shrinkflation",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "What's 30 ft. amongst friends?",
+      "source": "r/antiMLM",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Bravenly Global, making random noise look like a meaningful result.",
       "snippet": "",
       "full_text": "",
-      "url": "https://www.reddit.com/r/shrinkflation/comments/1yjyvx0/whats_30_ft_amongst_friends/",
-      "thumbnail": "https://i.redd.it/1twgtvttsc7i1.jpeg",
-      "likes": 567,
-      "comments_count": 23,
+      "url": "https://www.reddit.com/r/antiMLM/comments/1ymehps/bravenly_global_making_random_noise_look_like_a/",
+      "thumbnail": "",
+      "likes": 116,
+      "comments_count": 83,
       "views": 0,
-      "debate_ratio": 4.1,
-      "roast_score": 40,
-      "reasons": [],
-      "created_ts": 1797179378.0,
-      "age_label": "3g",
-      "top_comments": [
-        {
-          "author": "u/canyonero__",
-          "body": "That’s like $40 worth of aluminum foil. Sort of kidding, but the price of foil has gotten ridiculous",
-          "likes": 96,
-          "is_top_level": true
-        },
-        {
-          "author": "u/jimbo2150",
-          "body": "It's actually 60 feet. 150 ft x 2 = 300 ft 120 ft x 2 = 240 ft 300 ft - 240 ft = 60 ft difference (30 ft less per roll)",
-          "likes": 80,
-          "is_top_level": true
-        },
-        {
-          "author": "u/YoghurtHistorical527",
-          "body": "This is 100% because of aluminum tariffs. Thank the orange clown.",
-          "likes": 60,
-          "is_top_level": false
-        },
-        {
-          "author": "u/CarboGeach",
-          "body": "Thanks for showing your work, I would never have understood what you were saying",
-          "likes": 30,
-          "is_top_level": false
-        },
-        {
-          "author": "u/krumpstead",
-          "body": "Same 2-pack I've been buying for years at Sam's. Sam's only sells one two pack of Extra Wide Heavy Duty.",
-          "likes": 24,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1ylhohb",
-      "raw_id": "1ylhohb",
-      "platform": "reddit",
-      "source": "r/shrinkflation",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Compliments/Sobeys brand peaches and cream oatmeal no longer has fruit pieces in it.",
-      "snippet": "",
-      "full_text": "",
-      "url": "https://www.reddit.com/r/shrinkflation/comments/1ylhohb/complimentssobeys_brand_peaches_and_cream_oatmeal/",
-      "thumbnail": "https://i.redd.it/9tov6p7ohq7i1.jpeg",
-      "likes": 155,
-      "comments_count": 15,
-      "views": 0,
-      "debate_ratio": 9.7,
-      "roast_score": 37,
+      "debate_ratio": 71.6,
+      "roast_score": 60,
       "reasons": [
+        "%71 Tartışma",
+        "83 Yorum",
         "Taze"
       ],
-      "created_ts": 1797345128.0,
+      "created_ts": 1797440221.0,
       "age_label": "1g",
-      "top_comments": [
+      "top_comments": [],
+      "directions": [
         {
-          "author": "u/evange",
-          "body": "This product traditionally contains apple slices that are dyed and favoured like peaches. I'm not upset about there not being real peach, I'm upset that the fake peaches have been removed.",
-          "likes": 34,
-          "is_top_level": false
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
-          "author": "u/iAmSpAKkaHearMeROAR",
-          "body": "To be fair, they wrote “flavour” on the box so you’re not fully surprised when you don’t find any peach bits in there. You have to watch out for the relabeling on these products. Another favorite is “chocolatey flavour”.",
-          "likes": 29,
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yj1a1p",
+      "raw_id": "1yj1a1p",
+      "platform": "reddit",
+      "source": "r/antiMLM",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Is there any MLM that actually works? Looking for honest opinions from people with experience",
+      "snippet": "I'm registered with an MLM company, and lately I've had a lot of questions about it. I understand it's MLM, but in my view it isn't a scam like so many others, and there seems to be real potential. I'd like to hear from people who've worked with other MLMs to find out whether I'…",
+      "full_text": "I'm registered with an MLM company, and lately I've had a lot of questions about it. I understand it's MLM, but in my view it isn't a scam like so many others, and there seems to be real potential. I'd like to hear from people who've worked with other MLMs to find out whether I'm seeing this right or fooling myself. **What makes me think this one is different:** 1. **Costs:** there's only one payment, at registration, and it's low (about 1/3 of the monthly minimum wage in my country). There are no monthly fees or other mandatory costs. There are paid trainings and in-person conventions, but only if you choose to go. 2. **Real product:** the company is in the travel industry and offers free training on the field. The sale is always made by the company itself, invoiced directly to the client, all legal. 3. **Direct sales work:** some people make a living from selling trips alone. Commissions are low (30% to 50% of the company's margin, which averages around 13%), but some trips cost €10-20k, and with clients in that niche the sales volume adds up quickly. 4. **The catch is recruiting:** to make real money, most people have to recruit. I built a calculator covering all possible earnings, taxes on commissions, paid advertising costs to attract new people, and so on. On paper the potential is huge. But it means recruiting several people every year, and the people below me have to d…",
+      "url": "https://www.reddit.com/r/antiMLM/comments/1yj1a1p/is_there_any_mlm_that_actually_works_looking_for/",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 53,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 58,
+      "reasons": [
+        "%999 Tartışma",
+        "Scam"
+      ],
+      "created_ts": 1797072824.0,
+      "age_label": "5g",
+      "top_comments": [
+        {
+          "author": "u/Planet_Ziltoidia",
+          "body": "There's no such thing as a healthy MLM. They're all traps",
+          "likes": 39,
           "is_top_level": true
         },
         {
-          "author": "u/evange",
-          "body": "I'll have to open another packet to investigate, but the ingredients list doesn't have the fruit pieces anymore, so I suspect that's just sugar or oat dust.",
-          "likes": 11,
-          "is_top_level": false
+          "author": "u/doomlite",
+          "body": "You’re not going to get help on if you should join this mlm. The answer is no don’t join it. It’s a scam designed to separate you from your money.",
+          "likes": 21,
+          "is_top_level": true
         },
         {
-          "author": "u/evange",
-          "body": "I like the flavor of the fake stuff, and cannot replicate it from scratch. Also these are convenient for work and travel, as you just need hot water.",
-          "likes": 9,
-          "is_top_level": false
+          "author": "u/JessBeauty14",
+          "body": "You sound like you’re trying to convince us, not the other way around. The answer is no. Stop arguing with everyone who replies.",
+          "likes": 18,
+          "is_top_level": true
         },
         {
-          "author": "u/iAmSpAKkaHearMeROAR",
-          "body": "That’s very interesting about the apple slices! TIL! Yes, I can agree that if you’re expecting flavored bits in your cereal, there had be some flavored bits in there. Especially if it’s on the label lol!!! Maybe you’ve got some flavored wannabe peach dust in between those flakes?",
-          "likes": 6,
+          "author": "u/dsarma",
+          "body": "You’ve listed literally every MLM. The only way to make serious money is through recruiting. The product is overpriced to pad out the upline payments. You’ll be selling over inflated stuff to unwitting folks who genuinely don’t want what you sell. If it’s travel, do you genuinely think that you’re gonna offer something that a real travel agent can’t? Also,…",
+          "likes": 16,
+          "is_top_level": true
+        },
+        {
+          "author": "u/daughtcahm",
+          "body": ">I'm not comfortable pitching the business to my friends, because I know how little they'd make selling. ...but you're ok with this for yourself? Do a simple Google search for the name of your MLM and \"income disclosure\". They're required to provide an annual statement about how much their contractors make. For example, let's take a look at Amway https://ww…",
+          "likes": 14,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yhxudp",
+      "raw_id": "1yhxudp",
+      "platform": "reddit",
+      "source": "r/antiMLM",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "Is this Unethical?",
+      "snippet": "I have a family member on the corporate side of MK asking if I wanted any products for Christmas. I have never tried a single product of theirs so I cannot speak to the actual quality and highly detest the predatory model of any and all MLMs to where I would never. But this pose…",
+      "full_text": "I have a family member on the corporate side of MK asking if I wanted any products for Christmas. I have never tried a single product of theirs so I cannot speak to the actual quality and highly detest the predatory model of any and all MLMs to where I would never. But this poses an interesting scenario for me. Would you say yes to receiving free products? Or is this a massive hell no, no matter the company or products?",
+      "url": "https://www.reddit.com/r/antiMLM/comments/1yhxudp/is_this_unethical/",
+      "thumbnail": "",
+      "likes": 11,
+      "comments_count": 20,
+      "views": 0,
+      "debate_ratio": 181.8,
+      "roast_score": 52,
+      "reasons": [],
+      "created_ts": 1796948404.0,
+      "age_label": "6g",
+      "top_comments": [
+        {
+          "author": "u/crochetology",
+          "body": "\"It was very thoughtful of you to think of me. Unfortunately, I can't accept this due to a personal commitment I'm sticking to. Please don't let it go to waste on my account. Thank you again for being so thoughtful.\"",
+          "likes": 19,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Crazyspitz",
+          "body": "Absolutely not. I wouldn't accept anything, even free, because I don't want them to think I am OK with a single thing about it. Screw the companies and their products equally.",
+          "likes": 16,
+          "is_top_level": true
+        },
+        {
+          "author": "u/FawnLeib0witz",
+          "body": "Someone gave me a MK hand cream that i actually liked. I would never buy the products myself, but I would accept freebies to try.",
+          "likes": 16,
+          "is_top_level": true
+        },
+        {
+          "author": "u/N3rdyMama",
+          "body": "So, there’s some nuance to your question. Is a single Christmas gift going to move the needle of Mary Kay, a company that’s unfortunately been around for over 50 years? No. On the other hand, I would rather not interact with Mary Kay products on any level. MK doesn’t have any products that are actively harming people on a widespread level (like Monat destro…",
+          "likes": 10,
+          "is_top_level": true
+        },
+        {
+          "author": "u/thesongsinmyhead",
+          "body": "Yeah I randomly got a Rodan + Fields sample of sunscreen that I really liked and was super bummed when I found out it was an MLM",
+          "likes": 5,
           "is_top_level": false
         }
       ],
@@ -1030,9 +901,50 @@
           "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "reddit_1yhujy5",
+      "raw_id": "1yhujy5",
+      "platform": "reddit",
+      "source": "r/antiMLM",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "“Appointed and anointed by god.”",
+      "snippet": "The slides 3 to 5 are from the first hun in the comments in slide 2. I had to add the last one because it gave me such a laugh. These huns are not well.",
+      "full_text": "The slides 3 to 5 are from the first hun in the comments in slide 2. I had to add the last one because it gave me such a laugh. These huns are not well.",
+      "url": "https://www.reddit.com/r/antiMLM/comments/1yhujy5/appointed_and_anointed_by_god/",
+      "thumbnail": "",
+      "likes": 90,
+      "comments_count": 53,
+      "views": 0,
+      "debate_ratio": 58.9,
+      "roast_score": 51,
+      "reasons": [
+        "%58 Tartışma"
+      ],
+      "created_ts": 1796939306.0,
+      "age_label": "6g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
         },
         {
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
