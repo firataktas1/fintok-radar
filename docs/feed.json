@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T02:53:22.019444+00:00",
-  "updated_ts": 1797562402.019474,
+  "updated_at": "2026-12-18T11:40:59.404997+00:00",
+  "updated_ts": 1797594059.4050179,
   "days": 7,
-  "scan_seconds": 5.2,
+  "scan_seconds": 5.5,
   "counts": {
-    "total": 21,
+    "total": 20,
     "reddit": 5,
     "youtube": 10,
-    "tiktok": 1,
+    "tiktok": 0,
     "instagram": 5
   },
   "items": [
@@ -181,7 +181,7 @@
         "Scam"
       ],
       "created_ts": 1795680000.0,
-      "age_label": "21g",
+      "age_label": "22g",
       "top_comments": [],
       "directions": [
         {
@@ -224,7 +224,7 @@
         "Invest"
       ],
       "created_ts": 1797520072.0,
-      "age_label": "11sa",
+      "age_label": "20sa",
       "top_comments": [
         {
           "author": "u/TeamKitsune",
@@ -298,38 +298,7 @@
       ],
       "created_ts": 1797385284.0,
       "age_label": "2g",
-      "top_comments": [
-        {
-          "author": "u/Fresh_Star_6458",
-          "body": "Exactly sometimes I felt so bad as a server that no tips went to the line cooks or dishwashers bc they’re job is way longer and harder and grosser lol than servers even the bussers/food runners get way less and realistically they’re doing more most of the time",
-          "likes": 3,
-          "is_top_level": false
-        },
-        {
-          "author": "u/JaymanCT",
-          "body": "Also, recurring bad tips could also be a sign that she is actually not that good at her job or not giving a reason to her customers to tip higher.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/FloatingOnTitties",
-          "body": "I’ve been to plenty of other countries where there’s no expectation of gratuity and service was great!",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/mr_dumpsterfire",
-          "body": "Depends on the state. Some states you make minimum wage (or whatever your hourly rate is which is often more than minimum wage) and you get tips on top of that.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/EqualSituation5425",
-          "body": "When I was younger 10% was standard. Then it went to 15%, then 18%. Now it's 20 plus. It's getting ridiculous. Also it's based on service quality. I don't think it should just be expected.",
-          "likes": 2,
-          "is_top_level": false
-        }
-      ],
+      "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
@@ -362,14 +331,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327368,
+      "views": 327463,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "327.4K İzlenme",
+        "327.5K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797475998.699188,
+      "created_ts": 1797507655.6901233,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -391,49 +360,6 @@
       ]
     },
     {
-      "id": "reddit_1ym6jkr",
-      "raw_id": "1ym6jkr",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Australia is the holy grail",
-      "snippet": "Just visited Australia and they have figured this all out. And the restaurants are crowded and busy. Minimum wage is $25/hr with benefits or $33 for seasonal workers. Normal employment requires 3 weeks vacation and sick time This results in people seeming fairly happy to be at w…",
-      "full_text": "Just visited Australia and they have figured this all out. And the restaurants are crowded and busy. Minimum wage is $25/hr with benefits or $33 for seasonal workers. Normal employment requires 3 weeks vacation and sick time This results in people seeming fairly happy to be at work, versus the resentful dread you get from US waitstaff Most restaurants you sit down, scan a QR, pay with Apple Pay, and someone brings your food and cleans the table at the end. No ass kissing, but the service is happy and friendly If you need something just wave someone down. It isn’t complicated",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ym6jkr/australia_is_the_holy_grail/",
-      "thumbnail": "",
-      "likes": 1594,
-      "comments_count": 687,
-      "views": 0,
-      "debate_ratio": 43.1,
-      "roast_score": 73,
-      "reasons": [
-        "687 Yorum",
-        "$Amount",
-        "Taze"
-      ],
-      "created_ts": 1797417252.0,
-      "age_label": "1g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($25 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_tIToA7BH1xo",
       "raw_id": "tIToA7BH1xo",
       "platform": "youtube",
@@ -447,14 +373,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1090107,
+      "views": 1090653,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797475998.6996763,
+      "created_ts": 1797507655.6908178,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -497,7 +423,7 @@
         "Scam"
       ],
       "created_ts": 1795075200.0,
-      "age_label": "28g",
+      "age_label": "29g",
       "top_comments": [],
       "directions": [
         {
@@ -518,6 +444,49 @@
       ]
     },
     {
+      "id": "reddit_1ymj7kv",
+      "raw_id": "1ymj7kv",
+      "platform": "reddit",
+      "source": "r/MiddleClassFinance",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Maintaining your lifestyle with inflation.",
+      "snippet": "What are some ways that you maintained a decent lifestyle with inflation on the rise? 7 or so years ago I would say my income allowed me to live a comfortable lifestyle without much thought on pricing. I would shop around but if I saw something I liked or wanted to go out to eat…",
+      "full_text": "What are some ways that you maintained a decent lifestyle with inflation on the rise? 7 or so years ago I would say my income allowed me to live a comfortable lifestyle without much thought on pricing. I would shop around but if I saw something I liked or wanted to go out to eat somewhere I just did so without worrying about the cost. Now my electricity, property taxes, home heating oil, internet and groceries have all gone up much steeper than my pay has. A few things we are doing to save money and still live comfortably: * Buying most of our groceries at Costco and Aldi, we get 2% back with the executive membership at Costco and 2% back on our credit card. * We use the too good to go app for some local fresh baked goods and produce deals. * We usually cook at home but when we dont feel like cooking we: * We buy gift cards at Costco for $80 that are worth $100 to local restaurants * We try to go out on happy hour specials when possible. * Instead of dining at a restaurant we will get takeout, this saves on tipping and cocktails which we can make at home. * Shop around for internet, cell phones and insurance at least once a year. * For vacations we extensively check online but have found booking through AAA or Costco has typically been best value. * DIY most automotive and home repairs, this is something I am naturally good at but most people can learn with YouTube and it has…",
+      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1ymj7kv/maintaining_your_lifestyle_with_inflation/",
+      "thumbnail": "",
+      "likes": 6,
+      "comments_count": 75,
+      "views": 0,
+      "debate_ratio": 999.0,
+      "roast_score": 72,
+      "reasons": [
+        "%999 Tartışma",
+        "Inflation",
+        "Taze"
+      ],
+      "created_ts": 1797451517.0,
+      "age_label": "1g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
       "id": "youtube_jafjJWxj0a8",
       "raw_id": "jafjJWxj0a8",
       "platform": "youtube",
@@ -531,14 +500,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 893442,
+      "views": 893582,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "893.4K İzlenme",
+        "893.6K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797475998.6990135,
+      "created_ts": 1797507655.6898422,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -623,7 +592,7 @@
         "Scam"
       ],
       "created_ts": 1796025600.0,
-      "age_label": "17g",
+      "age_label": "18g",
       "top_comments": [],
       "directions": [
         {
@@ -657,56 +626,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 371453,
+      "views": 371607,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "371.5K İzlenme",
+        "371.6K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797475998.699509,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_uuUt9rVUzFQ",
-      "raw_id": "uuUt9rVUzFQ",
-      "platform": "youtube",
-      "source": "Zac V2",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Why The Online Guru Scam is Worse Than You Thought",
-      "snippet": "Zac V2 · 1038sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=uuUt9rVUzFQ",
-      "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 251157,
-      "debate_ratio": 0.0,
-      "roast_score": 68,
-      "reasons": [
-        "251.2K İzlenme",
-        "Scam"
-      ],
-      "created_ts": 1797475999.6992662,
+      "created_ts": 1797507655.6906037,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -741,7 +668,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242309,
+      "views": 242320,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -749,49 +676,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797475998.6431339,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "youtube_g6zUpIe-d8U",
-      "raw_id": "g6zUpIe-d8U",
-      "platform": "youtube",
-      "source": "Jake Ferrin",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Paycheck to Paycheck on a Six Figure Salary",
-      "snippet": "Jake Ferrin · 471sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=g6zUpIe-d8U",
-      "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 2762750,
-      "debate_ratio": 0.0,
-      "roast_score": 67,
-      "reasons": [
-        "2.8M İzlenme",
-        "Paycheck To Paycheck"
-      ],
-      "created_ts": 1797475998.643279,
+      "created_ts": 1797507655.7598248,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -826,14 +711,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2753539,
+      "views": 2753782,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797475997.9184585,
+      "created_ts": 1797507654.984205,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -841,48 +726,6 @@
           "badge": "Yön 1 · İfşa & Alay",
           "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
           "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_Motheroutragedafte_0",
-      "raw_id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTVBU29XcjN5ekp3RDRMOS1feFRpVlByN0lSQlAxVk40Q09yVHlEZmVEN2dfaUhUT3ZUUzNPa3c4VWtjNlI3VThYU2JrR1dzdEQ0bHd6ODVpNWk1empFbkJ3QkdhX2ppTGpvcmh2LWtRWXZEaE9vMENINS1tN2VQdGZ2NkNaZ2xqakFLTTRCa2JUbEZvUFMtMGdQRWtJWTg?oc=5",
-      "platform": "tiktok",
-      "source": "Daily Mail",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Mother outraged after restaurant added automatic tip to her party of 5",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (Daily Mail).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTVBU29XcjN5ekp3RDRMOS1feFRpVlByN0lSQlAxVk40Q09yVHlEZmVEN2dfaUhUT3ZUUzNPa3c4VWtjNlI3VThYU2JrR1dzdEQ0bHd6ODVpNWk1empFbkJ3QkdhX2ppTGpvcmh2LWtRWXZEaE9vMENINS1tN2VQdGZ2NkNaZ2xqakFLTTRCa2JUbEZvUFMtMGdQRWtJWTg?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 66,
-      "reasons": [
-        "Daily Mail",
-        "Tip"
-      ],
-      "created_ts": 1794988800.0,
-      "age_label": "29g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Tüketici Öfkesi",
-          "title": "Şirketin Yüzsüzlüğünü Ekranda İşaretle",
-          "desc": "Görseli/fiyat hilesini yakınlaştırarak 'bizi aptal yerine koyuyorlar' tonuyla kısa ve öfkeli bir tüketici savunması yap."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -939,6 +782,48 @@
       ]
     },
     {
+      "id": "youtube_wyd8xTFlsT8",
+      "raw_id": "wyd8xTFlsT8",
+      "platform": "youtube",
+      "source": "Zac V2",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Fake Guru Epidemic is Getting Worse in 2026",
+      "snippet": "Zac V2 · 928sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=wyd8xTFlsT8",
+      "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 391122,
+      "debate_ratio": 0.0,
+      "roast_score": 65,
+      "reasons": [
+        "391.1K İzlenme",
+        "Guru"
+      ],
+      "created_ts": 1797507655.9926374,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
       "id": "youtube_AUOyDLfY6xY",
       "raw_id": "AUOyDLfY6xY",
       "platform": "youtube",
@@ -952,14 +837,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 928999,
+      "views": 929035,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
         "929.0K İzlenme",
         "Glitch"
       ],
-      "created_ts": 1797475997.776382,
+      "created_ts": 1797507654.9139383,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -981,6 +866,47 @@
       ]
     },
     {
+      "id": "youtube_UAvKAErko48",
+      "raw_id": "UAvKAErko48",
+      "platform": "youtube",
+      "source": "Maria's Budgeting",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "November 2022 Budget | Cash Envelope and Sinking Fund Stuffing | Paycheck 1 | 23 Year Old Budgeter",
+      "snippet": "Maria's Budgeting · 1636sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=UAvKAErko48",
+      "thumbnail": "https://i.ytimg.com/vi/UAvKAErko48/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2208133,
+      "debate_ratio": 0.0,
+      "roast_score": 61,
+      "reasons": [
+        "2.2M İzlenme"
+      ],
+      "created_ts": 1797507655.7603803,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
       "id": "youtube_jfW6gL6hKhk",
       "raw_id": "jfW6gL6hKhk",
       "platform": "youtube",
@@ -994,13 +920,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1719206,
+      "views": 1719469,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1797475997.7273662,
+      "created_ts": 1797507654.8476279,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
