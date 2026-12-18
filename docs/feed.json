@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T11:40:59.404997+00:00",
-  "updated_ts": 1797594059.4050179,
+  "updated_at": "2026-12-18T16:58:54.776566+00:00",
+  "updated_ts": 1797613134.7765868,
   "days": 7,
-  "scan_seconds": 5.5,
+  "scan_seconds": 4.3,
   "counts": {
     "total": 20,
     "reddit": 5,
@@ -86,80 +86,6 @@
       ]
     },
     {
-      "id": "reddit_1ymbji7",
-      "raw_id": "1ymbji7",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "How much do you have in your emergency fund?",
-      "snippet": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend…",
-      "full_text": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend that but any emergency could go on card and I could pay it off in a few days, that was my mindset). I recently thought maybe I should be upping it. Like let’s say 5,000? Just looking to see what others do, to gage if I’m crazy or not. Thanks!",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1ymbji7/how_much_do_you_have_in_your_emergency_fund/",
-      "thumbnail": "",
-      "likes": 341,
-      "comments_count": 1268,
-      "views": 0,
-      "debate_ratio": 371.8,
-      "roast_score": 84,
-      "reasons": [
-        "%371 Tartışma",
-        "1268 Yorum",
-        "$K"
-      ],
-      "created_ts": 1797432945.0,
-      "age_label": "1g",
-      "top_comments": [
-        {
-          "author": "u/PapaBuries",
-          "body": "How does that mean it's not liquid?",
-          "likes": 3,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Excellent_Cicada762",
-          "body": "5k. 1k won’t cover a major car repair or a broken appliance anymore.",
-          "likes": 2,
-          "is_top_level": true
-        },
-        {
-          "author": "u/ACNHTrader75",
-          "body": "I have 1k right now. I just got debt free this past year. Now I’m saving for a car. Once that’s done I’ll work on 1 month, then 3 months and then 6 months, and then a year. Then I’ll start saving for something else. One year for me is 42k in expenses. I’m also 29.",
-          "likes": 2,
-          "is_top_level": true
-        },
-        {
-          "author": "u/PapaBuries",
-          "body": "It's supposed to be needs not regular expenses. For instance, kids sports aren't a need. If I lose my job, my kids gymnastics is less important than food and a roof over our head.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Frosty_Section_4177",
-          "body": "Just perspective all trying to do this rat race if you feel broke I feel like a piece of shit",
-          "likes": 2,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı (75k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "instagram_Manlost10kinfakeMa_1",
       "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EUUlpZEd4SGI2ME1zVEhob0FQaFhSR2NfeXZqZW1QT3ZaSzgyOUkyWGtxcGEwUWFBdHVRVE0xdDk1QlJLc2pUQ0pTUUNsemJnXzFVRVVFYzBSeVU?oc=5",
       "platform": "instagram",
@@ -224,7 +150,7 @@
         "Invest"
       ],
       "created_ts": 1797520072.0,
-      "age_label": "20sa",
+      "age_label": "1g",
       "top_comments": [
         {
           "author": "u/TeamKitsune",
@@ -276,6 +202,122 @@
       ]
     },
     {
+      "id": "reddit_1ymbji7",
+      "raw_id": "1ymbji7",
+      "platform": "reddit",
+      "source": "r/MiddleClassFinance",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "How much do you have in your emergency fund?",
+      "snippet": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend…",
+      "full_text": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend that but any emergency could go on card and I could pay it off in a few days, that was my mindset). I recently thought maybe I should be upping it. Like let’s say 5,000? Just looking to see what others do, to gage if I’m crazy or not. Thanks!",
+      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1ymbji7/how_much_do_you_have_in_your_emergency_fund/",
+      "thumbnail": "",
+      "likes": 341,
+      "comments_count": 1268,
+      "views": 0,
+      "debate_ratio": 371.8,
+      "roast_score": 81,
+      "reasons": [
+        "%371 Tartışma",
+        "1268 Yorum",
+        "$K"
+      ],
+      "created_ts": 1797432945.0,
+      "age_label": "2g",
+      "top_comments": [
+        {
+          "author": "u/PapaBuries",
+          "body": "How does that mean it's not liquid?",
+          "likes": 3,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Excellent_Cicada762",
+          "body": "5k. 1k won’t cover a major car repair or a broken appliance anymore.",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/ACNHTrader75",
+          "body": "I have 1k right now. I just got debt free this past year. Now I’m saving for a car. Once that’s done I’ll work on 1 month, then 3 months and then 6 months, and then a year. Then I’ll start saving for something else. One year for me is 42k in expenses. I’m also 29.",
+          "likes": 2,
+          "is_top_level": true
+        },
+        {
+          "author": "u/PapaBuries",
+          "body": "It's supposed to be needs not regular expenses. For instance, kids sports aren't a need. If I lose my job, my kids gymnastics is less important than food and a roof over our head.",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/Frosty_Section_4177",
+          "body": "Just perspective all trying to do this rat race if you feel broke I feel like a piece of shit",
+          "likes": 2,
+          "is_top_level": false
+        }
+      ],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı (75k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_uOmXEwIEOtU",
+      "raw_id": "uOmXEwIEOtU",
+      "platform": "youtube",
+      "source": "Zac Rios",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "30 Minutes of INSANE Credit Card Debt in 2024...",
+      "snippet": "Zac Rios · 1853sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=uOmXEwIEOtU",
+      "thumbnail": "https://i.ytimg.com/vi/uOmXEwIEOtU/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 623920,
+      "debate_ratio": 0.0,
+      "roast_score": 77,
+      "reasons": [
+        "623.9K İzlenme",
+        "Credit Card"
+      ],
+      "created_ts": 1797526732.5166788,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
       "id": "reddit_1ylxdsv",
       "raw_id": "1ylxdsv",
       "platform": "reddit",
@@ -298,7 +340,38 @@
       ],
       "created_ts": 1797385284.0,
       "age_label": "2g",
-      "top_comments": [],
+      "top_comments": [
+        {
+          "author": "u/Fresh_Star_6458",
+          "body": "Exactly sometimes I felt so bad as a server that no tips went to the line cooks or dishwashers bc they’re job is way longer and harder and grosser lol than servers even the bussers/food runners get way less and realistically they’re doing more most of the time",
+          "likes": 3,
+          "is_top_level": false
+        },
+        {
+          "author": "u/JaymanCT",
+          "body": "Also, recurring bad tips could also be a sign that she is actually not that good at her job or not giving a reason to her customers to tip higher.",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/FloatingOnTitties",
+          "body": "I’ve been to plenty of other countries where there’s no expectation of gratuity and service was great!",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/mr_dumpsterfire",
+          "body": "Depends on the state. Some states you make minimum wage (or whatever your hourly rate is which is often more than minimum wage) and you get tips on top of that.",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/EqualSituation5425",
+          "body": "When I was younger 10% was standard. Then it went to 15%, then 18%. Now it's 20 plus. It's getting ridiculous. Also it's based on service quality. I don't think it should just be expected.",
+          "likes": 2,
+          "is_top_level": false
+        }
+      ],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
@@ -331,56 +404,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327463,
+      "views": 327529,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
         "327.5K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797507655.6901233,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_tIToA7BH1xo",
-      "raw_id": "tIToA7BH1xo",
-      "platform": "youtube",
-      "source": "Zac Rios",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "32 Minutes of AWFUL Credit Card Debt in 2024...",
-      "snippet": "Zac Rios · 1936sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=tIToA7BH1xo",
-      "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1090653,
-      "debate_ratio": 0.0,
-      "roast_score": 73,
-      "reasons": [
-        "1.1M İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1797507655.6908178,
+      "created_ts": 1797526732.516093,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -500,14 +531,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 893582,
+      "views": 893646,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
         "893.6K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797507655.6898422,
+      "created_ts": 1797526732.5164866,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -613,27 +644,27 @@
       ]
     },
     {
-      "id": "youtube_U8jVacQS9DI",
-      "raw_id": "U8jVacQS9DI",
+      "id": "youtube_uuUt9rVUzFQ",
+      "raw_id": "uuUt9rVUzFQ",
       "platform": "youtube",
-      "source": "The Zac Rios Show",
+      "source": "Zac V2",
       "category": "inspo",
       "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
-      "snippet": "The Zac Rios Show · 4226sn",
+      "title": "Why The Online Guru Scam is Worse Than You Thought",
+      "snippet": "Zac V2 · 1038sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
-      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=uuUt9rVUzFQ",
+      "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 371607,
+      "views": 251215,
       "debate_ratio": 0.0,
-      "roast_score": 69,
+      "roast_score": 68,
       "reasons": [
-        "371.6K İzlenme",
-        "Credit Card"
+        "251.2K İzlenme",
+        "Scam"
       ],
-      "created_ts": 1797507655.6906037,
+      "created_ts": 1797526732.5678513,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -668,7 +699,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242320,
+      "views": 242323,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -676,7 +707,49 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797507655.7598248,
+      "created_ts": 1797526732.299336,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_g6zUpIe-d8U",
+      "raw_id": "g6zUpIe-d8U",
+      "platform": "youtube",
+      "source": "Jake Ferrin",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Paycheck to Paycheck on a Six Figure Salary",
+      "snippet": "Jake Ferrin · 471sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=g6zUpIe-d8U",
+      "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2762766,
+      "debate_ratio": 0.0,
+      "roast_score": 67,
+      "reasons": [
+        "2.8M İzlenme",
+        "Paycheck To Paycheck"
+      ],
+      "created_ts": 1797526732.299535,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -711,14 +784,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2753782,
+      "views": 2753979,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797507654.984205,
+      "created_ts": 1797526731.7216506,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -795,14 +868,14 @@
       "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 391122,
+      "views": 391224,
       "debate_ratio": 0.0,
       "roast_score": 65,
       "reasons": [
-        "391.1K İzlenme",
+        "391.2K İzlenme",
         "Guru"
       ],
-      "created_ts": 1797507655.9926374,
+      "created_ts": 1797526732.5674658,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -837,14 +910,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 929035,
+      "views": 929044,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
         "929.0K İzlenme",
         "Glitch"
       ],
-      "created_ts": 1797507654.9139383,
+      "created_ts": 1797526731.348365,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -866,47 +939,6 @@
       ]
     },
     {
-      "id": "youtube_UAvKAErko48",
-      "raw_id": "UAvKAErko48",
-      "platform": "youtube",
-      "source": "Maria's Budgeting",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "November 2022 Budget | Cash Envelope and Sinking Fund Stuffing | Paycheck 1 | 23 Year Old Budgeter",
-      "snippet": "Maria's Budgeting · 1636sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=UAvKAErko48",
-      "thumbnail": "https://i.ytimg.com/vi/UAvKAErko48/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 2208133,
-      "debate_ratio": 0.0,
-      "roast_score": 61,
-      "reasons": [
-        "2.2M İzlenme"
-      ],
-      "created_ts": 1797507655.7603803,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "youtube_jfW6gL6hKhk",
       "raw_id": "jfW6gL6hKhk",
       "platform": "youtube",
@@ -920,13 +952,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1719469,
+      "views": 1719634,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1797507654.8476279,
+      "created_ts": 1797526731.41216,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
