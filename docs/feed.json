@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T16:07:31.077490+00:00",
-  "updated_ts": 1797696451.0775084,
+  "updated_at": "2026-12-19T20:38:24.210272+00:00",
+  "updated_ts": 1797712704.2102923,
   "days": 7,
-  "scan_seconds": 4.8,
+  "scan_seconds": 4.0,
   "counts": {
     "total": 21,
     "reddit": 5,
@@ -225,7 +225,38 @@
       ],
       "created_ts": 1797520072.0,
       "age_label": "2g",
-      "top_comments": [],
+      "top_comments": [
+        {
+          "author": "u/TeamKitsune",
+          "body": "Easy enough to put the money in and park it in sgov until your ready to do something else. Would outperform your HYSA at least.",
+          "likes": 1,
+          "is_top_level": true
+        },
+        {
+          "author": "u/QueerVortex",
+          "body": "You can still contribute just put it in a cash equivalent ETF like SGOV. The S&P 500 is down 8% over the last six months. It’ll probably go down some more. But put the money in now, And reallocate your positions in 3 to 6 months",
+          "likes": 1,
+          "is_top_level": true
+        },
+        {
+          "author": "u/Redcorns",
+          "body": "Give him a copy of The Simple Path to Wealth for the holidays.",
+          "likes": 1,
+          "is_top_level": true
+        },
+        {
+          "author": "u/DeadBy2050",
+          "body": ">our HYSA has been outperforming the market. Depends how you're invested. As of 30 seconds ago, the S&P 500 is at 7169, so 6.7% up in from this date a year ago. If you add in dividends, you'd be 7.7 to 8.2 percent up if you invested 12/17/2025. I don't think your hysa matches that.",
+          "likes": 1,
+          "is_top_level": true
+        },
+        {
+          "author": "u/houstonyoureaproblem",
+          "body": "If he’s that worried about it, tell him to max the IRA, then buy bonds with all or some of it instead of stocks.",
+          "likes": 1,
+          "is_top_level": true
+        }
+      ],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
@@ -241,6 +272,48 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_uOmXEwIEOtU",
+      "raw_id": "uOmXEwIEOtU",
+      "platform": "youtube",
+      "source": "Zac Rios",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "30 Minutes of INSANE Credit Card Debt in 2024...",
+      "snippet": "Zac Rios · 1853sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=uOmXEwIEOtU",
+      "thumbnail": "https://i.ytimg.com/vi/uOmXEwIEOtU/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 624049,
+      "debate_ratio": 0.0,
+      "roast_score": 77,
+      "reasons": [
+        "624.0K İzlenme",
+        "Credit Card"
+      ],
+      "created_ts": 1797626301.7823782,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
         }
       ]
     },
@@ -267,7 +340,38 @@
       ],
       "created_ts": 1797385284.0,
       "age_label": "3g",
-      "top_comments": [],
+      "top_comments": [
+        {
+          "author": "u/Fresh_Star_6458",
+          "body": "Exactly sometimes I felt so bad as a server that no tips went to the line cooks or dishwashers bc they’re job is way longer and harder and grosser lol than servers even the bussers/food runners get way less and realistically they’re doing more most of the time",
+          "likes": 3,
+          "is_top_level": false
+        },
+        {
+          "author": "u/JaymanCT",
+          "body": "Also, recurring bad tips could also be a sign that she is actually not that good at her job or not giving a reason to her customers to tip higher.",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/FloatingOnTitties",
+          "body": "I’ve been to plenty of other countries where there’s no expectation of gratuity and service was great!",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/mr_dumpsterfire",
+          "body": "Depends on the state. Some states you make minimum wage (or whatever your hourly rate is which is often more than minimum wage) and you get tips on top of that.",
+          "likes": 2,
+          "is_top_level": false
+        },
+        {
+          "author": "u/EqualSituation5425",
+          "body": "When I was younger 10% was standard. Then it went to 15%, then 18%. Now it's 20 plus. It's getting ridiculous. Also it's based on service quality. I don't think it should just be expected.",
+          "likes": 2,
+          "is_top_level": false
+        }
+      ],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
@@ -300,56 +404,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327790,
+      "views": 327838,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
         "327.8K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797610048.2637053,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_tIToA7BH1xo",
-      "raw_id": "tIToA7BH1xo",
-      "platform": "youtube",
-      "source": "Zac Rios",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "32 Minutes of AWFUL Credit Card Debt in 2024...",
-      "snippet": "Zac Rios · 1936sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=tIToA7BH1xo",
-      "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1091544,
-      "debate_ratio": 0.0,
-      "roast_score": 73,
-      "reasons": [
-        "1.1M İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1797610048.2642062,
+      "created_ts": 1797626301.782165,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -384,14 +446,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 894021,
+      "views": 894042,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
         "894.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797610048.2634664,
+      "created_ts": 1797626301.7819576,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -528,48 +590,6 @@
       ]
     },
     {
-      "id": "youtube_U8jVacQS9DI",
-      "raw_id": "U8jVacQS9DI",
-      "platform": "youtube",
-      "source": "The Zac Rios Show",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
-      "snippet": "The Zac Rios Show · 4226sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
-      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 371904,
-      "debate_ratio": 0.0,
-      "roast_score": 69,
-      "reasons": [
-        "371.9K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1797610048.2644546,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
       "id": "youtube_tvaFA9ij5Mw",
       "raw_id": "tvaFA9ij5Mw",
       "platform": "youtube",
@@ -583,7 +603,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242402,
+      "views": 242403,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -591,7 +611,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797610048.2313385,
+      "created_ts": 1797626301.8179817,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -668,14 +688,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762856,
+      "views": 2762878,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797610048.231558,
+      "created_ts": 1797626301.818362,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -710,14 +730,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2754660,
+      "views": 2754844,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797610047.3025887,
+      "created_ts": 1797626301.1601977,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -794,14 +814,14 @@
       "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 391665,
+      "views": 391757,
       "debate_ratio": 0.0,
       "roast_score": 65,
       "reasons": [
-        "391.7K İzlenme",
+        "391.8K İzlenme",
         "Guru"
       ],
-      "created_ts": 1797610048.6744068,
+      "created_ts": 1797626302.044076,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -836,14 +856,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 929145,
+      "views": 929166,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
-        "929.1K İzlenme",
+        "929.2K İzlenme",
         "Glitch"
       ],
-      "created_ts": 1797610047.3739834,
+      "created_ts": 1797626301.0976286,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -907,6 +927,48 @@
       ]
     },
     {
+      "id": "youtube_AzMrW4S0Znc",
+      "raw_id": "AzMrW4S0Znc",
+      "platform": "youtube",
+      "source": "Atrioc",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Worst Financial Advice on Tik Tok",
+      "snippet": "Atrioc · 730sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=AzMrW4S0Znc",
+      "thumbnail": "https://i.ytimg.com/vi/AzMrW4S0Znc/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2817703,
+      "debate_ratio": 0.0,
+      "roast_score": 58,
+      "reasons": [
+        "2.8M İzlenme",
+        "Worst"
+      ],
+      "created_ts": 1797626302.0438924,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
       "id": "youtube_vgzeMMA4cIk",
       "raw_id": "vgzeMMA4cIk",
       "platform": "youtube",
@@ -920,13 +982,13 @@
       "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 297863,
+      "views": 297896,
       "debate_ratio": 0.0,
       "roast_score": 57,
       "reasons": [
         "297.9K İzlenme"
       ],
-      "created_ts": 1797610047.462716,
+      "created_ts": 1797626301.0268466,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -948,7 +1010,7 @@
       ]
     },
     {
-      "id": "tiktok_79yearoldCrackerBa_4",
+      "id": "tiktok_79yearoldCrackerBa_3",
       "raw_id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVXB2SmNzM1o5dmlNR0I0Q3pJeTFIbUhqVXFDSGZmVWNYTnJtOGhJOWZocTNqbVBNTURGMDBnMDdkQjlQMnhqVjBqMnhCdGpOemk4eXhxcGlDZm5DMHN6MWFuWHhPMUIyVnJvUDNpS2ZkUnZjVnVoN19SeEtsWFkwQ1FheG90aEV6enRCbng3R01DaXA5YWpLcHFQOU5zNl9ZZkpyNGp1OHBHVXhSLWhHZXRUQ0FlTndpR0ZrRWNtaHowYlJUUjE2MlhYMUhTVnNFLXJiZmFrajFoOUc4LVVGa2I1NUFva3VNeXpGMVI3WWFUOVZpSXAtUw?oc=5",
       "platform": "tiktok",
       "source": "wfmynews2.com",
@@ -963,13 +1025,13 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 51,
+      "roast_score": 53,
       "reasons": [
         "wfmynews2.com",
         "$Amount"
       ],
       "created_ts": 1797642960.0,
-      "age_label": "14sa",
+      "age_label": "19sa",
       "top_comments": [],
       "directions": [
         {
