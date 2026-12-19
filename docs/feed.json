@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T11:07:31.119949+00:00",
-  "updated_ts": 1797678451.1199713,
+  "updated_at": "2026-12-19T16:07:31.077490+00:00",
+  "updated_ts": 1797696451.0775084,
   "days": 7,
-  "scan_seconds": 4.0,
+  "scan_seconds": 4.8,
   "counts": {
     "total": 21,
     "reddit": 5,
@@ -128,80 +128,6 @@
       ]
     },
     {
-      "id": "reddit_1yn4vpv",
-      "raw_id": "1yn4vpv",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Spouse is reluctant to invest now because of recent market performance",
-      "snippet": "My husband and I (mid 30s) max out IRAs/HSAs/401ks. We usually use holiday bonuses to max out IRAs on Jan 1st, but this year he says he'd rather wait and see what the market does, because our HYSA has been outperforming the market. He doesnt want to fund the accounts and then lo…",
-      "full_text": "My husband and I (mid 30s) max out IRAs/HSAs/401ks. We usually use holiday bonuses to max out IRAs on Jan 1st, but this year he says he'd rather wait and see what the market does, because our HYSA has been outperforming the market. He doesnt want to fund the accounts and then lose it. He says he's not trying to \"time the market\" but that's exactly what he's wanting to do. Our time horizon for retirement is at least 15 years so I'm not concerned and want to keep investing as usual. Thoughts? Any words of wisdom I should share with him? Are you adjusting your finances/plans in any way?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1yn4vpv/spouse_is_reluctant_to_invest_now_because_of/",
-      "thumbnail": "",
-      "likes": 178,
-      "comments_count": 413,
-      "views": 0,
-      "debate_ratio": 232.0,
-      "roast_score": 82,
-      "reasons": [
-        "%232 Tartışma",
-        "413 Yorum",
-        "Invest"
-      ],
-      "created_ts": 1797520072.0,
-      "age_label": "1g",
-      "top_comments": [
-        {
-          "author": "u/TeamKitsune",
-          "body": "Easy enough to put the money in and park it in sgov until your ready to do something else. Would outperform your HYSA at least.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/QueerVortex",
-          "body": "You can still contribute just put it in a cash equivalent ETF like SGOV. The S&P 500 is down 8% over the last six months. It’ll probably go down some more. But put the money in now, And reallocate your positions in 3 to 6 months",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Redcorns",
-          "body": "Give him a copy of The Simple Path to Wealth for the holidays.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/DeadBy2050",
-          "body": ">our HYSA has been outperforming the market. Depends how you're invested. As of 30 seconds ago, the S&P 500 is at 7169, so 6.7% up in from this date a year ago. If you add in dividends, you'd be 7.7 to 8.2 percent up if you invested 12/17/2025. I don't think your hysa matches that.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/houstonyoureaproblem",
-          "body": "If he’s that worried about it, tell him to max the IRA, then buy bonds with all or some of it instead of stocks.",
-          "likes": 1,
-          "is_top_level": true
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "reddit_1ymbji7",
       "raw_id": "1ymbji7",
       "platform": "reddit",
@@ -224,7 +150,7 @@
         "$K"
       ],
       "created_ts": 1797432945.0,
-      "age_label": "2g",
+      "age_label": "3g",
       "top_comments": [
         {
           "author": "u/PapaBuries",
@@ -276,6 +202,49 @@
       ]
     },
     {
+      "id": "reddit_1yn4vpv",
+      "raw_id": "1yn4vpv",
+      "platform": "reddit",
+      "source": "r/personalfinance",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Spouse is reluctant to invest now because of recent market performance",
+      "snippet": "My husband and I (mid 30s) max out IRAs/HSAs/401ks. We usually use holiday bonuses to max out IRAs on Jan 1st, but this year he says he'd rather wait and see what the market does, because our HYSA has been outperforming the market. He doesnt want to fund the accounts and then lo…",
+      "full_text": "My husband and I (mid 30s) max out IRAs/HSAs/401ks. We usually use holiday bonuses to max out IRAs on Jan 1st, but this year he says he'd rather wait and see what the market does, because our HYSA has been outperforming the market. He doesnt want to fund the accounts and then lose it. He says he's not trying to \"time the market\" but that's exactly what he's wanting to do. Our time horizon for retirement is at least 15 years so I'm not concerned and want to keep investing as usual. Thoughts? Any words of wisdom I should share with him? Are you adjusting your finances/plans in any way?",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1yn4vpv/spouse_is_reluctant_to_invest_now_because_of/",
+      "thumbnail": "",
+      "likes": 178,
+      "comments_count": 413,
+      "views": 0,
+      "debate_ratio": 232.0,
+      "roast_score": 79,
+      "reasons": [
+        "%232 Tartışma",
+        "413 Yorum",
+        "Invest"
+      ],
+      "created_ts": 1797520072.0,
+      "age_label": "2g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Yorum Kavgası",
+          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
+          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
       "id": "reddit_1ylxdsv",
       "raw_id": "1ylxdsv",
       "platform": "reddit",
@@ -298,38 +267,7 @@
       ],
       "created_ts": 1797385284.0,
       "age_label": "3g",
-      "top_comments": [
-        {
-          "author": "u/Fresh_Star_6458",
-          "body": "Exactly sometimes I felt so bad as a server that no tips went to the line cooks or dishwashers bc they’re job is way longer and harder and grosser lol than servers even the bussers/food runners get way less and realistically they’re doing more most of the time",
-          "likes": 3,
-          "is_top_level": false
-        },
-        {
-          "author": "u/JaymanCT",
-          "body": "Also, recurring bad tips could also be a sign that she is actually not that good at her job or not giving a reason to her customers to tip higher.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/FloatingOnTitties",
-          "body": "I’ve been to plenty of other countries where there’s no expectation of gratuity and service was great!",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/mr_dumpsterfire",
-          "body": "Depends on the state. Some states you make minimum wage (or whatever your hourly rate is which is often more than minimum wage) and you get tips on top of that.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/EqualSituation5425",
-          "body": "When I was younger 10% was standard. Then it went to 15%, then 18%. Now it's 20 plus. It's getting ridiculous. Also it's based on service quality. I don't think it should just be expected.",
-          "likes": 2,
-          "is_top_level": false
-        }
-      ],
+      "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
@@ -362,14 +300,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327738,
+      "views": 327790,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "327.7K İzlenme",
+        "327.8K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797592048.8019176,
+      "created_ts": 1797610048.2637053,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -404,14 +342,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1091428,
+      "views": 1091544,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797592048.8023157,
+      "created_ts": 1797610048.2642062,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -446,14 +384,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 893942,
+      "views": 894021,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "893.9K İzlenme",
+        "894.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797592048.801729,
+      "created_ts": 1797610048.2634664,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -603,56 +541,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 371884,
+      "views": 371904,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
         "371.9K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797592048.8025124,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
-      "id": "youtube_uuUt9rVUzFQ",
-      "raw_id": "uuUt9rVUzFQ",
-      "platform": "youtube",
-      "source": "Zac V2",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Why The Online Guru Scam is Worse Than You Thought",
-      "snippet": "Zac V2 · 1038sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=uuUt9rVUzFQ",
-      "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 251320,
-      "debate_ratio": 0.0,
-      "roast_score": 68,
-      "reasons": [
-        "251.3K İzlenme",
-        "Scam"
-      ],
-      "created_ts": 1797592048.9989848,
+      "created_ts": 1797610048.2644546,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -695,7 +591,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797592048.881497,
+      "created_ts": 1797610048.2313385,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -772,14 +668,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762840,
+      "views": 2762856,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797592048.8816683,
+      "created_ts": 1797610048.231558,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -797,6 +693,48 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_O8WIdjRk10o",
+      "raw_id": "O8WIdjRk10o",
+      "platform": "youtube",
+      "source": "Natalie Dawson",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "How To Become a Millionaire on a 9-5 Salary",
+      "snippet": "Natalie Dawson · 846sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=O8WIdjRk10o",
+      "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2754660,
+      "debate_ratio": 0.0,
+      "roast_score": 67,
+      "reasons": [
+        "2.8M İzlenme",
+        "Millionaire"
+      ],
+      "created_ts": 1797610047.3025887,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -843,6 +781,90 @@
       ]
     },
     {
+      "id": "youtube_wyd8xTFlsT8",
+      "raw_id": "wyd8xTFlsT8",
+      "platform": "youtube",
+      "source": "Zac V2",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "The Fake Guru Epidemic is Getting Worse in 2026",
+      "snippet": "Zac V2 · 928sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=wyd8xTFlsT8",
+      "thumbnail": "https://i.ytimg.com/vi/wyd8xTFlsT8/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 391665,
+      "debate_ratio": 0.0,
+      "roast_score": 65,
+      "reasons": [
+        "391.7K İzlenme",
+        "Guru"
+      ],
+      "created_ts": 1797610048.6744068,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "youtube_AUOyDLfY6xY",
+      "raw_id": "AUOyDLfY6xY",
+      "platform": "youtube",
+      "source": "Half as Interesting",
+      "category": "hacks",
+      "category_label": "FinTok Hileleri",
+      "title": "The ATM Glitch That Gave Out Infinite Money",
+      "snippet": "Half as Interesting · 325sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=AUOyDLfY6xY",
+      "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 929145,
+      "debate_ratio": 0.0,
+      "roast_score": 62,
+      "reasons": [
+        "929.1K İzlenme",
+        "Glitch"
+      ],
+      "created_ts": 1797610047.3739834,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
       "id": "instagram_EUsaysMetafailingt_2",
       "raw_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
       "platform": "instagram",
@@ -885,88 +907,6 @@
       ]
     },
     {
-      "id": "youtube_UAvKAErko48",
-      "raw_id": "UAvKAErko48",
-      "platform": "youtube",
-      "source": "Maria's Budgeting",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "November 2022 Budget | Cash Envelope and Sinking Fund Stuffing | Paycheck 1 | 23 Year Old Budgeter",
-      "snippet": "Maria's Budgeting · 1636sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=UAvKAErko48",
-      "thumbnail": "https://i.ytimg.com/vi/UAvKAErko48/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 2208222,
-      "debate_ratio": 0.0,
-      "roast_score": 61,
-      "reasons": [
-        "2.2M İzlenme"
-      ],
-      "created_ts": 1797592048.8819041,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "youtube_jfW6gL6hKhk",
-      "raw_id": "jfW6gL6hKhk",
-      "platform": "youtube",
-      "source": "Alex Hormozi",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
-      "snippet": "Alex Hormozi · 945sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
-      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1720143,
-      "debate_ratio": 0.0,
-      "roast_score": 61,
-      "reasons": [
-        "1.7M İzlenme"
-      ],
-      "created_ts": 1797592047.984511,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_vgzeMMA4cIk",
       "raw_id": "vgzeMMA4cIk",
       "platform": "youtube",
@@ -980,13 +920,13 @@
       "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 297816,
+      "views": 297863,
       "debate_ratio": 0.0,
       "roast_score": 57,
       "reasons": [
-        "297.8K İzlenme"
+        "297.9K İzlenme"
       ],
-      "created_ts": 1797592047.984106,
+      "created_ts": 1797610047.462716,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -1029,7 +969,7 @@
         "$Amount"
       ],
       "created_ts": 1797642960.0,
-      "age_label": "9sa",
+      "age_label": "14sa",
       "top_comments": [],
       "directions": [
         {
