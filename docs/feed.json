@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T16:24:56.683456+00:00",
-  "updated_ts": 1797783896.683477,
+  "updated_at": "2026-12-20T20:49:55.816552+00:00",
+  "updated_ts": 1797799795.816574,
   "days": 7,
-  "scan_seconds": 4.9,
+  "scan_seconds": 5.4,
   "counts": {
     "total": 21,
     "reddit": 5,
@@ -362,14 +362,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 327981,
+      "views": 328008,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
         "328.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797697493.6387186,
+      "created_ts": 1797713392.3132012,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -404,14 +404,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1092263,
+      "views": 1092571,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797697493.6393707,
+      "created_ts": 1797713392.312967,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -446,14 +446,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 894226,
+      "views": 894299,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "894.2K İzlenme",
+        "894.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797697493.638503,
+      "created_ts": 1797713392.3127234,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -603,14 +603,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 372128,
+      "views": 372208,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "372.1K İzlenme",
+        "372.2K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797697493.639173,
+      "created_ts": 1797713392.3136916,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -645,14 +645,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 251499,
+      "views": 251518,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
         "251.5K İzlenme",
         "Scam"
       ],
-      "created_ts": 1797697494.4960146,
+      "created_ts": 1797713393.1061716,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -687,7 +687,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242416,
+      "views": 242419,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -695,7 +695,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797697493.703177,
+      "created_ts": 1797713392.438894,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -772,14 +772,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762956,
+      "views": 2762962,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797697493.7033765,
+      "created_ts": 1797713392.4393597,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -814,14 +814,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2755352,
+      "views": 2755698,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797697492.8137014,
+      "created_ts": 1797713391.5243208,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -885,6 +885,48 @@
       ]
     },
     {
+      "id": "youtube_AUOyDLfY6xY",
+      "raw_id": "AUOyDLfY6xY",
+      "platform": "youtube",
+      "source": "Half as Interesting",
+      "category": "hacks",
+      "category_label": "FinTok Hileleri",
+      "title": "The ATM Glitch That Gave Out Infinite Money",
+      "snippet": "Half as Interesting · 325sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=AUOyDLfY6xY",
+      "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 929242,
+      "debate_ratio": 0.0,
+      "roast_score": 62,
+      "reasons": [
+        "929.2K İzlenme",
+        "Glitch"
+      ],
+      "created_ts": 1797713391.4333832,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
       "id": "instagram_EUsaysMetafailingt_2",
       "raw_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
       "platform": "instagram",
@@ -927,74 +969,33 @@
       ]
     },
     {
-      "id": "youtube_xAGyhkWoDX8",
-      "raw_id": "xAGyhkWoDX8",
+      "id": "youtube_jfW6gL6hKhk",
+      "raw_id": "jfW6gL6hKhk",
       "platform": "youtube",
-      "source": "Tam Kaur",
+      "source": "Alex Hormozi",
       "category": "gurus",
       "category_label": "Sahte Gurular",
-      "title": "HOW TO BECOME FINANCIALLY FREE IN YOUR 20s | money mindset, passive income & investing for beginners",
-      "snippet": "Tam Kaur · 1918sn",
+      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
+      "snippet": "Alex Hormozi · 945sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=xAGyhkWoDX8",
-      "thumbnail": "https://i.ytimg.com/vi/xAGyhkWoDX8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
+      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1568896,
+      "views": 1720980,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
-        "1.6M İzlenme"
+        "1.7M İzlenme"
       ],
-      "created_ts": 1797697492.814844,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "youtube_r7XuZm8Ha8k",
-      "raw_id": "r7XuZm8Ha8k",
-      "platform": "youtube",
-      "source": "The Rumers",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "If I Wanted to Make $1,000 a Day Trading, I’d Do This",
-      "snippet": "The Rumers · 1270sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=r7XuZm8Ha8k",
-      "thumbnail": "https://i.ytimg.com/vi/r7XuZm8Ha8k/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1005746,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "1.0M İzlenme"
-      ],
-      "created_ts": 1797697493.932869,
+      "created_ts": 1797713391.5225985,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($1,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
