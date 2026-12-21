@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T20:49:55.816552+00:00",
-  "updated_ts": 1797799795.816574,
+  "updated_at": "2026-12-21T02:50:24.902391+00:00",
+  "updated_ts": 1797821424.902429,
   "days": 7,
-  "scan_seconds": 5.4,
+  "scan_seconds": 3.9,
   "counts": {
     "total": 21,
     "reddit": 5,
@@ -34,7 +34,7 @@
         "Tip"
       ],
       "created_ts": 1797379720.0,
-      "age_label": "4g",
+      "age_label": "5g",
       "top_comments": [
         {
           "author": "u/Mk1Racer25",
@@ -297,7 +297,7 @@
         "1272 Yorum"
       ],
       "created_ts": 1797385284.0,
-      "age_label": "4g",
+      "age_label": "5g",
       "top_comments": [
         {
           "author": "u/Fresh_Star_6458",
@@ -362,14 +362,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 328008,
+      "views": 328073,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "328.0K İzlenme",
+        "328.1K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797713392.3132012,
+      "created_ts": 1797735022.676821,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -404,14 +404,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1092571,
+      "views": 1093149,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797713392.312967,
+      "created_ts": 1797735022.6774676,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -446,14 +446,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 894299,
+      "views": 894361,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "894.3K İzlenme",
+        "894.4K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797713392.3127234,
+      "created_ts": 1797735022.6766093,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -496,7 +496,7 @@
         "Scam"
       ],
       "created_ts": 1797374940.0,
-      "age_label": "4g",
+      "age_label": "5g",
       "top_comments": [],
       "directions": [
         {
@@ -603,14 +603,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 372208,
+      "views": 372239,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
         "372.2K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797713392.3136916,
+      "created_ts": 1797735022.6772518,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -645,14 +645,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 251518,
+      "views": 251552,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "251.5K İzlenme",
+        "251.6K İzlenme",
         "Scam"
       ],
-      "created_ts": 1797713393.1061716,
+      "created_ts": 1797735022.779369,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -687,7 +687,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242419,
+      "views": 242426,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -695,7 +695,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797713392.438894,
+      "created_ts": 1797735022.7352455,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -772,14 +772,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2762962,
+      "views": 2763010,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797713392.4393597,
+      "created_ts": 1797735022.7358828,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -814,14 +814,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2755698,
+      "views": 2755854,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797713391.5243208,
+      "created_ts": 1797735021.9699178,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -898,14 +898,14 @@
       "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 929242,
+      "views": 929388,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
-        "929.2K İzlenme",
+        "929.4K İzlenme",
         "Glitch"
       ],
-      "created_ts": 1797713391.4333832,
+      "created_ts": 1797735021.956705,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -982,13 +982,13 @@
       "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1720980,
+      "views": 1721141,
       "debate_ratio": 0.0,
       "roast_score": 61,
       "reasons": [
         "1.7M İzlenme"
       ],
-      "created_ts": 1797713391.5225985,
+      "created_ts": 1797735021.8854945,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -1031,7 +1031,7 @@
         "$Amount"
       ],
       "created_ts": 1797642960.0,
-      "age_label": "1g",
+      "age_label": "2g",
       "top_comments": [],
       "directions": [
         {
