@@ -1,90 +1,16 @@
 {
-  "updated_at": "2026-12-21T13:39:39.052674+00:00",
-  "updated_ts": 1797860379.0526955,
+  "updated_at": "2026-12-21T23:51:42.855333+00:00",
+  "updated_ts": 1797897102.855356,
   "days": 7,
-  "scan_seconds": 5.0,
+  "scan_seconds": 3.2,
   "counts": {
-    "total": 20,
-    "reddit": 5,
+    "total": 16,
+    "reddit": 0,
     "youtube": 10,
-    "tiktok": 0,
+    "tiktok": 1,
     "instagram": 5
   },
   "items": [
-    {
-      "id": "reddit_1ylvhyr",
-      "raw_id": "1ylvhyr",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "The whole “then don’t go out to eat” argument is unfair.",
-      "snippet": "I say let’s change the word “tip” to “wage” - since that’s what it is. It’s so obvious that servers want tips because they get paid outrageously and often can evade taxes on cash tips. But that’s not fair anymore. The consumer needs to fight back by not tipping. This is the only…",
-      "full_text": "I say let’s change the word “tip” to “wage” - since that’s what it is. It’s so obvious that servers want tips because they get paid outrageously and often can evade taxes on cash tips. But that’s not fair anymore. The consumer needs to fight back by not tipping. This is the only way to win this fight. Otherwise the restaurant industry will not survive. If we all “stay home and don’t go out” then say goodbye to your restaurant and jobs. Guys we have way more leverage as consumers than you think. Go out and tip based on your own comfort. If that means no tip then so be it.",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ylvhyr/the_whole_then_dont_go_out_to_eat_argument_is/",
-      "thumbnail": "",
-      "likes": 843,
-      "comments_count": 809,
-      "views": 0,
-      "debate_ratio": 96.0,
-      "roast_score": 86,
-      "reasons": [
-        "%96 Tartışma",
-        "809 Yorum",
-        "Tip"
-      ],
-      "created_ts": 1797379720.0,
-      "age_label": "5g",
-      "top_comments": [
-        {
-          "author": "u/Mk1Racer25",
-          "body": "I did exactly this at a place with one of the portable pay machines. I try to always tip in cash, as I want the server to get it, not their boss or the establishment. I had left a $10 cash tip on the table, and when I clicked 'no tip' as I paid, the server gave me a dirty look. As they were standing there, I reached over and grabbed the $10 that I had left,…",
-          "likes": 15,
-          "is_top_level": false
-        },
-        {
-          "author": "u/yawa-wor",
-          "body": "The fact that those are the only choices is absolutely wild",
-          "likes": 10,
-          "is_top_level": false
-        },
-        {
-          "author": "u/rummhamm87",
-          "body": "But that's any customer facing role. I don't see other jobs involving retail, grocery, or fast food paying tips.",
-          "likes": 8,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Positive-Guess-9867",
-          "body": "I don’t think it was humility—maybe surprise. At the end of the day, the genius of the situation wasn't just that she took the money back, but that she completely avoided trying to justify her actions. Most people, myself included, would have tried to soften the moment by explaining their reasoning, yet there was no need for it. We had talked several times…",
-          "likes": 6,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Organic-Mix-5784",
-          "body": "You’re right. Everything and everyone wants a tip and the tip they want has gotten bigger. The wife and I went to a breakfast spot here years ago that’s really good, but when we went to pay, the little tablet STARTED at 25% tip. We’ve never been back on principal. Steak and Shake is another one. I never had a problem tipping them before, but during Covid th…",
-          "likes": 6,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
     {
       "id": "instagram_Manlost10kinfakeMa_1",
       "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EUUlpZEd4SGI2ME1zVEhob0FQaFhSR2NfeXZqZW1QT3ZaSzgyOUkyWGtxcGEwUWFBdHVRVE0xdDk1QlJLc2pUQ0pTUUNsemJnXzFVRVVFYzBSeVU?oc=5",
@@ -128,196 +54,6 @@
       ]
     },
     {
-      "id": "reddit_1ymbji7",
-      "raw_id": "1ymbji7",
-      "platform": "reddit",
-      "source": "r/MiddleClassFinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "How much do you have in your emergency fund?",
-      "snippet": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend…",
-      "full_text": "Hey everyone, just as my title describes, how much do you keep for emergencies? I currently am 29 and I make 75k, I operated with 1000 dollars in my savings and everything else gets sent to investments/bills so on (I have 67k in available credit so obviously I would never spend that but any emergency could go on card and I could pay it off in a few days, that was my mindset). I recently thought maybe I should be upping it. Like let’s say 5,000? Just looking to see what others do, to gage if I’m crazy or not. Thanks!",
-      "url": "https://www.reddit.com/r/MiddleClassFinance/comments/1ymbji7/how_much_do_you_have_in_your_emergency_fund/",
-      "thumbnail": "",
-      "likes": 341,
-      "comments_count": 1268,
-      "views": 0,
-      "debate_ratio": 371.8,
-      "roast_score": 81,
-      "reasons": [
-        "%371 Tartışma",
-        "1268 Yorum",
-        "$K"
-      ],
-      "created_ts": 1797432945.0,
-      "age_label": "4g",
-      "top_comments": [
-        {
-          "author": "u/PapaBuries",
-          "body": "How does that mean it's not liquid?",
-          "likes": 3,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Excellent_Cicada762",
-          "body": "5k. 1k won’t cover a major car repair or a broken appliance anymore.",
-          "likes": 2,
-          "is_top_level": true
-        },
-        {
-          "author": "u/ACNHTrader75",
-          "body": "I have 1k right now. I just got debt free this past year. Now I’m saving for a car. Once that’s done I’ll work on 1 month, then 3 months and then 6 months, and then a year. Then I’ll start saving for something else. One year for me is 42k in expenses. I’m also 29.",
-          "likes": 2,
-          "is_top_level": true
-        },
-        {
-          "author": "u/PapaBuries",
-          "body": "It's supposed to be needs not regular expenses. For instance, kids sports aren't a need. If I lose my job, my kids gymnastics is less important than food and a roof over our head.",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Frosty_Section_4177",
-          "body": "Just perspective all trying to do this rat race if you feel broke I feel like a piece of shit",
-          "likes": 2,
-          "is_top_level": false
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı (75k rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1yn4vpv",
-      "raw_id": "1yn4vpv",
-      "platform": "reddit",
-      "source": "r/personalfinance",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Spouse is reluctant to invest now because of recent market performance",
-      "snippet": "My husband and I (mid 30s) max out IRAs/HSAs/401ks. We usually use holiday bonuses to max out IRAs on Jan 1st, but this year he says he'd rather wait and see what the market does, because our HYSA has been outperforming the market. He doesnt want to fund the accounts and then lo…",
-      "full_text": "My husband and I (mid 30s) max out IRAs/HSAs/401ks. We usually use holiday bonuses to max out IRAs on Jan 1st, but this year he says he'd rather wait and see what the market does, because our HYSA has been outperforming the market. He doesnt want to fund the accounts and then lose it. He says he's not trying to \"time the market\" but that's exactly what he's wanting to do. Our time horizon for retirement is at least 15 years so I'm not concerned and want to keep investing as usual. Thoughts? Any words of wisdom I should share with him? Are you adjusting your finances/plans in any way?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1yn4vpv/spouse_is_reluctant_to_invest_now_because_of/",
-      "thumbnail": "",
-      "likes": 178,
-      "comments_count": 413,
-      "views": 0,
-      "debate_ratio": 232.0,
-      "roast_score": 79,
-      "reasons": [
-        "%232 Tartışma",
-        "413 Yorum",
-        "Invest"
-      ],
-      "created_ts": 1797520072.0,
-      "age_label": "3g",
-      "top_comments": [
-        {
-          "author": "u/TeamKitsune",
-          "body": "Easy enough to put the money in and park it in sgov until your ready to do something else. Would outperform your HYSA at least.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/QueerVortex",
-          "body": "You can still contribute just put it in a cash equivalent ETF like SGOV. The S&P 500 is down 8% over the last six months. It’ll probably go down some more. But put the money in now, And reallocate your positions in 3 to 6 months",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/Redcorns",
-          "body": "Give him a copy of The Simple Path to Wealth for the holidays.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/DeadBy2050",
-          "body": ">our HYSA has been outperforming the market. Depends how you're invested. As of 30 seconds ago, the S&P 500 is at 7169, so 6.7% up in from this date a year ago. If you add in dividends, you'd be 7.7 to 8.2 percent up if you invested 12/17/2025. I don't think your hysa matches that.",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/houstonyoureaproblem",
-          "body": "If he’s that worried about it, tell him to max the IRA, then buy bonds with all or some of it instead of stocks.",
-          "likes": 1,
-          "is_top_level": true
-        }
-      ],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "reddit_1ylxdsv",
-      "raw_id": "1ylxdsv",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Found on Twitter",
-      "snippet": "Comments included",
-      "full_text": "Comments included",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ylxdsv/found_on_twitter/",
-      "thumbnail": "",
-      "likes": 1452,
-      "comments_count": 1272,
-      "views": 0,
-      "debate_ratio": 87.6,
-      "roast_score": 75,
-      "reasons": [
-        "%87 Tartışma",
-        "1272 Yorum"
-      ],
-      "created_ts": 1797385284.0,
-      "age_label": "5g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
       "id": "youtube_ygoWKbKbUmQ",
       "raw_id": "ygoWKbKbUmQ",
       "platform": "youtube",
@@ -331,14 +67,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 328159,
+      "views": 328262,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "328.2K İzlenme",
+        "328.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797773975.850892,
+      "created_ts": 1797810701.3673143,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -373,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1093645,
+      "views": 1094195,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797773975.8515553,
+      "created_ts": 1797810701.3674505,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -415,14 +151,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 894421,
+      "views": 894526,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "894.4K İzlenme",
+        "894.5K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797773975.8513446,
+      "created_ts": 1797810701.3669856,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -444,75 +180,44 @@
       ]
     },
     {
-      "id": "reddit_1ym6jkr",
-      "raw_id": "1ym6jkr",
-      "platform": "reddit",
-      "source": "r/EndTipping",
-      "category": "traps",
-      "category_label": "Şirket Tuzakları",
-      "title": "Australia is the holy grail",
-      "snippet": "Just visited Australia and they have figured this all out. And the restaurants are crowded and busy. Minimum wage is $25/hr with benefits or $33 for seasonal workers. Normal employment requires 3 weeks vacation and sick time This results in people seeming fairly happy to be at w…",
-      "full_text": "Just visited Australia and they have figured this all out. And the restaurants are crowded and busy. Minimum wage is $25/hr with benefits or $33 for seasonal workers. Normal employment requires 3 weeks vacation and sick time This results in people seeming fairly happy to be at work, versus the resentful dread you get from US waitstaff Most restaurants you sit down, scan a QR, pay with Apple Pay, and someone brings your food and cleans the table at the end. No ass kissing, but the service is happy and friendly If you need something just wave someone down. It isn’t complicated",
-      "url": "https://www.reddit.com/r/EndTipping/comments/1ym6jkr/australia_is_the_holy_grail/",
-      "thumbnail": "",
-      "likes": 1594,
-      "comments_count": 687,
-      "views": 0,
-      "debate_ratio": 43.1,
-      "roast_score": 70,
+      "id": "youtube_qs3RRWdQa1M",
+      "raw_id": "qs3RRWdQa1M",
+      "platform": "youtube",
+      "source": "Zac Rios",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "People Are Drowning in Credit Card Debt & It’s Getting Worse",
+      "snippet": "Zac Rios · 1428sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=qs3RRWdQa1M",
+      "thumbnail": "https://i.ytimg.com/vi/qs3RRWdQa1M/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 578358,
+      "debate_ratio": 0.0,
+      "roast_score": 71,
       "reasons": [
-        "687 Yorum",
-        "$Amount"
+        "578.4K İzlenme",
+        "Credit Card"
       ],
-      "created_ts": 1797417252.0,
-      "age_label": "5g",
-      "top_comments": [
-        {
-          "author": "u/benpen1",
-          "body": "Don't understand why everyone's jumping up and down over your comment. It's certainly becoming more common (at least in Sydney) than it was pre-covid. There are many more restaurants and bars in Sydney CBD which will present you with tip options on their POS. Whilst they don't chase you down the street for a tip, they definitely do the stare down. Obviously…",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/Marcus4436",
-          "body": "Yeah op saying ‘most restaurants’ is false",
-          "likes": 2,
-          "is_top_level": false
-        },
-        {
-          "author": "u/sunnysideupslide",
-          "body": "While possibly still better than in other countries, the enormous increase in cost of living Australia has been experiencing in the past few years means that the uniquely Australian thing were people can live comfortably on minimum wage is becoming a thing of the past. The pressure is increasing and waitstaff is now asking for tips in many places as a resul…",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/dariusdreamss",
-          "body": "I’ve never leaved a tip in Aus. Pretty much grew up here. Not letting these fools gaslit me into paying a tip when they’re hourly rates are quite good. I’ve worked in hospitality before as well, heaps growing up. So I know how busy it gets. Vast majority of the time the service is nothing else but getting what you ordered on time lol which is what I’ve alre…",
-          "likes": 1,
-          "is_top_level": true
-        },
-        {
-          "author": "u/No_Boysenberry6441",
-          "body": "Australian here, sure the pos terminal has a tip option, I have not tipped in years. If anyone asks I just say no thanks and proceed.",
-          "likes": 1,
-          "is_top_level": true
-        }
-      ],
+      "created_ts": 1797810701.367172,
+      "age_label": "Trend",
+      "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına ($25 rakamını ekrana büyütüp) karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
         },
         {
-          "badge": "Yön 2 · Yorum Kavgası",
-          "title": "İzleyiciyi İkiye Böl (Haklı mı, Haksız mı?)",
-          "desc": "Bu gönderide insanlar zaten ikiye bölünmüş durumda. Önce olayı anlat, sonra 'Suçlu sistem/şirket mi yoksa bunu yapan kişi mi?' diyerek yorum savaşını ateşle."
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
         },
         {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
         }
       ]
     },
@@ -559,48 +264,6 @@
       ]
     },
     {
-      "id": "youtube_U8jVacQS9DI",
-      "raw_id": "U8jVacQS9DI",
-      "platform": "youtube",
-      "source": "The Zac Rios Show",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
-      "snippet": "The Zac Rios Show · 4226sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
-      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 372340,
-      "debate_ratio": 0.0,
-      "roast_score": 69,
-      "reasons": [
-        "372.3K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1797773975.8511355,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
-        },
-        {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
-        },
-        {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
-        }
-      ]
-    },
-    {
       "id": "youtube_uuUt9rVUzFQ",
       "raw_id": "uuUt9rVUzFQ",
       "platform": "youtube",
@@ -614,14 +277,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 251611,
+      "views": 251652,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "251.6K İzlenme",
+        "251.7K İzlenme",
         "Scam"
       ],
-      "created_ts": 1797773976.601406,
+      "created_ts": 1797810701.5264106,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -656,15 +319,15 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242435,
+      "views": 242454,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
-        "242.4K İzlenme",
+        "242.5K İzlenme",
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1797773975.8225586,
+      "created_ts": 1797810701.436812,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -682,6 +345,48 @@
           "badge": "Yön 3 · Yorumlardan Punchline Çek",
           "title": "En Komik Üst Yorumu Final Şakası Yap",
           "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_O8WIdjRk10o",
+      "raw_id": "O8WIdjRk10o",
+      "platform": "youtube",
+      "source": "Natalie Dawson",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "How To Become a Millionaire on a 9-5 Salary",
+      "snippet": "Natalie Dawson · 846sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=O8WIdjRk10o",
+      "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2756510,
+      "debate_ratio": 0.0,
+      "roast_score": 67,
+      "reasons": [
+        "2.8M İzlenme",
+        "Millionaire"
+      ],
+      "created_ts": 1797810700.6744885,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -749,7 +454,7 @@
         "Crypto"
       ],
       "created_ts": 1797859761.0,
-      "age_label": "10dk",
+      "age_label": "10sa",
       "top_comments": [],
       "directions": [
         {
@@ -812,33 +517,33 @@
       ]
     },
     {
-      "id": "youtube_jfW6gL6hKhk",
-      "raw_id": "jfW6gL6hKhk",
+      "id": "youtube_vgzeMMA4cIk",
+      "raw_id": "vgzeMMA4cIk",
       "platform": "youtube",
-      "source": "Alex Hormozi",
+      "source": "Cam Vito",
       "category": "gurus",
       "category_label": "Sahte Gurular",
-      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
-      "snippet": "Alex Hormozi · 945sn",
+      "title": "How I Made $32,000 in 30 Days Dropshipping With NO MONEY",
+      "snippet": "Cam Vito · 551sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
-      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vgzeMMA4cIk",
+      "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1721401,
+      "views": 298257,
       "debate_ratio": 0.0,
-      "roast_score": 61,
+      "roast_score": 57,
       "reasons": [
-        "1.7M İzlenme"
+        "298.3K İzlenme"
       ],
-      "created_ts": 1797773974.9607368,
+      "created_ts": 1797810700.7014759,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($32,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -849,6 +554,47 @@
           "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
           "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
           "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "youtube_IIKr2915l2g",
+      "raw_id": "IIKr2915l2g",
+      "platform": "youtube",
+      "source": "Vincent Chan",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Do This EVERY Time You Get Paid (Paycheck Routine)",
+      "snippet": "Vincent Chan · 845sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=IIKr2915l2g",
+      "thumbnail": "https://i.ytimg.com/vi/IIKr2915l2g/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 4076711,
+      "debate_ratio": 0.0,
+      "roast_score": 56,
+      "reasons": [
+        "4.1M İzlenme"
+      ],
+      "created_ts": 1797810701.437227,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     },
@@ -866,13 +612,13 @@
       "thumbnail": "https://i.ytimg.com/vi/r7XuZm8Ha8k/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1005867,
+      "views": 1005917,
       "debate_ratio": 0.0,
       "roast_score": 56,
       "reasons": [
         "1.0M İzlenme"
       ],
-      "created_ts": 1797773975.7553318,
+      "created_ts": 1797810701.4605606,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -894,33 +640,34 @@
       ]
     },
     {
-      "id": "youtube_VR1JuEeBgEI",
-      "raw_id": "VR1JuEeBgEI",
-      "platform": "youtube",
-      "source": "iamLucid",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "Investigating the Dark Web's Money Making Methods",
-      "snippet": "iamLucid · 1507sn",
+      "id": "tiktok_79yearoldCrackerBa_2",
+      "raw_id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVXB2SmNzM1o5dmlNR0I0Q3pJeTFIbUhqVXFDSGZmVWNYTnJtOGhJOWZocTNqbVBNTURGMDBnMDdkQjlQMnhqVjBqMnhCdGpOemk4eXhxcGlDZm5DMHN6MWFuWHhPMUIyVnJvUDNpS2ZkUnZjVnVoN19SeEtsWFkwQ1FheG90aEV6enRCbng3R01DaXA5YWpLcHFQOU5zNl9ZZkpyNGp1OHBHVXhSLWhHZXRUQ0FlTndpR0ZrRWNtaHowYlJUUjE2MlhYMUhTVnNFLXJiZmFrajFoOUc4LVVGa2I1NUFva3VNeXpGMVI3WWFUOVZpSXAtUw?oc=5",
+      "platform": "tiktok",
+      "source": "wfmynews2.com",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "79-year-old Cracker Barrel hostess receives more than $400,000 in donations after viral TikTok",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (wfmynews2.com).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=VR1JuEeBgEI",
-      "thumbnail": "https://i.ytimg.com/vi/VR1JuEeBgEI/hqdefault.jpg",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVXB2SmNzM1o5dmlNR0I0Q3pJeTFIbUhqVXFDSGZmVWNYTnJtOGhJOWZocTNqbVBNTURGMDBnMDdkQjlQMnhqVjBqMnhCdGpOemk4eXhxcGlDZm5DMHN6MWFuWHhPMUIyVnJvUDNpS2ZkUnZjVnVoN19SeEtsWFkwQ1FheG90aEV6enRCbng3R01DaXA5YWpLcHFQOU5zNl9ZZkpyNGp1OHBHVXhSLWhHZXRUQ0FlTndpR0ZrRWNtaHowYlJUUjE2MlhYMUhTVnNFLXJiZmFrajFoOUc4LVVGa2I1NUFva3VNeXpGMVI3WWFUOVZpSXAtUw?oc=5",
+      "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
-      "views": 1003687,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 56,
+      "roast_score": 55,
       "reasons": [
-        "1.0M İzlenme"
+        "wfmynews2.com",
+        "$Amount"
       ],
-      "created_ts": 1797773975.0252252,
-      "age_label": "Trend",
+      "created_ts": 1797642960.0,
+      "age_label": "2g",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($400,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -928,50 +675,9 @@
           "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "youtube_Lg4sXF9yHGY",
-      "raw_id": "Lg4sXF9yHGY",
-      "platform": "youtube",
-      "source": "Invest with Henry",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "Options Trading in 7 Minutes (How to Make $100 DAY As A Beginner)",
-      "snippet": "Invest with Henry · 424sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=Lg4sXF9yHGY",
-      "thumbnail": "https://i.ytimg.com/vi/Lg4sXF9yHGY/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 228294,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "228.3K İzlenme"
-      ],
-      "created_ts": 1797773975.755582,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
         }
       ]
     }
