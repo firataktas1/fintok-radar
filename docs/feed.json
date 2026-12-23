@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T12:46:59.490043+00:00",
-  "updated_ts": 1798030019.4900637,
+  "updated_at": "2026-12-23T22:20:47.833163+00:00",
+  "updated_ts": 1798064447.8331947,
   "days": 7,
-  "scan_seconds": 3.2,
+  "scan_seconds": 3.3,
   "counts": {
     "total": 16,
     "reddit": 0,
@@ -11,48 +11,6 @@
     "instagram": 5
   },
   "items": [
-    {
-      "id": "instagram_Manlost10kinfakeMa_1",
-      "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EUUlpZEd4SGI2ME1zVEhob0FQaFhSR2NfeXZqZW1QT3ZaSzgyOUkyWGtxcGEwUWFBdHVRVE0xdDk1QlJLc2pUQ0pTUUNsemJnXzFVRVVFYzBSeVU?oc=5",
-      "platform": "instagram",
-      "source": "BBC",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Man lost £10k in fake Martin Lewis advert scam",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (BBC).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EUUlpZEd4SGI2ME1zVEhob0FQaFhSR2NfeXZqZW1QT3ZaSzgyOUkyWGtxcGEwUWFBdHVRVE0xdDk1QlJLc2pUQ0pTUUNsemJnXzFVRVVFYzBSeVU?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 83,
-      "reasons": [
-        "BBC",
-        "Scam"
-      ],
-      "created_ts": 1795680000.0,
-      "age_label": "27g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu (10k rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
     {
       "id": "youtube_ygoWKbKbUmQ",
       "raw_id": "ygoWKbKbUmQ",
@@ -67,14 +25,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 328702,
+      "views": 328804,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "328.7K İzlenme",
+        "328.8K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797943617.7269464,
+      "created_ts": 1797978046.1047351,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -109,14 +67,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1095375,
+      "views": 1095542,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797943617.7271836,
+      "created_ts": 1797978046.1052837,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -151,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 894950,
+      "views": 895100,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "895.0K İzlenme",
+        "895.1K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797943617.7262144,
+      "created_ts": 1797978046.1045873,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -193,14 +151,14 @@
       "thumbnail": "https://i.ytimg.com/vi/qs3RRWdQa1M/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 601140,
+      "views": 608262,
       "debate_ratio": 0.0,
       "roast_score": 71,
       "reasons": [
-        "601.1K İzlenme",
+        "608.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1797943617.7267141,
+      "created_ts": 1797978046.105145,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -222,7 +180,92 @@
       ]
     },
     {
-      "id": "instagram_InsidetheGrowingSt_3",
+      "id": "youtube_U8jVacQS9DI",
+      "raw_id": "U8jVacQS9DI",
+      "platform": "youtube",
+      "source": "The Zac Rios Show",
+      "category": "inspo",
+      "category_label": "İlham & Klip",
+      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
+      "snippet": "The Zac Rios Show · 4226sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
+      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 373023,
+      "debate_ratio": 0.0,
+      "roast_score": 69,
+      "reasons": [
+        "373.0K İzlenme",
+        "Credit Card"
+      ],
+      "created_ts": 1797978046.105437,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Kaynak 1 · Tek Klip Cımbızla",
+          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
+          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+        },
+        {
+          "badge": "Kaynak 2 · Yorum Madenciliği",
+          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
+          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+        },
+        {
+          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
+          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
+          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+        }
+      ]
+    },
+    {
+      "id": "youtube_tvaFA9ij5Mw",
+      "raw_id": "tvaFA9ij5Mw",
+      "platform": "youtube",
+      "source": "The Penny Hoarder",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Living Paycheck to Paycheck? Try The Zero-Based Budgeting Method Where Every Dollar Counts",
+      "snippet": "The Penny Hoarder · 71sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=tvaFA9ij5Mw",
+      "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 242512,
+      "debate_ratio": 0.0,
+      "roast_score": 68,
+      "reasons": [
+        "242.5K İzlenme",
+        "Shorts",
+        "Paycheck To Paycheck"
+      ],
+      "created_ts": 1797978046.4091048,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "instagram_InsidetheGrowingSt_4",
       "raw_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
       "platform": "instagram",
       "source": "Newsweek",
@@ -237,7 +280,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 70,
+      "roast_score": 68,
       "reasons": [
         "Newsweek",
         "Scam"
@@ -264,6 +307,48 @@
       ]
     },
     {
+      "id": "youtube_g6zUpIe-d8U",
+      "raw_id": "g6zUpIe-d8U",
+      "platform": "youtube",
+      "source": "Jake Ferrin",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Paycheck to Paycheck on a Six Figure Salary",
+      "snippet": "Jake Ferrin · 471sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=g6zUpIe-d8U",
+      "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2763207,
+      "debate_ratio": 0.0,
+      "roast_score": 67,
+      "reasons": [
+        "2.8M İzlenme",
+        "Paycheck To Paycheck"
+      ],
+      "created_ts": 1797978046.4092455,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
       "id": "youtube_O8WIdjRk10o",
       "raw_id": "O8WIdjRk10o",
       "platform": "youtube",
@@ -277,57 +362,15 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2757811,
+      "views": 2758246,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1797943617.2836688,
+      "created_ts": 1797978045.5450366,
       "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · İfşa & Alay",
-          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
-          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "instagram_Metaslammedoversca_0",
-      "raw_id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UkRTR0FlX3c3RkFGLVd3UGNNQUxpS2ZLOWxFaFNsUXBjQ3p2U3E5OXdBWmRKN0ZxdUNKTFRNY0VVNHZuVS1LSkRYN0diSTJySXQyVFgzcFkyTTJKMm5BR1RBMG9hejdZdUl2SWVIcXlZTmVfQ29R?oc=5",
-      "platform": "instagram",
-      "source": "Payments Dive",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "Meta slammed over scam ads",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Payments Dive).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UkRTR0FlX3c3RkFGLVd3UGNNQUxpS2ZLOWxFaFNsUXBjQ3p2U3E5OXdBWmRKN0ZxdUNKTFRNY0VVNHZuVS1LSkRYN0diSTJySXQyVFgzcFkyTTJKMm5BR1RBMG9hejdZdUl2SWVIcXlZTmVfQ29R?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 66,
-      "reasons": [
-        "Payments Dive",
-        "Scam"
-      ],
-      "created_ts": 1797526202.0,
-      "age_label": "5g",
       "top_comments": [],
       "directions": [
         {
@@ -390,70 +433,28 @@
       ]
     },
     {
-      "id": "youtube_Zm9wdwka8X0",
-      "raw_id": "Zm9wdwka8X0",
-      "platform": "youtube",
-      "source": "VICE TV",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "A Credit Card Scammer Shares His Secrets",
-      "snippet": "VICE TV · 360sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=Zm9wdwka8X0",
-      "thumbnail": "https://i.ytimg.com/vi/Zm9wdwka8X0/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 946470,
-      "debate_ratio": 0.0,
-      "roast_score": 62,
-      "reasons": [
-        "946.5K İzlenme",
-        "Credit Card"
-      ],
-      "created_ts": 1797943617.2387612,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "instagram_EUsaysMetafailingt_2",
-      "raw_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
+      "id": "instagram_Metaslammedoversca_0",
+      "raw_id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UkRTR0FlX3c3RkFGLVd3UGNNQUxpS2ZLOWxFaFNsUXBjQ3p2U3E5OXdBWmRKN0ZxdUNKTFRNY0VVNHZuVS1LSkRYN0diSTJySXQyVFgzcFkyTTJKMm5BR1RBMG9hejdZdUl2SWVIcXlZTmVfQ29R?oc=5",
       "platform": "instagram",
-      "source": "Yahoo Finance",
+      "source": "Payments Dive",
       "category": "gurus",
       "category_label": "Sahte Gurular",
-      "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
-      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Yahoo Finance).",
+      "title": "Meta slammed over scam ads",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (Payments Dive).",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNck9ZYnhqeDRDemtDSTlnYV82Yk9KRFNqZ2lib214REVOSWw2RGdfNnFWbE1PbzYyNWZhZlg0UHJERDZYMFRSVWVOWUNuRE1BU2VpVHpaamxyclltNjg0UXpEbG1IN21oMThEc3VmQ0JONF82NUkwSVBOb29QVUxJX1BfUzg4ZHNEMk5MSWgzUldWYlZwME5FTWR6X20?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UkRTR0FlX3c3RkFGLVd3UGNNQUxpS2ZLOWxFaFNsUXBjQ3p2U3E5OXdBWmRKN0ZxdUNKTFRNY0VVNHZuVS1LSkRYN0diSTJySXQyVFgzcFkyTTJKMm5BR1RBMG9hejdZdUl2SWVIcXlZTmVfQ29R?oc=5",
       "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 62,
+      "roast_score": 66,
       "reasons": [
-        "Yahoo Finance",
+        "Payments Dive",
         "Scam"
       ],
-      "created_ts": 1796284800.0,
-      "age_label": "20g",
+      "created_ts": 1797526202.0,
+      "age_label": "6g",
       "top_comments": [],
       "directions": [
         {
@@ -474,44 +475,86 @@
       ]
     },
     {
-      "id": "youtube_AzMrW4S0Znc",
-      "raw_id": "AzMrW4S0Znc",
-      "platform": "youtube",
-      "source": "Atrioc",
-      "category": "inspo",
-      "category_label": "İlham & Klip",
-      "title": "The Worst Financial Advice on Tik Tok",
-      "snippet": "Atrioc · 730sn",
+      "id": "instagram_NJcryptoATMbanhead_1",
+      "raw_id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XSFAyZUhEampwaU9zb0FJRTVXdjFNOEZ5QW1QeGpWOVpRZk51M3RfdkVwcXVmN2g2emlJejFpTDV1U2JydGwzeTlQd0pKQ0l6NFgzOFRxampPSkp1QTMzR0Fsdw?oc=5",
+      "platform": "instagram",
+      "source": "NJBIZ",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "NJ crypto ATM ban heads to Sherrill as fraud losses near $18M",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (NJBIZ).",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=AzMrW4S0Znc",
-      "thumbnail": "https://i.ytimg.com/vi/AzMrW4S0Znc/hqdefault.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XSFAyZUhEampwaU9zb0FJRTVXdjFNOEZ5QW1QeGpWOVpRZk51M3RfdkVwcXVmN2g2emlJejFpTDV1U2JydGwzeTlQd0pKQ0l6NFgzOFRxampPSkp1QTMzR0Fsdw?oc=5",
+      "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
-      "views": 2818723,
+      "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 58,
+      "roast_score": 62,
       "reasons": [
-        "2.8M İzlenme",
-        "Worst"
+        "NJBIZ",
+        "Crypto"
       ],
-      "created_ts": 1797943617.826137,
-      "age_label": "Trend",
+      "created_ts": 1797859761.0,
+      "age_label": "2g",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Kaynak 1 · Tek Klip Cımbızla",
-          "title": "İçinden En Absürt 1 Hikayeyi Çıkar",
-          "desc": "Bu videonun tamamını değil, içindeki en uç tek bir TikTok/borç klibini (ör. 10 saniyelik itirafı) bulup sadece onun üzerine kendi 30 saniyelik videonu kur."
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($18M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
         },
         {
-          "badge": "Kaynak 2 · Yorum Madenciliği",
-          "title": "Yorumlardaki Tartışmadan Yeni Konu Çıkar",
-          "desc": "Aşağıdaki en çok beğeni alan yorumlara bak—izleyicinin en çok sinirlendiği ortak nokta bir sonraki videonun ana başlığıdır."
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
         },
         {
-          "badge": "Kaynak 3 · Daha Sert & Kısa Anlat",
-          "title": "20 Dakikalık Konuyu 25 Saniyeye Sıkıştır",
-          "desc": "Rakip kanal bunu uzun uzun anlatmış; sen en vurucu tek detayı alıp Ryth temposuyla 25 saniyede vurup çık."
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "instagram_Sophisticatedscame_2",
+      "raw_id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hRUFJakNyNVdPakkyY0pBSTQ5blBUN1M0SVh4OFdOOE1UWDIzN0hVbndUTUtZMnhwLVhONUdDVy1xSzIwUm56dmxIb09iamhnT1BiNFg1T3lfZG8?oc=5",
+      "platform": "instagram",
+      "source": "BBC",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "'Sophisticated' scam emails lead to warning",
+      "snippet": "Instagram üzerinde gündem olan finans hikayesi (BBC).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hRUFJakNyNVdPakkyY0pBSTQ5blBUN1M0SVh4OFdOOE1UWDIzN0hVbndUTUtZMnhwLVhONUdDVy1xSzIwUm56dmxIb09iamhnT1BiNFg1T3lfZG8?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 62,
+      "reasons": [
+        "BBC",
+        "Scam"
+      ],
+      "created_ts": 1796889600.0,
+      "age_label": "13g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · İfşa & Alay",
+          "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
+          "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
         }
       ]
     },
@@ -529,13 +572,13 @@
       "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 298423,
+      "views": 298486,
       "debate_ratio": 0.0,
       "roast_score": 57,
       "reasons": [
-        "298.4K İzlenme"
+        "298.5K İzlenme"
       ],
-      "created_ts": 1797943617.3492217,
+      "created_ts": 1797978045.4094288,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -570,13 +613,13 @@
       "thumbnail": "https://i.ytimg.com/vi/nnHmyAeY104/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1044613,
+      "views": 1044629,
       "debate_ratio": 0.0,
       "roast_score": 56,
       "reasons": [
         "1.0M İzlenme"
       ],
-      "created_ts": 1797943617.6672418,
+      "created_ts": 1797978046.2682962,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -598,75 +641,34 @@
       ]
     },
     {
-      "id": "youtube_r7XuZm8Ha8k",
-      "raw_id": "r7XuZm8Ha8k",
-      "platform": "youtube",
-      "source": "The Rumers",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "If I Wanted to Make $1,000 a Day Trading, I’d Do This",
-      "snippet": "The Rumers · 1270sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=r7XuZm8Ha8k",
-      "thumbnail": "https://i.ytimg.com/vi/r7XuZm8Ha8k/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1006129,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "1.0M İzlenme"
-      ],
-      "created_ts": 1797943617.666258,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($1,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_TheBestBonelessCou_6",
-      "raw_id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZWEdJWFVpNkdrZkZyQkptQ2JqWlM3WWlRR0tKRUowY1pQajNMaFdMbTVrM2doQ0Ywd293cFdmNUk0M0pvR2NDVGZSN2dNcmdaeUxaTDA0XzZaYkpaUzk0VnlJeWZyc2o1ZVE?oc=5",
+      "id": "tiktok_Sheboughttheperfec_2",
+      "raw_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjh4VUFTTEt6Zl93NzJjbEJqbnBoVjNmRFZ0RXVOS3NpUjU1NXdneG1Bd1FITndmbk5yU05tWlhmVnJaRnFsOXl4T2k3X1FoajNVdExrc3I3Qmg2VG9hSnczeVZRaDFqV1V6Sk55emU4aHRYV213RWdtTnJsSzBSRjU4cw?oc=5",
       "platform": "tiktok",
-      "source": "Family Handyman",
+      "source": "Upworthy",
       "category": "budget",
       "category_label": "Bütçe & Borç",
-      "title": "The Best Boneless Couch: We Tested 3 Budget-Friendly Options",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (Family Handyman).",
+      "title": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (Upworthy).",
       "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZWEdJWFVpNkdrZkZyQkptQ2JqWlM3WWlRR0tKRUowY1pQajNMaFdMbTVrM2doQ0Ywd293cFdmNUk0M0pvR2NDVGZSN2dNcmdaeUxaTDA0XzZaYkpaUzk0VnlJeWZyc2o1ZVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjh4VUFTTEt6Zl93NzJjbEJqbnBoVjNmRFZ0RXVOS3NpUjU1NXdneG1Bd1FITndmbk5yU05tWlhmVnJaRnFsOXl4T2k3X1FoajNVdExrc3I3Qmg2VG9hSnczeVZRaDFqV1V6Sk55emU4aHRYV213RWdtTnJsSzBSRjU4cw?oc=5",
       "thumbnail": "",
       "likes": 0,
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 52,
+      "roast_score": 55,
       "reasons": [
-        "Family Handyman",
-        "Budget"
+        "Upworthy",
+        "$Amount"
       ],
-      "created_ts": 1797235200.0,
-      "age_label": "9g",
+      "created_ts": 1798049580.0,
+      "age_label": "4sa",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($3.75 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
