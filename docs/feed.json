@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T12:43:57.187976+00:00",
-  "updated_ts": 1798202637.187994,
+  "updated_at": "2026-12-25T22:14:52.693304+00:00",
+  "updated_ts": 1798236892.6933298,
   "days": 7,
-  "scan_seconds": 3.6,
+  "scan_seconds": 3.3,
   "counts": {
     "total": 17,
     "reddit": 0,
@@ -67,14 +67,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 329192,
+      "views": 329277,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "329.2K İzlenme",
+        "329.3K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798116235.3813798,
+      "created_ts": 1798150490.9880621,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -109,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1096659,
+      "views": 1096980,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798116235.3819396,
+      "created_ts": 1798150490.989046,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -151,14 +151,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 895601,
+      "views": 895738,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "895.6K İzlenme",
+        "895.7K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798116235.3812,
+      "created_ts": 1798150490.987805,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -193,14 +193,14 @@
       "thumbnail": "https://i.ytimg.com/vi/qs3RRWdQa1M/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 626702,
+      "views": 630021,
       "debate_ratio": 0.0,
       "roast_score": 71,
       "reasons": [
-        "626.7K İzlenme",
+        "630.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798116235.381761,
+      "created_ts": 1798150490.9888058,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -222,27 +222,27 @@
       ]
     },
     {
-      "id": "youtube_uuUt9rVUzFQ",
-      "raw_id": "uuUt9rVUzFQ",
+      "id": "youtube_U8jVacQS9DI",
+      "raw_id": "U8jVacQS9DI",
       "platform": "youtube",
-      "source": "Zac V2",
+      "source": "The Zac Rios Show",
       "category": "inspo",
       "category_label": "İlham & Klip",
-      "title": "Why The Online Guru Scam is Worse Than You Thought",
-      "snippet": "Zac V2 · 1038sn",
+      "title": "Let's Watch 1 Hour of People Getting SUED For Their Credit Card DEBT",
+      "snippet": "The Zac Rios Show · 4226sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=uuUt9rVUzFQ",
-      "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=U8jVacQS9DI",
+      "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 252108,
+      "views": 373536,
       "debate_ratio": 0.0,
-      "roast_score": 68,
+      "roast_score": 69,
       "reasons": [
-        "252.1K İzlenme",
-        "Scam"
+        "373.5K İzlenme",
+        "Credit Card"
       ],
-      "created_ts": 1798116235.6769805,
+      "created_ts": 1798150490.9885612,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -277,7 +277,7 @@
       "thumbnail": "https://i.ytimg.com/vi/tvaFA9ij5Mw/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 242519,
+      "views": 242524,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
@@ -285,7 +285,7 @@
         "Shorts",
         "Paycheck To Paycheck"
       ],
-      "created_ts": 1798116235.3534954,
+      "created_ts": 1798150491.1394143,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -349,48 +349,6 @@
       ]
     },
     {
-      "id": "youtube_g6zUpIe-d8U",
-      "raw_id": "g6zUpIe-d8U",
-      "platform": "youtube",
-      "source": "Jake Ferrin",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Paycheck to Paycheck on a Six Figure Salary",
-      "snippet": "Jake Ferrin · 471sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=g6zUpIe-d8U",
-      "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 2763320,
-      "debate_ratio": 0.0,
-      "roast_score": 67,
-      "reasons": [
-        "2.8M İzlenme",
-        "Paycheck To Paycheck"
-      ],
-      "created_ts": 1798116235.353856,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
       "id": "youtube_O8WIdjRk10o",
       "raw_id": "O8WIdjRk10o",
       "platform": "youtube",
@@ -404,14 +362,14 @@
       "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2759342,
+      "views": 2759749,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
         "Millionaire"
       ],
-      "created_ts": 1798116234.5895925,
+      "created_ts": 1798150490.4496856,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -454,7 +412,7 @@
         "Scam"
       ],
       "created_ts": 1797526202.0,
-      "age_label": "7g",
+      "age_label": "8g",
       "top_comments": [],
       "directions": [
         {
@@ -517,34 +475,34 @@
       ]
     },
     {
-      "id": "youtube_Zm9wdwka8X0",
-      "raw_id": "Zm9wdwka8X0",
+      "id": "youtube_AUOyDLfY6xY",
+      "raw_id": "AUOyDLfY6xY",
       "platform": "youtube",
-      "source": "VICE TV",
+      "source": "Half as Interesting",
       "category": "hacks",
       "category_label": "FinTok Hileleri",
-      "title": "A Credit Card Scammer Shares His Secrets",
-      "snippet": "VICE TV · 360sn",
+      "title": "The ATM Glitch That Gave Out Infinite Money",
+      "snippet": "Half as Interesting · 325sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=Zm9wdwka8X0",
-      "thumbnail": "https://i.ytimg.com/vi/Zm9wdwka8X0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AUOyDLfY6xY",
+      "thumbnail": "https://i.ytimg.com/vi/AUOyDLfY6xY/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 947812,
+      "views": 929854,
       "debate_ratio": 0.0,
       "roast_score": 62,
       "reasons": [
-        "947.8K İzlenme",
-        "Credit Card"
+        "929.9K İzlenme",
+        "Glitch"
       ],
-      "created_ts": 1798116234.6495733,
+      "created_ts": 1798150490.4038112,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
-          "badge": "Yön 1 · Sert Roast",
-          "title": "Harcama Deliliğini Göm (Ryth Tarzı)",
-          "desc": "İlk 2 saniyede borç/harcama saçmalığına karikatür avatarın şok tepkisiyle gir; insanların 'neden param yok' derken yaptığı absürtlüğü iğnele."
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -580,13 +538,54 @@
         "Crypto"
       ],
       "created_ts": 1797859761.0,
-      "age_label": "3g",
+      "age_label": "4g",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · İfşa & Alay",
           "title": "Sahte Guruyu / Tuzağı 20 Saniyede Sök",
           "desc": "Vaat edilen kolay parayla gerçek sonuç arasındaki uçurumu ($18M rakamını ekrana büyütüp) alaycı bir tonla karşılaştır; izleyiciye 'buna nasıl inanıyorsunuz' refleksi verdir."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "youtube_jfW6gL6hKhk",
+      "raw_id": "jfW6gL6hKhk",
+      "platform": "youtube",
+      "source": "Alex Hormozi",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "If I Wanted to Make My First $100K in 2026, I’d Do This",
+      "snippet": "Alex Hormozi · 945sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=jfW6gL6hKhk",
+      "thumbnail": "https://i.ytimg.com/vi/jfW6gL6hKhk/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 1723821,
+      "debate_ratio": 0.0,
+      "roast_score": 61,
+      "reasons": [
+        "1.7M İzlenme"
+      ],
+      "created_ts": 1798150490.4956813,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100K rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
@@ -614,13 +613,13 @@
       "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 298660,
+      "views": 298705,
       "debate_ratio": 0.0,
       "roast_score": 57,
       "reasons": [
         "298.7K İzlenme"
       ],
-      "created_ts": 1798116234.531729,
+      "created_ts": 1798150490.4962175,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -642,49 +641,7 @@
       ]
     },
     {
-      "id": "tiktok_Sheboughttheperfec_2",
-      "raw_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjh4VUFTTEt6Zl93NzJjbEJqbnBoVjNmRFZ0RXVOS3NpUjU1NXdneG1Bd1FITndmbk5yU05tWlhmVnJaRnFsOXl4T2k3X1FoajNVdExrc3I3Qmg2VG9hSnczeVZRaDFqV1V6Sk55emU4aHRYV213RWdtTnJsSzBSRjU4cw?oc=5",
-      "platform": "tiktok",
-      "source": "Upworthy",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
-      "snippet": "TikTok üzerinde gündem olan finans hikayesi (Upworthy).",
-      "full_text": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjh4VUFTTEt6Zl93NzJjbEJqbnBoVjNmRFZ0RXVOS3NpUjU1NXdneG1Bd1FITndmbk5yU05tWlhmVnJaRnFsOXl4T2k3X1FoajNVdExrc3I3Qmg2VG9hSnczeVZRaDFqV1V6Sk55emU4aHRYV213RWdtTnJsSzBSRjU4cw?oc=5",
-      "thumbnail": "",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 0,
-      "debate_ratio": 0.0,
-      "roast_score": 55,
-      "reasons": [
-        "Upworthy",
-        "$Amount"
-      ],
-      "created_ts": 1798049580.0,
-      "age_label": "1g",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($3.75 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "tiktok_TheBestBonelessCou_6",
+      "id": "tiktok_TheBestBonelessCou_4",
       "raw_id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZWEdJWFVpNkdrZkZyQkptQ2JqWlM3WWlRR0tKRUowY1pQajNMaFdMbTVrM2doQ0Ywd293cFdmNUk0M0pvR2NDVGZSN2dNcmdaeUxaTDA0XzZaYkpaUzk0VnlJeWZyc2o1ZVE?oc=5",
       "platform": "tiktok",
       "source": "Family Handyman",
@@ -699,7 +656,7 @@
       "comments_count": 0,
       "views": 0,
       "debate_ratio": 0.0,
-      "roast_score": 52,
+      "roast_score": 56,
       "reasons": [
         "Family Handyman",
         "Budget"
@@ -712,6 +669,48 @@
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
           "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "tiktok_Sheboughttheperfec_3",
+      "raw_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjh4VUFTTEt6Zl93NzJjbEJqbnBoVjNmRFZ0RXVOS3NpUjU1NXdneG1Bd1FITndmbk5yU05tWlhmVnJaRnFsOXl4T2k3X1FoajNVdExrc3I3Qmg2VG9hSnczeVZRaDFqV1V6Sk55emU4aHRYV213RWdtTnJsSzBSRjU4cw?oc=5",
+      "platform": "tiktok",
+      "source": "Upworthy",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
+      "snippet": "TikTok üzerinde gündem olan finans hikayesi (Upworthy).",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjh4VUFTTEt6Zl93NzJjbEJqbnBoVjNmRFZ0RXVOS3NpUjU1NXdneG1Bd1FITndmbk5yU05tWlhmVnJaRnFsOXl4T2k3X1FoajNVdExrc3I3Qmg2VG9hSnczeVZRaDFqV1V6Sk55emU4aHRYV213RWdtTnJsSzBSRjU4cw?oc=5",
+      "thumbnail": "",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 0,
+      "debate_ratio": 0.0,
+      "roast_score": 53,
+      "reasons": [
+        "Upworthy",
+        "$Amount"
+      ],
+      "created_ts": 1798049580.0,
+      "age_label": "2g",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Direkt Tepki",
+          "title": "En Absürt Detayla Hızlı Giriş",
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($3.75 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
