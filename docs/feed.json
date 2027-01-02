@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T03:50:23.891302+00:00",
-  "updated_ts": 1798861823.8913252,
+  "updated_at": "2027-01-02T12:43:28.381284+00:00",
+  "updated_ts": 1798893808.3813124,
   "days": 7,
-  "scan_seconds": 29.3,
+  "scan_seconds": 19.8,
   "counts": {
     "total": 10,
     "reddit": 0,
@@ -25,14 +25,14 @@
       "thumbnail": "https://i.ytimg.com/vi/ygoWKbKbUmQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 331492,
+      "views": 331596,
       "debate_ratio": 0.0,
       "roast_score": 75,
       "reasons": [
-        "331.5K İzlenme",
+        "331.6K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798775395.6280572,
+      "created_ts": 1798807390.085632,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -67,14 +67,14 @@
       "thumbnail": "https://i.ytimg.com/vi/tIToA7BH1xo/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 1102517,
+      "views": 1102949,
       "debate_ratio": 0.0,
       "roast_score": 73,
       "reasons": [
         "1.1M İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798775395.6285148,
+      "created_ts": 1798807390.0860965,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -109,14 +109,14 @@
       "thumbnail": "https://i.ytimg.com/vi/jafjJWxj0a8/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 897827,
+      "views": 897924,
       "debate_ratio": 0.0,
       "roast_score": 72,
       "reasons": [
-        "897.8K İzlenme",
+        "897.9K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798775395.6279044,
+      "created_ts": 1798807390.0854805,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -151,14 +151,14 @@
       "thumbnail": "https://i.ytimg.com/vi/U8jVacQS9DI/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 374939,
+      "views": 375014,
       "debate_ratio": 0.0,
       "roast_score": 69,
       "reasons": [
-        "374.9K İzlenme",
+        "375.0K İzlenme",
         "Credit Card"
       ],
-      "created_ts": 1798775395.6283739,
+      "created_ts": 1798807390.0859408,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -193,14 +193,14 @@
       "thumbnail": "https://i.ytimg.com/vi/uuUt9rVUzFQ/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 252980,
+      "views": 253036,
       "debate_ratio": 0.0,
       "roast_score": 68,
       "reasons": [
         "253.0K İzlenme",
         "Scam"
       ],
-      "created_ts": 1798775395.7278774,
+      "created_ts": 1798807390.2110703,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -222,27 +222,150 @@
       ]
     },
     {
-      "id": "youtube_O8WIdjRk10o",
-      "raw_id": "O8WIdjRk10o",
+      "id": "youtube_g6zUpIe-d8U",
+      "raw_id": "g6zUpIe-d8U",
       "platform": "youtube",
-      "source": "Natalie Dawson",
-      "category": "gurus",
-      "category_label": "Sahte Gurular",
-      "title": "How To Become a Millionaire on a 9-5 Salary",
-      "snippet": "Natalie Dawson · 846sn",
+      "source": "Jake Ferrin",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "Paycheck to Paycheck on a Six Figure Salary",
+      "snippet": "Jake Ferrin · 471sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=O8WIdjRk10o",
-      "thumbnail": "https://i.ytimg.com/vi/O8WIdjRk10o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=g6zUpIe-d8U",
+      "thumbnail": "https://i.ytimg.com/vi/g6zUpIe-d8U/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2766090,
+      "views": 2763837,
       "debate_ratio": 0.0,
       "roast_score": 67,
       "reasons": [
         "2.8M İzlenme",
+        "Paycheck To Paycheck"
+      ],
+      "created_ts": 1798807389.7657144,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_UAvKAErko48",
+      "raw_id": "UAvKAErko48",
+      "platform": "youtube",
+      "source": "Maria's Budgeting",
+      "category": "budget",
+      "category_label": "Bütçe & Borç",
+      "title": "November 2022 Budget | Cash Envelope and Sinking Fund Stuffing | Paycheck 1 | 23 Year Old Budgeter",
+      "snippet": "Maria's Budgeting · 1636sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=UAvKAErko48",
+      "thumbnail": "https://i.ytimg.com/vi/UAvKAErko48/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 2210650,
+      "debate_ratio": 0.0,
+      "roast_score": 61,
+      "reasons": [
+        "2.2M İzlenme"
+      ],
+      "created_ts": 1798807389.7659066,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Yorumlardan Punchline Çek",
+          "title": "En Komik Üst Yorumu Final Şakası Yap",
+          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
+        }
+      ]
+    },
+    {
+      "id": "youtube_uy2JLqwiZpU",
+      "raw_id": "uy2JLqwiZpU",
+      "platform": "youtube",
+      "source": "Mark Tilbury",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "7 Passive Income Ideas for 2027 (Up to $1,000/Day)",
+      "snippet": "Mark Tilbury · 1649sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=uy2JLqwiZpU",
+      "thumbnail": "https://i.ytimg.com/vi/uy2JLqwiZpU/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 1694893,
+      "debate_ratio": 0.0,
+      "roast_score": 61,
+      "reasons": [
+        "1.7M İzlenme"
+      ],
+      "created_ts": 1798807389.6679134,
+      "age_label": "Trend",
+      "top_comments": [],
+      "directions": [
+        {
+          "badge": "Yön 1 · Acı Matematik",
+          "title": "Rakamlarla Gerçeklik Tokadı",
+          "desc": "Başlıktaki büyük geliri/peşinatı ($1,000 rakamını ekrana büyütüp) hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
+        },
+        {
+          "badge": "Yön 2 · Empati vs. Sert Gerçek",
+          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
+          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
+        },
+        {
+          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
+          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
+          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
+        }
+      ]
+    },
+    {
+      "id": "youtube_r5DPa2uLBlY",
+      "raw_id": "r5DPa2uLBlY",
+      "platform": "youtube",
+      "source": "Rose Han",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "How to Become a Millionaire on a 9-5 Salary",
+      "snippet": "Rose Han · 882sn",
+      "full_text": "",
+      "url": "https://www.youtube.com/watch?v=r5DPa2uLBlY",
+      "thumbnail": "https://i.ytimg.com/vi/r5DPa2uLBlY/hqdefault.jpg",
+      "likes": 0,
+      "comments_count": 0,
+      "views": 64935,
+      "debate_ratio": 0.0,
+      "roast_score": 58,
+      "reasons": [
         "Millionaire"
       ],
-      "created_ts": 1798775395.4997637,
+      "created_ts": 1798807389.6684315,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
@@ -264,156 +387,33 @@
       ]
     },
     {
-      "id": "youtube_UAvKAErko48",
-      "raw_id": "UAvKAErko48",
+      "id": "youtube_vgzeMMA4cIk",
+      "raw_id": "vgzeMMA4cIk",
       "platform": "youtube",
-      "source": "Maria's Budgeting",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "November 2022 Budget | Cash Envelope and Sinking Fund Stuffing | Paycheck 1 | 23 Year Old Budgeter",
-      "snippet": "Maria's Budgeting · 1636sn",
+      "source": "Cam Vito",
+      "category": "gurus",
+      "category_label": "Sahte Gurular",
+      "title": "How I Made $32,000 in 30 Days Dropshipping With NO MONEY",
+      "snippet": "Cam Vito · 551sn",
       "full_text": "",
-      "url": "https://www.youtube.com/watch?v=UAvKAErko48",
-      "thumbnail": "https://i.ytimg.com/vi/UAvKAErko48/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vgzeMMA4cIk",
+      "thumbnail": "https://i.ytimg.com/vi/vgzeMMA4cIk/hqdefault.jpg",
       "likes": 0,
       "comments_count": 0,
-      "views": 2210564,
+      "views": 299739,
       "debate_ratio": 0.0,
-      "roast_score": 61,
+      "roast_score": 57,
       "reasons": [
-        "2.2M İzlenme"
+        "299.7K İzlenme"
       ],
-      "created_ts": 1798775395.6933,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "youtube_IIKr2915l2g",
-      "raw_id": "IIKr2915l2g",
-      "platform": "youtube",
-      "source": "Vincent Chan",
-      "category": "budget",
-      "category_label": "Bütçe & Borç",
-      "title": "Do This EVERY Time You Get Paid (Paycheck Routine)",
-      "snippet": "Vincent Chan · 845sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=IIKr2915l2g",
-      "thumbnail": "https://i.ytimg.com/vi/IIKr2915l2g/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 4106406,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "4.1M İzlenme"
-      ],
-      "created_ts": 1798775395.693442,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Acı Matematik",
-          "title": "Rakamlarla Gerçeklik Tokadı",
-          "desc": "Başlıktaki büyük geliri/peşinatı hızlıca vergi ve gizli masraflarla böl; 'kağıt üzerinde zengin, cebinde parasız' ironisini öne çıkar."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Yorumlardan Punchline Çek",
-          "title": "En Komik Üst Yorumu Final Şakası Yap",
-          "desc": "Aşağıdaki en çok beğeni alan yorumu ekrana koyup kendi sesinle iğneleyici biçimde yorumla; zaten tuttuğu kanıtlanmış mizahı hazır kullanmış olursun."
-        }
-      ]
-    },
-    {
-      "id": "youtube_r7XuZm8Ha8k",
-      "raw_id": "r7XuZm8Ha8k",
-      "platform": "youtube",
-      "source": "The Rumers",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "If I Wanted to Make $1,000 a Day Trading, I’d Do This",
-      "snippet": "The Rumers · 1270sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=r7XuZm8Ha8k",
-      "thumbnail": "https://i.ytimg.com/vi/r7XuZm8Ha8k/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 1007467,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "1.0M İzlenme"
-      ],
-      "created_ts": 1798775395.5548863,
+      "created_ts": 1798807389.5292003,
       "age_label": "Trend",
       "top_comments": [],
       "directions": [
         {
           "badge": "Yön 1 · Direkt Tepki",
           "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($1,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
-        },
-        {
-          "badge": "Yön 2 · Empati vs. Sert Gerçek",
-          "title": "Önce Hak Ver, Sonra Ters Köşe Yap",
-          "desc": "İlk 10 saniyede olaya hak veriyormuş gibi girip ardından acı finans gerçeğiyle ters köşe yap; savunanlarla eleştirenler yorumda kapışır."
-        },
-        {
-          "badge": "Yön 3 · Finans Dersi (Yüksek Sponsor)",
-          "title": "Tuzağı Göster + 5 Saniyelik Korunma Kuralı",
-          "desc": "Son 5 saniyede bu tuzağa düşmemek için tek net para kuralı ver. Videoyu eğlenceden çıkarıp bütçe/fintech sponsorlarının sevdiği akıllı finans çizgisine taşır."
-        }
-      ]
-    },
-    {
-      "id": "youtube_Lg4sXF9yHGY",
-      "raw_id": "Lg4sXF9yHGY",
-      "platform": "youtube",
-      "source": "Invest with Henry",
-      "category": "hacks",
-      "category_label": "FinTok Hileleri",
-      "title": "Options Trading in 7 Minutes (How to Make $100 DAY As A Beginner)",
-      "snippet": "Invest with Henry · 424sn",
-      "full_text": "",
-      "url": "https://www.youtube.com/watch?v=Lg4sXF9yHGY",
-      "thumbnail": "https://i.ytimg.com/vi/Lg4sXF9yHGY/hqdefault.jpg",
-      "likes": 0,
-      "comments_count": 0,
-      "views": 230822,
-      "debate_ratio": 0.0,
-      "roast_score": 56,
-      "reasons": [
-        "230.8K İzlenme"
-      ],
-      "created_ts": 1798775395.5546906,
-      "age_label": "Trend",
-      "top_comments": [],
-      "directions": [
-        {
-          "badge": "Yön 1 · Direkt Tepki",
-          "title": "En Absürt Detayla Hızlı Giriş",
-          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($100 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
+          "desc": "Uzun girizgâh yapmadan olayın en saçma rakamını ($32,000 rakamını ekrana büyütüp) ilk 3 saniyede söyle ve karikatür avatarın abartılı tepkisiyle tempoyu yükselt."
         },
         {
           "badge": "Yön 2 · Empati vs. Sert Gerçek",
